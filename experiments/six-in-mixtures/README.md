@@ -44,3 +44,7 @@ Use a new filename for `--rows`. The default [forecast](forecast.py) reads only 
 No mixture was used to select a clip. Before choosing the best two minutes, 57 Jacksonville, 52 Wilmington, 190 Virginia and 52 Hatteras recordings passed the single-track filters. Of these 57, 52, 177 and 50 respectively supplied at least 12 eligible histories. All 6,796 selected original marks were redetected in isolation. The comparison excludes no selected side. There are 27 pairs in 54 recording weeks, with overlapping histories within each clip.
 
 [check.py](check.py) enumerates all 256 arrangements on eight marks under four partitions and checks time and angle boundaries. A second Codex agent read the plans, released tables and raw audio, used the same original detector and coded the matching and scoring independently. All counts on the 36 development sides agreed, with the two main expectations within 0.000000001 history. The independent Hatteras run reproduced all 18 forecast digests, all nine gains and the bootstrap interval. This checks the analysis, without independently validating what each recorded source was.
+
+### Metadata update on 26 December 2026
+
+[T-3158](https://github.com/DenisSergeevitch/whales2human/pull/3158) added three north columns for 32 recorders and corrected nine `jasco_dolphin` entries in 1,364 day rows. None of the columns used here changed. We kept the [original hashes](inputs.sha256) and also accept the exact [updated versions](choose.py) in 62bb1fb3d. The selection, 144 measurement rows and 18 prediction digests reproduced unchanged.

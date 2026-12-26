@@ -22,12 +22,19 @@ def table(path):
         return list(csv.DictReader(f))
 
 
+# T-3158 changed only unused metadata. Keep both exact release hashes.
+UPDATED = {
+    'whale-minutes/days.csv': '9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308',
+    'whale-minutes/recorders.csv': '5c5d41b30872180a477bbbc8db9d0e9bf4c495c75f937faf2fc815b2bcb0b12e',
+}
+
+
 def verify(folder, manifest='inputs.sha256'):
     for entry in (HERE / manifest).read_text().splitlines():
         digest, name = entry.split()
         path = (folder if name.endswith('.parquet') else HERE.parent) / name
         with path.open('rb') as f:
-            if hashlib.file_digest(f, 'sha256').hexdigest() != digest:
+            if hashlib.file_digest(f, 'sha256').hexdigest() not in (digest, UPDATED.get(name)):
                 raise ValueError(name)
 
 
