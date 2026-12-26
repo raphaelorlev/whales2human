@@ -2,9 +2,11 @@
 
 [T02 · #3574](../../theories/current/frozen-directions.md) · [Plan and dated extension](plan.md) · [All dates and exclusions](output.txt) · [Retrospective checks](after.txt)
 
+[Recovery after moving the clicks](moved.md) · [Additional plan](moved-plan.md) · [All conditions](recovery.txt)
+
 ## Inputs
 
-[SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire, JASCO Applied Sciences and the ADEON team, *ADEON Raw Passive Acoustic Data* (2020), [NOAA NCEI](https://doi.org/10.25921/0ysj-0c90). Follow the archive's access and citation terms. We used @lemonleks's [T-2986](../../tools/whale-minutes.md) release with @abarsegov's direction methods, including its array corrections. No new audio, annotations or track files included.
+[SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire, JASCO Applied Sciences and the ADEON team, *ADEON Raw Passive Acoustic Data* (2020), [NOAA NCEI](https://doi.org/10.25921/0ysj-0c90), accessed via T-2986 on 26 December 2026. Follow the archive's access and citation terms. We used @lemonleks's [T-2986](../../tools/whale-minutes.md) release with @abarsegov's direction methods, including its array corrections. No new audio, annotations or track files included.
 
 Get the **19** named Parquet files of [this release](https://github.com/lemonleks/whales2human/releases/tag/whale-minutes) in a directory outside the checkout, called `$D` below. The other 21 entries of [inputs.sha256](inputs.sha256) are relative to [whale-minutes](../whale-minutes). The scorer verifies all 40 before analysis. [Cohort](cohort.csv) gives the deployments and first and last UTC file starts. Its count of full 90 s blocks is before exclusions without overlap. The actual analysis advances by 30 seconds. All file names and lengths are in the corresponding [recording lists](../whale-minutes/recordings).
 

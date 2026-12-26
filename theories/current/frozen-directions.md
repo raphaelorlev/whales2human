@@ -46,6 +46,8 @@ We replaced both training and test targets with a cosine of A's estimated phase.
 
 The clean 2.2 ms signal itself gave less than the planned 1 ms² saving. Adding 10 ms also missed that threshold. This is why the result is **inconclusive** despite enough weeks and forecasts. The exercise changes targets only. It cannot measure how an acoustic change would affect detection, travel, later behavior or eligibility.
 
-**Next test.** Before spending new encounters, demonstrate recovery on development tracks where the planted effect changes actual event times and later histories. Then use independent source positions, synchronized clocks and known arrivals at B. The array alone cannot tell when a sound reached B or whether B heard it at all. Movement, changing visibility, prey and echoes remain plausible. No claim about an identified listener follows.
+**[Moving the clicks themselves](../../experiments/frozen-directions/moved.md)** gave too few forecasts on trains recorded in different weeks. On purely artificial regular trains a 10 ms effect passed the full decision in 64 of 64 trials without losses, 46 with 5% independent losses and 23 with 10% losses. A 2.2 ms effect never passed. The actual loss rate is unknown.
+
+**Next test.** Measure loss on controlled mixtures of separate recordings. For a listener test, use independent source positions, synchronized clocks and known arrivals at B. The array alone cannot tell when a sound reached B or whether B heard it at all. Movement, changing visibility, prey and echoes remain plausible. No claim about an identified listener follows.
 
 [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) · University of New Hampshire, JASCO Applied Sciences, ADEON team and NOAA NCEI · [T-2986](../../tools/whale-minutes.md) by @lemonleks building on @abarsegov's arrays · [Movement and hunting guide](listener-summary.md)

@@ -1,5 +1,7 @@
 """Check filtering, assignment, future deletion and the phase integral on synthetic marks."""
 import sys
+from math import cos, tau
+from statistics import median
 from collections import Counter
 from pathlib import Path
 import numpy as np
@@ -7,6 +9,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cones import MS, S, Marks, echo, nominate
 from score import predict, check_prefix
+from move import Cue
 
 
 def artificial(offset):
@@ -46,7 +49,37 @@ def integral(a, b, train, past, issued):
             np.testing.assert_allclose(observed, exact, atol=1e-8, rtol=0)
 
 
+def moved_clock():
+    """Recalculate every shift using just the literal prefix through the query."""
+    rng = np.random.default_rng(357400)
+    for _ in range(32):
+        a, b = [np.cumsum(rng.integers(565, 630, 162) * MS) for _ in range(2)]
+        angle = rng.random() * tau
+        for size, mode in [(0, 'zero'), (2.2, 'move'), (10, 'move'), (10, 'delay')]:
+            times, inc = Cue(a, angle).apply(b, size, mode)
+            original = [b[0]]
+            for gap in np.diff(b):
+                t = original[-1]
+                u = t - 200 * MS - t/450 if mode == 'delay' else t
+                seen = a[a <= u]
+                shift = 0
+                if len(seen) >= 6:
+                    gaps = np.diff(seen[-6:])
+                    period = median(gaps)
+                    age = u - seen[-1]
+                    if (300*MS <= period <= 1200*MS and max(abs(gaps-period))*4 <= period
+                            and 30*MS <= age <= 1.25*period):
+                        shift = round(size * MS * cos(tau * age / period + angle))
+                original.append(t + gap + shift)
+            np.testing.assert_array_equal(times, original)
+            future = np.r_[a[a <= times[60]], times[60] + np.arange(1, 90) * 350 * MS]
+            changed, effect = Cue(future, angle).apply(b, size, mode)
+            np.testing.assert_array_equal(inc[:61], effect[:61])
+            np.testing.assert_array_equal(times[:62], changed[:62])
+
+
 def main():
+    moved_clock()
     cut = 60 * S
     assert not list(nominate(artificial(14), cut, Counter()))
     gaps = np.arange(12) * 5_000 + 600_000

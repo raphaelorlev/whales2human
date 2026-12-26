@@ -1,0 +1,29 @@
+Different-week pairs per survey 1815 to 1819
+condition    ms     n (min/median/max)   weeks   gain   known   >=1 support pass  Wilson95
+zero          0       210/317.5/564      27   -1.24    0.00    28      0    0  0.000–0.057
+target      2.2       210/317.5/564      27   -0.03    5.53    30      0    0  0.000–0.057
+move        2.2       197/314.5/560      27   -0.08    3.38    29      0    0  0.000–0.057
+target       10       210/317.5/564      27   15.72   63.23    55      0    0  0.000–0.057
+move         10       195/320.5/555      27    6.39   14.65    42      0    0  0.000–0.057
+delay        10         207/315/540      27    0.32   -4.14    29      0    0  0.000–0.057
+mask          0         112/244/428      23   -1.96    0.00    24      0    0  0.000–0.057
+mask         10       115/244.5/430      24    6.34   18.62    40      0    0  0.000–0.057
+2.2 ms moving minus target-only mean -0.05 median +0.06, moving better 34/64
+10 ms moving minus target-only mean -9.33 median -8.49, moving better 5/64
+Artificial control, condition = probability of mark loss
+condition    ms     n (min/median/max)   weeks   gain   known   >=1 support pass  Wilson95
+0             0      4650/4794/4890      25   -1.76    0.00     0     64    0  0.000–0.057
+0           2.2    4660/4795.5/4890      25   -0.32    1.48     3     64    0  0.000–0.057
+0            10      4676/4803/4912      25   25.97   27.81    64     64   64  0.943–1.000
+0.05          0    2438/2602.5/2827      25   -1.84    0.00     1     64    0  0.000–0.057
+0.05        2.2      2425/2604/2825      25   -0.91    1.32     3     64    0  0.000–0.057
+0.05         10      2428/2603/2831      25   16.31   25.15    64     64   46  0.599–0.814
+0.1           0    1033/1214.5/1414      25   -1.76    0.00     3     64    0  0.000–0.057
+0.1         2.2      1025/1220/1412      25   -1.27    1.00     7     64    0  0.000–0.057
+0.1          10      1022/1228/1408      25    9.13   22.37    64     64   23  0.253–0.482
+0.2           0           6/32.5/63       7   -5.05    0.00    24      0    0  0.000–0.057
+0.2         2.2            11/33/66       7   -5.02   -1.07    25      0    0  0.000–0.057
+0.2          10            11/34/77       7    0.96    0.99    40      0    0  0.000–0.057
+10 ms with loss 0 failed vs median 0 nonpositive lower endpoint 0
+10 ms with loss 0.05 failed vs median 18 nonpositive lower endpoint 0
+10 ms with loss 0.1 failed vs median 40 nonpositive lower endpoint 3

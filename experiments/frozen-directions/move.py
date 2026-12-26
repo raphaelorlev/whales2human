@@ -86,14 +86,18 @@ class Cue:
         return np.array(new), np.array(increment)
 
 
-def pair_rows(a, b, theta, mode, size):
+def pair_rows(a, b, theta, mode, size, keep_a=None, keep_b=None):
     moved, effect = Cue(a.times, theta).apply(b.times, size, mode)
     keep = moved < 90 * S
     if mode == 'mask':
         nearest = np.searchsorted(a.times, moved)
         padded = np.r_[-S, a.times, 200 * S]
         keep &= np.minimum(moved - padded[nearest], padded[nearest + 1] - moved) >= 8 * MS
-    times = a.times[a.times < 90 * S]
+    keep_other = a.times < 90 * S
+    if keep_a is not None:  # positive control, erasures after generating the response
+        keep_other &= keep_a
+        keep &= keep_b
+    times = a.times[keep_other]
     t = np.r_[times, moved[keep]]
     source = np.r_[np.zeros(len(times), int), np.ones(keep.sum(), int)]
     # Tag each mark with its true increment for scoring the known rule later.
@@ -117,16 +121,18 @@ def pair_rows(a, b, theta, mode, size):
                        unit=unit, u=u, v=v, c=c, known=h + known[p], khz=0, kind='')
 
 
-def survey(pairs, mode, size):
-    rows = [r for a, b, angle in pairs for r in pair_rows(a, b, angle, mode, size)]
+def survey(pairs, mode, size, diagnostic=False):
+    rows = [r for a, b, angle, *mask in pairs for r in pair_rows(a, b, angle, mode, size, *mask)]
     sizes = Counter(r['week'] for r in rows)
     if not rows:
-        return [0, 0, '', '', 0, 0]
+        return [0, 0, '', '', 0, 0] + (['', ''] if diagnostic else [])
+    details = []
     with redirect_stdout(io.StringIO()):
-        gain, enough, passed = evaluate(rows, False)
+        gain, enough, passed = evaluate(rows, False, details)
     ideal = sum(((r['y']-r['H'])**2 - (r['y']-r['known'])**2) / sizes[r['week']]
                 for r in rows) / len(sizes)
-    return [len(rows), len(sizes), f'{gain:.8f}', f'{ideal:.8f}', int(enough), int(passed)]
+    return [len(rows), len(sizes), f'{gain:.8f}', f'{ideal:.8f}', int(enough), int(passed),
+            *([f'{v:.8f}' for v in details] if diagnostic else [])]
 
 
 def main():

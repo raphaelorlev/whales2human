@@ -114,7 +114,7 @@ def group(rows, field):
     return result
 
 
-def evaluate(rows, show_dates):
+def evaluate(rows, show_dates, diagnostic=None):
     weeks = group(rows, 'week')
     sites = group(rows, 'site')
     files = Counter((r['recording'], r['recorder']) for r in rows)
@@ -192,6 +192,8 @@ def evaluate(rows, show_dates):
     print('insufficient support' if not supported else 'candidate' if passed else 'retire')
     if clean * 2.2**2 < 1:
         print('weak small-signal sensitivity')
+    if diagnostic is not None:
+        diagnostic.extend([zero - phase, lo])
     return real, supported, supported and passed
 
 
