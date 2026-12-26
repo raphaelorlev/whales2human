@@ -8,6 +8,8 @@
 
 **Most of it is what the place has in common for an hour or two.** Take out what whales in other recordings within two hours foretell, and little is left at either distance: [pace +0.06 near and +0.05 far](../experiments/moves-together/weights.txt). Any value that the whole site shares gives this picture, from one big group or common prey to the sound conditions at the recorder. We cannot tell which.
 
+> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right verticals far whales give +0.68 (0.32 to 1.11) for course and +0.27 (0.14 to 0.44) for pace over all three seasons, not +0.70 and +0.30. In the [table of depths](#depth-for-the-record) 2018-2019 becomes +0.26 (0.06 to 0.50) and not +0.38. The planned test had other landers and does not change.
+
 **How far it reaches is open.** Inside the Gulf of Maine whales at two stations 85 km apart or more show no common pace, +0.03 (-0.03 to +0.10). But two whales heard together there are not shown to share one either, [+0.22 (-0.15 to +0.58)](#the-same-question-inside-one-sea-basin), so no drop is shown. Off the coast they do, +0.33 against +0.05, but [that difference hangs on how days are weighed](#how-far-at-most-the-next-station). Between 5 and 85 km we know nothing.
 
 **It shows no contact between whales**, and rules none out.
@@ -42,7 +44,7 @@ With the [right range](#the-range-was-slightly-wrong) ([output](../experiments/m
 
 ## The range was slightly wrong
 
-@GusevV1987 [saw](https://github.com/DenisSergeevitch/whales2human/pull/2150#issuecomment-7996838637) that our programs turned the horizontal range into a horizontal range a second time. It makes near whales nearer, half of them by less than 2%. The [correction](https://github.com/abarsegov/whales2human/blob/5b403ccf4090797011a107de02b28685d68a4d74/experiments/adeon/range-fix.md) of the programs is [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), not on `main` yet. The tables in `range-fix/` can be made again only with it. The table above and the figure have the right range. **As first scored:**
+@GusevV1987 [saw](https://github.com/DenisSergeevitch/whales2human/pull/2150#issuecomment-7996838637) that our programs turned the horizontal range into a horizontal range a second time. It makes near whales nearer, half of them by less than 2%. The [correction](../experiments/adeon/range-fix.md) of the programs is [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), merged on 25 December. The tables in `range-fix/` can be made again with it. The table above and the figure have the right range. **As first scored:**
 
 | 97.5% intervals | Closer than 1.5 km | 3 km apart or more | Near less far |
 | --- | --- | --- | --- |

@@ -1,0 +1,18 @@
+test
+  earlier and later whale: +0.29 (+0.23 to +0.42), 3081 pairs, 634 later whales on 50 days
+  without 10 and 11 September 2018: +0.32 (+0.17 to +0.46), 394 pairs, 234 later whales on 48 days
+  less the usual course of the day and strangers at the spot: +0.29 (+0.22 to +0.43), 2713 pairs, 583 later whales on 48 days
+  HELD
+without a vote
+  1 to 5 min later: +0.35 (+0.27 to +0.47), 1358 pairs, 484 later whales on 44 days
+  5 to 15 min later: +0.20 (-0.18 to +0.32), 1071 pairs, 349 later whales on 20 days
+  15 to 25 min later: +0.15 (+0.04 to +0.62), 517 pairs, 208 later whales on 15 days
+  25 to 45 min later: +0.03 (-0.00 to +0.16), 135 pairs, 52 later whales on 3 days
+  0 to 2 km apart: +0.42 (+0.29 to +0.51), 878 pairs, 431 later whales on 44 days
+  2 to 3 km apart: +0.15 (-0.15 to +0.27), 711 pairs, 330 later whales on 23 days
+  3 to 4 km apart: +0.20 (+0.13 to +0.68), 654 pairs, 271 later whales on 15 days
+  4 to 20 km apart: +0.26 (-0.49 to +0.47), 838 pairs, 169 later whales on 8 days
+  ble508 alone: +0.28 (+0.24 to +0.45), 2890 pairs, 497 later whales on 13 days
+  ble501 alone: +0.54 (+0.23 to +0.82), 44 pairs, 36 later whales on 8 days
+  sav509 alone: +0.16 (-0.18 to +0.55), 66 pairs, 39 later whales on 11 days
+  forecast 0.34 times the mean of the earlier whales, the number taken from the first seasons: 12% of the squared error (7% to 18%)

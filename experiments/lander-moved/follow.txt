@@ -1,0 +1,6 @@
+to 25 September 2019    2376 whales, middle misfit of the echo +0.2 degrees, beyond 5 degrees 14.1%, taken out 13.5%
+3 to 23 October 2019     758 whales, middle misfit of the echo +1.5 degrees, beyond 5 degrees 26.1%, taken out 23.2%
+from 28 October 2019     904 whales, middle misfit of the echo +2.4 degrees, beyond 5 degrees 11.2%, taken out 9.5%
+from 5 November 2019     232 whales, middle misfit of the echo +1.7 degrees, beyond 5 degrees 11.6%, taken out 9.9%
+4000 whales before, 4270 now, 3664 with an echo that fits
+999 recordings in which the first program had found no whale, not followed again. 17 of them would now have 36 whales

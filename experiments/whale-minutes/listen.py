@@ -40,12 +40,18 @@ def recorders():
     return {r["recorder"]: r for r in csv.DictReader((HERE / "recorders.csv").open())}
 
 
+def ends(r):
+    """The hydrophones at the ends of the arms x, y and up. At six recorders in and before the Gulf of Maine the two level ones have changed places, as ships show
+    (gulf/recorders.csv)"""
+    level = [h for h in (1, 2, 3) if h != int(r["corner"]) - 1]
+    return (level[::-1] if r.get("swapped") == "yes" else level) + [0]
+
+
 def shape(recorder):
     """The matrix that makes delays along the three arms (in m) of what lander.detect gives. By the guide of the makers three arms of about 50 cm stand at right angles, one of them
-    upright with hydrophone 1 on top. x points along the arm of hydrophone 2, y along the other one"""
-    corner = int(recorders()[recorder]["corner"]) - 1
-    ends = [h for h in (1, 2, 3) if h != corner] + [0]
-    return np.stack([lander.VERT[h] - lander.VERT[corner] for h in ends])
+    upright with hydrophone 1 on top. x points along the arm of hydrophone 2, y along the other one, or x along the other one where they are swapped"""
+    r = recorders()[recorder]
+    return np.stack([lander.VERT[h] - lander.VERT[int(r["corner"]) - 1] for h in ends(r)])
 
 
 def vertical(r):

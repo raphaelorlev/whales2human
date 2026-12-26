@@ -1,0 +1,8 @@
+Lowest and highest line of a bout, 30 ms or more apart: 67 pairs at 67 bouts. Likeness -0.067 in the middle, -0.339 to +0.109. Two whales, below zero by two standard errors or more: 51; one whale, above zero by as much: 1; open: 15. Against empty delays -0.001
+
+All pairs by the distance of their lines
+   0 to 5 ms: 2 pairs at 2 bouts. Likeness -0.056 in the middle, -0.083 to -0.029. Two whales, below zero by two standard errors or more: 1; one whale, above zero by as much: 0; open: 1. Against empty delays -0.000
+   5 to 14 ms: 7 pairs at 7 bouts. Likeness -0.042 in the middle, -0.391 to +0.142. Two whales, below zero by two standard errors or more: 4; one whale, above zero by as much: 2; open: 1. Against empty delays -0.000
+   14 to 30 ms: 12 pairs at 12 bouts. Likeness -0.084 in the middle, -0.271 to -0.020. Two whales, below zero by two standard errors or more: 11; one whale, above zero by as much: 0; open: 1. Against empty delays -0.002
+   30 to 100 ms: 58 pairs at 45 bouts. Likeness -0.071 in the middle, -0.286 to +0.011. Two whales, below zero by two standard errors or more: 45; one whale, above zero by as much: 0; open: 13. Against empty delays -0.001
+   100 to 1000 ms: 67 pairs at 38 bouts. Likeness -0.050 in the middle, -0.339 to +0.151. Two whales, below zero by two standard errors or more: 44; one whale, above zero by as much: 2; open: 21. Against empty delays +0.000

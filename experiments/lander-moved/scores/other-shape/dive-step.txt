@@ -1,0 +1,9 @@
+  all      525 whales on their way down on 55 days, 208 pairs in one file on 27 days
+  ble384   525 whales on their way down on 55 days, 208 pairs in one file on 27 days
+  ALL                                          72 pairs within 3 min,   93.7 by chance. For 100 whales -4.1 (-7.5 to -0.2), 525 whales, 55 days
+  -> APART
+  minutes apart 0-1 1-2 2-3 3-5 5-8 8-12 12-20: [25 21 26 46 47 36  7]
+  less than 1.5 km apart                       30 pairs within 3 min,   41.4 by chance. For 100 whales -2.2 (-4.6 to +0.7), 525 whales, 55 days
+  1.5 km apart or more                         42 pairs within 3 min,   52.4 by chance. For 100 whales -2.0 (-4.7 to +0.9), 525 whales, 55 days
+  bearings 25 degrees apart or more            47 pairs within 3 min,   62.7 by chance. For 100 whales -3.0 (-5.4 to +0.2), 525 whales, 55 days
+  ble384                                       72 pairs within 3 min,   93.7 by chance. For 100 whales -4.1 (-7.5 to -0.2), 525 whales, 55 days

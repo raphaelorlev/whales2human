@@ -1,0 +1,4 @@
+200 tries of 814 calls drawn from 58 encounters at phr_a_04 and phr_b_13. In each the ranges come from 300 draws
+as known: rules 1 to 4 hold in 100, 84, 96, 83 of 100 tries and are undecided in 0, 12, 0, 0. In the middle: told apart by rule 2 0.79, with a second hump 0.74, by rule 3 0.71; 93 and 36 pairs with one and two spacings, 46 and 12 with a second hump, 87 and 22 next calls
+half deaf: rules 1 to 4 hold in 0, 4, 53, 8 of 100 tries and are undecided in 0, 2, 28, 78. In the middle: told apart by rule 2 0.56, with a second hump 0.54, by rule 3 0.72; 93 and 36 pairs with one and two spacings, 46 and 12 with a second hump, 22 and 22 next calls
+no link: rules 1 to 4 hold in 100, 4, 0, 60 of 100 tries and are undecided in 0, 3, 0, 0. In the middle: told apart by rule 2 0.55, with a second hump 0.54, by rule 3 0.54; 93 and 36 pairs with one and two spacings, 46 and 12 with a second hump, 88 and 22 next calls

@@ -1,0 +1,20 @@
+encounter, recordings, codas, by chance, whales, with pulses | codas moved: pairs, pauses, losses | bouts and pairs with a pace
+BLE2018-384  20181129T030618Z  33   68  11  110   42 |  107.0 0.114 0.044 |  17.8  28.1
+BLE2018-384  20190416T140618Z  29   80   2   57   27 |   94.4 0.117 0.067 |  12.4  16.5
+all: 201 pairs, 30 bouts. SD of the moves: pause 0.0242, log pace 0.0177
+planted: more pauses among whales that would not have paused, read as in T-2256
+  0.00: found 0%, excluded 0%, open 100%
+  0.03: found 0%, excluded 0%, open 100%
+  0.05: found 0%, excluded 0%, open 100%
+  0.08: found 0%, excluded 0%, open 100%
+  0.10: found 0%, excluded 0%, open 100%
+  0.15: found 0%, excluded 0%, open 100%
+  0.20: found 0%, excluded 0%, open 100%
+planted: a change of pace in every listener, read as in T-1415
+  change 0.00: undetermined 100%
+  change 0.02: undetermined 100%
+  change 0.03: undetermined 100%
+  change 0.04: undetermined 100%
+  change 0.05: undetermined 100%
+  change 0.07: undetermined 100%
+  change 0.10: undetermined 100%

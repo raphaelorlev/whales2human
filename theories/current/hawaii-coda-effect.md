@@ -4,6 +4,8 @@
 
 **No answer: too few cases.** The plan asked for 60 bouts of codas on 6 new dates, each with a second whale clicking at the time. NOAA's 2017 survey off Hawaii gave 2 bouts on 2 dates. Outside the dates we had already used, the survey has only about one encounter, on 4 September, in which a second whale is clicking when a coda comes. Even there we expected only 3 or 4 bouts.
 
+**Tried in another sea, 26 December 2026, without an answer.** Recorders off the eastern United States gave 90 bouts, but most of the runs of clicks taken for codas there were probably none ([T-3099](../failed/coda-listeners.md)).
+
 > **We scored before reading the maintainer's review.** It came at 15:11 UTC and asked for two fixes before any held-out run: encounters instead of dates, and a fixed input. We computed the expected number of bouts at 15:20 and scored right after. Both fixes were made after the score and are marked **post hoc** below. The reading is the same: too few cases.
 
 ## The question

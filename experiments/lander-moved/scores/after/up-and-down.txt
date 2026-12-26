@@ -1,0 +1,20 @@
+602 recordings with a whale, 423 with two or more
+vertical  within 3 min  +0.162 (+0.077 to +0.274)  891 pairs, 10908 products, 25 station-days
+turn      0 min apart  -0.033 (-0.123 to +0.048)  265 pairs, 1305 minutes, 18 station-days
+turn      1 min apart  +0.042 (-0.015 to +0.118)  267 pairs, 2285 minutes, 18 station-days
+turn      2 min apart  +0.023 (-0.050 to +0.101)  267 pairs, 1931 minutes, 18 station-days
+turn      3 min apart  -0.071 (-0.178 to +0.011)  267 pairs, 1501 minutes, 18 station-days
+turn      4 min apart  +0.003 (-0.137 to +0.138)  221 pairs, 1034 minutes, 18 station-days
+turn      5 min apart  -0.090 (-0.220 to +0.022)  197 pairs, 674 minutes, 18 station-days
+vertical  0 min apart  +0.111 (+0.035 to +0.204)  813 pairs, 2140 minutes, 25 station-days
+vertical  1 min apart  +0.163 (+0.082 to +0.271)  831 pairs, 3620 minutes, 25 station-days
+vertical  2 min apart  +0.187 (+0.086 to +0.331)  792 pairs, 2930 minutes, 24 station-days
+vertical  3 min apart  +0.177 (+0.072 to +0.315)  717 pairs, 2218 minutes, 22 station-days
+vertical  4 min apart  +0.062 (-0.019 to +0.147)  522 pairs, 1508 minutes, 19 station-days
+vertical  5 min apart  +0.073 (-0.015 to +0.152)  430 pairs, 1015 minutes, 19 station-days
+turn      same minute, 15 to 40 degrees apart  -0.034 (-0.150 to +0.078)  118 pairs, 18 station-days
+vertical  same minute, 15 to 40 degrees apart  +0.096 (-0.014 to +0.199)  328 pairs, 23 station-days
+turn      same minute, 40 to 90 degrees apart  +0.025 (-0.198 to +0.265)  91 pairs, 16 station-days
+vertical  same minute, 40 to 90 degrees apart  +0.111 (+0.004 to +0.236)  313 pairs, 19 station-days
+turn      same minute, 90 to 180 degrees apart  -0.110 (-0.385 to +0.065)  56 pairs, 11 station-days
+vertical  same minute, 90 to 180 degrees apart  +0.071 (-0.095 to +0.245)  172 pairs, 13 station-days

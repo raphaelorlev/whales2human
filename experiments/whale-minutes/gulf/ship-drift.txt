@@ -1,0 +1,12 @@
+ship_drift.py of @abarsegov, https://github.com/abarsegov/whales2human/blob/464ca6973aa/experiments/newcomer-course/ship_drift.py, on gulf/all
+  AEON2ECS-507 north at   -75.6, 11 of 18 passages,  14 stretches, root mean square 0.68 degrees a minute
+  AEON4-504    north at   +13.0, 49 of 60 passages,  44 stretches, root mean square 0.73 degrees a minute
+  AEON4JOB-929 north at    -9.7, 43 of 50 passages,  38 stretches, root mean square 0.46 degrees a minute
+  AEON5WIB-696 north at  +177.5, 30 of 39 passages,  22 stretches, root mean square 0.92 degrees a minute
+the same on gulf/ours
+  2022         north at  -141.8, 20 of 28 passages,  24 stretches, root mean square 0.78 degrees a minute
+  2023         north at  +123.0,  9 of 14 passages,  18 stretches, root mean square 0.65 degrees a minute
+  2024         north at  -142.2, 22 of 23 passages,  41 stretches, root mean square 0.58 degrees a minute
+  AE22023-705  north at   +87.6,  9 of  9 passages,  10 stretches, root mean square 0.41 degrees a minute
+  AEON4JOB-929 north at   -10.5, 18 of 23 passages,  14 stretches, root mean square 0.54 degrees a minute
+  AEON5WIB-696 north at  +178.6, 71 of 94 passages,  70 stretches, root mean square 0.80 degrees a minute

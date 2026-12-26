@@ -1,0 +1,41 @@
+example ('2017-07-16', 1080, 52, 55) seconds (0.66372, 0.68812, 0.66233, 0.58016) (0.66372, 0.68812, 0.66233, 0.5827) (0.66372, 0.68812, 0.66233, 0.5827)
+2017-07-16 705 tracks 43652 clicks
+parent 1971 rows 839 B times
+prefix 1778 rows 772 B times
+lost 252 new 59
+{'A': 1132, 'B': 1366, 'changed': 1721, 'full_faster': 1920, 'full_faster_jump': 47, 'full_faster_missing': 760, 'full_other': 1414, 'full_other_jump': 45, 'full_other_missing': 511, 'prefix_faster': 1744, 'prefix_faster_jump': 34, 'prefix_faster_missing': 716, 'prefix_other': 1312, 'prefix_other_jump': 42, 'prefix_other_missing': 486, 'reclassified': 286, 'short': 92, 'unfinished': 1675, 'vanished': 151}
+B times changed 589 complete rows 1820 median and p90 max difference (ms) [ 2.84  16.443]
+example ('2017-09-18', 6350, 57, 59) seconds (0.58732, 0.55832, 0.65062, 0.6303) (0.58732, 0.55832, 0.65062, 0.63088) (0.58732, 0.55812, 0.65062, 0.63088)
+2017-09-18 837 tracks 47143 clicks
+parent 1598 rows 687 B times
+prefix 1531 rows 663 B times
+lost 120 new 53
+{'A': 843, 'B': 1018, 'changed': 1310, 'full_faster': 1731, 'full_faster_jump': 26, 'full_faster_missing': 773, 'full_other': 1265, 'full_other_jump': 30, 'full_other_missing': 569, 'prefix_faster': 1647, 'prefix_faster_jump': 26, 'prefix_faster_missing': 745, 'prefix_other': 1223, 'prefix_other_jump': 25, 'prefix_other_missing': 543, 'reclassified': 281, 'short': 60, 'unfinished': 1253, 'vanished': 56}
+B times changed 448 complete rows 1542 median and p90 max difference (ms) [ 2.33 12.88]
+example ('2017-10-28', 1430, 16, 22) seconds (0.5257, 0.53461, 0.49566, 0.51334) (0.5257, 0.53461, 0.49566, 0.51266) (0.5257, 0.53461, 0.49566, 0.51266)
+2017-10-28 2020 tracks 116625 clicks
+parent 3923 rows 1464 B times
+prefix 3449 rows 1323 B times
+lost 612 new 138
+{'A': 1999, 'B': 2525, 'changed': 3238, 'full_faster': 4460, 'full_faster_jump': 86, 'full_faster_missing': 2159, 'full_other': 3502, 'full_other_jump': 68, 'full_other_missing': 1726, 'prefix_faster': 4226, 'prefix_faster_jump': 82, 'prefix_faster_missing': 2168, 'prefix_other': 3192, 'prefix_other_jump': 67, 'prefix_other_missing': 1652, 'reclassified': 945, 'short': 254, 'unfinished': 3034, 'vanished': 314}
+B times changed 964 complete rows 3609 median and p90 max difference (ms) [ 3.66 18.2 ]
+parent 2017-07-16 n=1971 mse=0.009565312 vs 0.009580928 gain=-0.16326155% worse=1025 worst=('2017-07-16', 1940, 146, 148) actual=-0.214321 base=-0.007630 added=0.002758
+parent 2017-09-18 n=1598 mse=0.004987260 vs 0.004982925 gain=0.08692967% worse=825 worst=('2017-09-18', 10810, 597, 599) actual=0.246292 base=0.039824 added=0.037222
+parent 2017-10-28 n=3923 mse=0.008162033 vs 0.008160614 gain=0.01738307% worse=1987 worst=('2017-10-28', 14080, 1987, 1988) actual=-0.200478 base=0.004508 added=0.009341
+parent rows=-0.01530714% dates=-0.01964960% omit=-0.07293924% to 0.05215637%
+history 2017-07-16 n=1778 mse=0.010035925 vs 0.010111447 gain=-0.75251517% worse=972 worst=('2017-07-16', 5120, 617, 618) actual=0.289469 base=-0.014281 added=-0.021559
+history 2017-09-18 n=1531 mse=0.005479508 vs 0.005478166 gain=0.02449854% worse=755 worst=('2017-09-18', 9710, 418, 409) actual=-0.155978 base=-0.009594 added=-0.004328
+history 2017-10-28 n=3449 mse=0.007812643 vs 0.007804800 gain=0.10039017% worse=1623 worst=('2017-10-28', 13760, 1913, 1907) actual=0.273824 base=-0.028318 added=-0.032784
+history rows=-0.14119844% dates=-0.20920882% omit=-0.36400832% to 0.06244435%
+context 2017-07-16 n=1778 mse=0.010076850 vs 0.010157965 gain=-0.80495907% worse=977 worst=('2017-07-16', 5120, 617, 618) actual=0.289469 base=-0.014493 added=-0.022035
+context 2017-09-18 n=1531 mse=0.005496682 vs 0.005494721 gain=0.03567843% worse=740 worst=('2017-09-18', 9710, 418, 409) actual=-0.155978 base=-0.009510 added=-0.004911
+context 2017-10-28 n=3449 mse=0.007831123 vs 0.007824431 gain=0.08545467% worse=1635 worst=('2017-10-28', 13760, 1913, 1907) actual=0.273824 base=-0.032649 added=-0.036099
+context rows=-0.16008588% dates=-0.22794199% omit=-0.38464032% to 0.06056655%
+recent 2017-07-16 n=1086 mse=0.009635022 vs 0.009633222 gain=0.01867966% worse=527 worst=('2017-07-16', 2000, 151, 147) actual=-0.263658 base=-0.001772 added=-0.000721
+recent 2017-09-18 n=874 mse=0.005755124 vs 0.005759653 gain=-0.07869351% worse=440 worst=('2017-09-18', 10110, 497, 490) actual=-0.161772 base=-0.036716 added=-0.029638
+recent 2017-10-28 n=1764 mse=0.008098929 vs 0.008077914 gain=0.25948543% worse=800 worst=('2017-10-28', 14110, 1988, 1998) actual=0.219904 base=0.037661 added=0.033222
+recent rows=0.10989266% dates=0.06649053% omit=-0.03000693% to 0.13908255%
+older 2017-07-16 n=1086 mse=0.009635022 vs 0.009661734 gain=-0.27723993% worse=572 worst=('2017-07-16', 3860, 354, 358) actual=0.148868 base=-0.055449 added=-0.060659
+older 2017-09-18 n=874 mse=0.005755124 vs 0.005759125 gain=-0.06951974% worse=434 worst=('2017-09-18', 10110, 497, 490) actual=-0.161772 base=-0.036716 added=-0.028856
+older 2017-10-28 n=1764 mse=0.008098929 vs 0.008077441 gain=0.26532759% worse=803 worst=('2017-10-28', 14110, 1981, 1998) actual=0.219904 base=0.037160 added=0.031572
+older rows=0.02851639% dates=-0.02714403% omit=-0.17337983% to 0.09790393%

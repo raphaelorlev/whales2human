@@ -1,0 +1,9 @@
+spread per bout 0.093, at moved times 0.110, p 0.82
+100% of the encounters change by +4% or -4%: found in 51%
+100% of the encounters change by +6% or -6%: found in 91%
+100% of the encounters change by +8% or -8%: found in 100%
+100% of the encounters change by +10% or -10%: found in 100%
+50% of the encounters change by +4% or -4%: found in 26%
+50% of the encounters change by +6% or -6%: found in 56%
+50% of the encounters change by +8% or -8%: found in 79%
+50% of the encounters change by +10% or -10%: found in 92%

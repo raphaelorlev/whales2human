@@ -1,0 +1,75 @@
+2822 calls, 1589 readable, in 120 encounters
+
+goes down for sure: fast 1 of 71 (0% to 8%), slower 2 of 60 (0% to 12%), p = 0.91 that fast is not higher
+goes down, or deep with its way unknown: fast 4 of 71 (2% to 14%), slower 5 of 60 (3% to 18%), p = 0.83 that fast is not higher
+deep fast callers whose way is known: 6, going down 1, level 2, up 3
+fast callers on the way down at most: 44% (bar 67%), when this test notices 32% of them
+by the program: does not carry over 
+
+with the eye's reading of the echoes
+goes down for sure: fast 0 of 71 (0% to 5%), slower 1 of 60 (0% to 9%), p = 1 that fast is not higher
+goes down, or deep with its way unknown: fast 2 of 71 (0% to 10%), slower 3 of 60 (1% to 14%), p = 0.87 that fast is not higher
+deep fast callers whose way is known: 4, going down 0, level 2, up 2
+fast callers on the way down at most: 31% (bar 67%), when this test notices 32% of them
+by the eye: does not carry over 
+
+only calls that the first look heard itself, each with the same chance wherever it is made
+goes down for sure: fast 1 of 30 (0% to 17%), slower 0 of 21 (0% to 16%), p = 0.59 that fast is not higher
+goes down, or deep with its way unknown: fast 3 of 30 (2% to 27%), slower 0 of 21 (0% to 16%), p = 0.19 that fast is not higher
+deep fast callers whose way is known: 1, going down 1, level 0, up 0
+fast callers on the way down at most: 84% (bar 67%), when this test notices 32% of them
+by these calls: undecided 
+
+second count
+a whale leaves the surface, by the program: fast 6 of 71 (3% to 17%), slower 3 of 60 (1% to 14%), p = 0.34 that fast is not higher
+a whale leaves the surface, by the eye: fast 9 of 71 (6% to 23%), slower 4 of 60 (2% to 16%), p = 0.2 that fast is not higher
+
+VERDICT on fast calls and diving: undecided 
+
+third count
+all windows of two hours: a whale leaves the surface around the call in 7 of 80 encounters, 6.3 by chance, p = 0.45
+the windows up to 20 minutes away: a whale leaves the surface around the call in 7 of 80 encounters, 6.1 by chance, p = 0.42
+
+VERDICT on calls and leaving the surface: not held 
+
+Without a vote
+third count, a fast call: 5 of 48, 4.2 by chance, p = 0.42
+third count, a slower call: 2 of 32, 2.1 by chance, p = 0.65
+third count, whales that reach the surface: 2 of 80, 1.4 by chance, p = 0.41
+third count, time turned round: 0 of 80, 0.3 by chance, p = 1
+fast, 48 encounters: a whale leaves in the four minutes before the call in 3, in the two minutes after it in 3
+slower, 32 encounters: a whale leaves in the four minutes before the call in 2, in the two minutes after it in 0
+by window, minutes from the call to its middle: -55:13/77 -49:9/78 -43:4/77 -37:8/78 -31:5/77 -25:5/78 -19:2/81 -13:6/79 -7:4/79 -1:7/80 5:9/80 11:11/80 17:3/80 23:11/81 29:3/74 35:5/74 41:2/77 47:3/78 53:11/79
+whales that leave, by the two minutes that begin so many minutes from the call: -20:1 -18:0 -16:2 -14:1 -12:4 -10:0 -8:4 -6:0 -4:2 -2:3 0:3 2:3 4:2 6:5 8:6 10:3 12:3 14:1 16:1 18:1
+deep, whichever way: fast 9 of 71 (6% to 23%), slower 8 of 60 (6% to 25%), p = 0.65 that fast is not higher
+without the look: deep: fast 9 of 77 (5% to 21%), slower 8 of 64 (6% to 23%), p = 0.66 that fast is not higher
+cleaner calls only (-27 dB): deep: fast 9 of 59 (7% to 27%), slower 8 of 48 (7% to 30%), p = 0.68 that fast is not higher
+a later echo counts as well: fast 14 of 71 (11% to 31%), slower 9 of 60 (7% to 27%), p = 0.32 that fast is not higher
+time turned round: fast 0 of 71 (0% to 5%), slower 0 of 60 (0% to 6%), p = 1 that fast is not higher
+fast calls most like 5R1: deep: fast 3 of 13 (5% to 54%), slower 8 of 60 (6% to 25%), p = 0.3 that fast is not higher
+fast calls that are quick even fives (T-2597): going down for sure: fast 0 of 19 (0% to 18%), slower 2 of 60 (0% to 12%), p = 1 that fast is not higher
+  callers going down: 5 of 15 readable calls are quick even fives, 8 start fast, 9 encounters
+  callers at one depth: 10 of 31 readable calls are quick even fives, 18 start fast, 11 encounters
+  callers going up: 5 of 22 readable calls are quick even fives, 13 start fast, 11 encounters
+  callers whose way is unknown: 21 of 77 readable calls are quick even fives, 50 start fast, 25 encounters
+  callers without an echo: 470 of 1421 readable calls are quick even fives, 859 start fast, 86 encounters
+every readable call: deep: fast 89 of 948 in 73 encounters (6% to 15%), slower 56 of 618 in 60 encounters (6% to 13%)
+every readable call: going down for sure: fast 8 of 948 in 73 encounters (0% to 2%), slower 7 of 618 in 60 encounters (0% to 3%)
+every readable call: deep and going up: fast 13 of 948 in 73 encounters (0% to 3%), slower 9 of 618 in 60 encounters (1% to 3%)
+every readable call: deep and level: fast 18 of 948 in 73 encounters (1% to 4%), slower 13 of 618 in 60 encounters (1% to 5%)
+only calls that lie in the pieces of the first look: deep: fast 4 of 42 in 30 encounters (2% to 20%), slower 2 of 25 in 21 encounters (0% to 22%)
+only calls that lie in the pieces of the first look: going down for sure: fast 1 of 42 in 30 encounters (0% to 8%), slower 0 of 25 in 21 encounters (0% to 0%)
+only calls that lie in the pieces of the first look: deep and going up: fast 0 of 42 in 30 encounters (0% to 0%), slower 0 of 25 in 21 encounters (0% to 0%)
+only calls that lie in the pieces of the first look: deep and level: fast 0 of 42 in 30 encounters (0% to 0%), slower 1 of 25 in 21 encounters (0% to 11%)
+  place S1: deep: fast 1 of 6 (0% to 64%), slower 1 of 5 (1% to 72%), p = 0.82 that fast is not higher
+  place S1 moved: deep: fast 0 of 11 (0% to 28%), slower 1 of 11 (0% to 41%), p = 1 that fast is not higher
+  place S3: deep: fast 0 of 6 (0% to 46%), slower 0 of 1 (0% to 98%), p = 1 that fast is not higher
+  place S3 moved: deep: fast 1 of 18 (0% to 27%), slower 1 of 16 (0% to 30%), p = 0.79 that fast is not higher
+  place S6: deep: fast 3 of 13 (5% to 54%), slower 2 of 11 (2% to 52%), p = 0.59 that fast is not higher
+  place S7: deep: fast 0 of 4 (0% to 60%), slower 1 of 1 (2% to 100%), p = 1 that fast is not higher
+  place S9: deep: fast 4 of 10 (12% to 74%), slower 2 of 10 (3% to 56%), p = 0.31 that fast is not higher
+  place S9 moved: deep: fast 0 of 3 (0% to 71%), slower 0 of 5 (0% to 52%), p = 1 that fast is not higher
+  season dep01: deep: fast 0 of 8 (0% to 37%), slower 0 of 3 (0% to 71%), p = 1 that fast is not higher
+  season dep02: deep: fast 6 of 21 (11% to 52%), slower 3 of 16 (4% to 46%), p = 0.38 that fast is not higher
+  season dep03: deep: fast 1 of 23 (0% to 22%), slower 4 of 25 (5% to 36%), p = 0.97 that fast is not higher
+  season dep04: deep: fast 2 of 19 (1% to 33%), slower 1 of 16 (0% to 30%), p = 0.57 that fast is not higher

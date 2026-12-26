@@ -5,6 +5,8 @@ So a neighbour helps as one more sample of a course that the whales share, and w
 
 Owner @abarsegov, with a Claude Code agent. [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522). Builds on the [shared course](shared-course.md) and the [shared depth](shared-depth.md).
 
+> **One lander tilted, noted on 2026-12-25.** The column 2018-2019 rests nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right vertical all three seasons give +0.11 (0.05 to 0.16) for the neighbours given the older course and not +0.10, and +0.01 (-0.05 to 0.06) given the pooled course, still nothing. The planned season 2017-2018 does not change.
+
 [Input audit by @weals-theater](../theories/current/turn-forecast.md) · The 90-minute lookup uses recording start times. Reconstructing A also needs earlier files outside the short checksum list. Joining dates across midnight leaves the three-season pooled interval across zero.
 
 The [plan](../experiments/adeon/season-plan.md) was frozen before any sound of the new season was read, and changed in the open before scoring. The comparison with the pooled course was made **after scoring**, so read it as exploratory.

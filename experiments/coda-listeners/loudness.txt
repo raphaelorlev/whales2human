@@ -1,0 +1,9 @@
+156 codas in 59 recordings, 15 without enough of their clicks. 150 pairs at a moved time
+93% can be measured. Size of the change: middle 1.58 dB, over 6 dB in 4.2%
+mean size of the change: 2.10 dB, SD of the moves 0.165
+  5% of the listeners change by 6 dB more, up or down: seen (p <= .05) in 24% of the moves
+  5% of the listeners change by 10 dB more, up or down: seen (p <= .05) in 60% of the moves
+  10% of the listeners change by 6 dB more, up or down: seen (p <= .05) in 62% of the moves
+  10% of the listeners change by 10 dB more, up or down: seen (p <= .05) in 97% of the moves
+  20% of the listeners change by 6 dB more, up or down: seen (p <= .05) in 98% of the moves
+  20% of the listeners change by 10 dB more, up or down: seen (p <= .05) in 100% of the moves

@@ -1,0 +1,40 @@
+224 calls at cross_a_02, hawaii_k_17, hawaii_k_28, hawaii_k_29, hawaii_k_33, hawaii_k_36, kauai_a_02, kauai_a_05, saipan_a_03, saipan_a_05, saipan_a_06, saipan_a_07, 5 of them echoes in the list, 219 counted, 131 pairs up to 60 s apart
+
+1. IS THERE A FINGERPRINT? 66 of 100 calls are steady (asked: 50 or more), and 1.0 of 100 are alike with a call an hour or more away (asked: at most 2). HELD
+2. JUDGED BY THE SPACING of the whale's own pulses, at equal age, pairs up to 20 s apart: 2 with one spacing, 2 with two, in 3 encounters. The fingerprint tells them apart 0.00 (0.00 to 0.00; 0.00 to 0.00) (asked: 0.65 or more, both ranges above .50), evened out 0.50 (0.50 to 0.50; 0.00 to 1.00) (asked: 0.60 or more). With spacings that show a second hump at twice the time, as pulses of a head do, 1 and 1 pairs: nan (nan to nan; nan to nan) (asked: 0.60 or more). UNDECIDED
+3. JUDGED BY THE ROW of pulses, at equal age, steady calls: 26 pairs alike, 14 not alike, in 20 encounters. Told apart 0.62 (0.39 to 0.89; 0.42 to 0.87) (asked: 0.65 or more, both ranges above .50), evened out 0.70 (0.50 to 0.93; 0.49 to 0.89) (asked: 0.60 or more). UNDECIDED
+4. WHO CALLS NEXT after a pause of 0.6 to 2.5 s? From the same place 86 (57 to 100; 57 to 100) of 100, 7 next calls between steady calls (asked: both lower ends above 50). With the same spacing 50 (0 to 100; 0 to 100) of 100, 2 next calls with two clear spacings (asked: both lower ends above 37). UNDECIDED
+
+Without a vote
+   rule 2 without regard to age: 0.25 (0.00 to 0.50; 0.00 to 1.00), and an ear that knows only the time, the younger the more alike: 0.25 (0.00 to 0.50; 0.00 to 1.00). At equal age that ear reaches 0.50
+   rule 2 by an ear that knows only how steady the two calls are: 0.00 (0.00 to 0.00; 0.00 to 0.00)
+   rule 3 by an ear that knows only how steady the two rows are: 0.40 (0.11 to 0.60; 0.18 to 0.59)
+   rule 2 by an ear that knows only the loudness, the nearer the more alike: 0.00 (0.00 to 0.00; 0.00 to 0.00). The fingerprint less that: 0.00 (0.00 to 0.00; 0.00 to 0.00)
+   rule 2 by the row of pulses, which holds the spacing itself: 0.50 (0.50 to 0.50; 0.00 to 1.00)
+   pairs alike: one spacing in 0 of 1
+   pairs between: one spacing in 0 of 0
+   pairs not alike: one spacing in 2 of 3, 67 (0 to 100; 0 to 100) of 100
+   by chance, two calls of one encounter more than five minutes apart: one spacing in 22 of 100, 104 pairs
+
+Next call after a pause of    steady pairs   alike   not alike  |  clear pairs   one spacing
+    0.3 to 0.6 s                     0          -         -      |        0            - 
+    0.6 to 1.5 s                     6        100%        0%     |        1            0%
+    1.5 to 2.5 s                     1          0%      100%     |        1          100%
+    2.5 to   5 s                    10         70%       30%     |        1            0%
+      5 to  10 s                    10         50%       50%     |        0            - 
+     10 to  20 s                    13         23%       38%     |        1          100%
+     20 to  60 s                    23         30%       57%     |        5           40%
+
+Recorder        calls  steady  clear spacing   pairs with one, two spacings   told apart
+   cross_a_02       2   100%      50%               0    0                nan
+   hawaii_k_17      3    67%      33%               0    0                nan
+   hawaii_k_28      3   100%       0%               0    0                nan
+   hawaii_k_29     42    93%       2%               0    0                nan
+   hawaii_k_33     40     0%       0%               0    0                nan
+   hawaii_k_36     23    26%       0%               0    0                nan
+   kauai_a_02       2   100%       0%               0    0                nan
+   kauai_a_05      45   100%       2%               0    0                nan
+   saipan_a_03      8    50%      62%               1    0                nan
+   saipan_a_05      1     0%     100%               0    0                nan
+   saipan_a_06      2   100%      50%               0    0                nan
+   saipan_a_07     48    81%      52%               1    2                nan

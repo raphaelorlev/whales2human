@@ -1,0 +1,15 @@
+83 encounters, 78 days on 14 recorders. Wind 0.9 to 9.7 m/s, middle 4.0
+
+How well they go together within a recorder (1 = the same order, 0 = nothing)
+1. smear of the echo and wind: +0.65 (95% limits +0.45 to +0.79), p = 1e-05
+VERDICT: the smear follows the wind 
+
+2. smear of the echo and height of the waves: +0.79 (95% limits +0.67 to +0.87), p = 1e-05
+3. control: smear of the click itself and wind: -0.74 (95% limits -0.85 to -0.60), p = 1
+   the echo less the click: +1.39 (+1.14 to +1.58)
+4. check of the weather record: noise in the recording and wind: +0.77 (95% limits +0.63 to +0.87), p = 1e-05
+   smear and wind on days of the same noise, without a vote: +0.37
+
+The equation: smear in proportion to the steepness, m = .008 + .00156 wind
+5. when the steepness by the equation doubles, the smear grows 2.02 times (1.64 to 2.53); the equation says 2
+6. wind read from the smear, one number for each recorder taken from its other days: off by 1.4 m/s in the middle. Without the sound, the usual wind of the other days: 1.5

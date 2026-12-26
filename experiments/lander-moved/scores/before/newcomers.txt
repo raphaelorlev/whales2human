@@ -1,0 +1,4 @@
+development.csv
+  gain of the forecast +0.045 (+0.007 to +0.081) for each newcomer, 199 newcomers on 44 days
+  slope on the depth of the hunters +0.50 (+0.21 to +0.69)
+  HELD

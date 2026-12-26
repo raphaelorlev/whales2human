@@ -1,0 +1,7 @@
+3310 of 3332 pair-minutes have strangers at the same range
+  real pairs, all            +0.3677  95% [+0.1734, +0.6074]  3310 rows, 41 station-days 
+  strangers, all             +0.0460  95% [+0.0331, +0.0573]  3310 rows, 41 station-days 
+  real - strangers, all      +0.3217  95% [+0.1227, +0.5669]  3310 rows, 41 station-days 
+  real pairs, without ble20181218 +0.3119  95% [+0.1258, +0.5879]  2688 rows, 40 station-days 
+  strangers, without ble20181218 +0.0433  95% [+0.0293, +0.0569]  2688 rows, 40 station-days 
+  real - strangers, without ble20181218 +0.2686  95% [+0.0810, +0.5477]  2688 rows, 40 station-days 

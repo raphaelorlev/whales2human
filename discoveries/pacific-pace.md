@@ -26,7 +26,7 @@ NOAA's drifting buoys PASCAL 2016 and CCES 2018 carry two hydrophones, one above
 
 PASCAL alone gives +0.50 (0.15 to 0.91), CCES +0.55 (0.35 to 0.75). Two whales heard together typically differ by 18% in pace, whales of other encounters by 24%. The likeness is real but loose.
 
-In the western Atlantic ([#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978), still open) we had found a common pace of +0.49. Its main planned test did not confirm it, +0.24 (-0.17 to 0.60). Two others at four sites did. There the number of whales in the recording explains none of it, so the two results may have different causes.
+In the western Atlantic ([#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978)) we had found a common pace of +0.49. Its main planned test did not confirm it, +0.24 (-0.17 to 0.60). Two others at four sites did. There the number of whales in the recording explains none of it, so the two results may have different causes.
 
 ## What it rests on
 

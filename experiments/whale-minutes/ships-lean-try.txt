@@ -1,0 +1,4 @@
+HAT2018-381 leaning by 0 toward 0: recorder -16 m east and -73 m north of its place, half of the bearings miss by 1.38 or more, half of the heights of close ships by 2.2 (242 directions), heights of far ships scatter by 15.0 (30 recordings)
+HAT2018-381 leaning by 9.5 toward -1: recorder -29 m east and -24 m north of its place, half of the bearings miss by 0.99 or more, half of the heights of close ships by 1.6 (236 directions), heights of far ships scatter by 8.7 (30 recordings)
+HAT2018-381 leaning by 15.3 toward 6: recorder -25 m east and +8 m north of its place, half of the bearings miss by 1.03 or more, half of the heights of close ships by 3.2 (233 directions), heights of far ships scatter by 10.2 (31 recordings)
+HAT2018-381 leaning by 9.5 toward 179: recorder +0 m east and -119 m north of its place, half of the bearings miss by 2.15 or more, half of the heights of close ships by 4.5 (242 directions), heights of far ships scatter by 22.3 (30 recordings)

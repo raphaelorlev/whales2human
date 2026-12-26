@@ -1,0 +1,2 @@
+HAT2018-381 leaning by 9.5 toward -1, 1214 minutes of whales: bearings move by 0.4 in the middle, 95% by less than 0.9. Heights by 4.3, 95% by less than 9.4. More than 5 degrees below the horizon are 82%, not 48%
+HAT2018-381 leaning by 15.3 toward 6, 1214 minutes of whales: bearings move by 0.6 in the middle, 95% by less than 1.5. Heights by 5.9, 95% by less than 14.8. More than 5 degrees below the horizon are 79%, not 48%

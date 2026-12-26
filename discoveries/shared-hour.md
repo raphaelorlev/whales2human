@@ -4,7 +4,7 @@
 
 > **"Down or up" is no longer sure, 25 December 2026.** We had a fourth likeness, whether whales are going down or up, and it had passed a planned test. **Without the days on which other animals, probably pilot whales, were heard it is on the line:** +0.06 (0.00 to 0.13), where whales three days apart reach as much by chance. With another person's vertical of the recorders it passes, +0.105 (0.03 to 0.23) against +0.07. On a [third set of tracks](https://github.com/DenisSergeevitch/whales2human/pull/3035#issuecomment-8073612232), by @GusevV1987, it does not, -0.02 (-0.12 to 0.07). So it is undecided. The depth of a later whale stands without them. [How we found it](../experiments/which-animal/README.md). What this page says below about "down or up" is as first scored.
 
-> **Checked in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725).** This page said that all four are gone after three days. For depth, pace and going up or down the site average was taken out, so the likeness of distant days is about zero by the way it is computed. The forecast below also holds against each deployment's own average: 13% for course, 17% for pace, 10% instead of 18% for depth, where a wider interval reaches zero. [Accepted findings, checked again](accepted-again.md).
+> **Checked in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725).** This page said that all four are gone after three days. For depth, pace and going up or down the site average was taken out, so the likeness of distant days is about zero by the way it is computed. The forecast below also holds against each deployment's own average: 13% for course, 17% for pace, 10% instead of 18% for depth, where a wider interval reaches zero. [Accepted findings, checked again](accepted-again.md). With the [tilt of one lander](../experiments/adeon/lander-moved.md) put right 9% (0.9 to 19) is left for depth. That is less than half of the gain, so by their rule the forecast of depth is **weakened**. Course and pace stand.
 
 > **Checked on 2026-12-25 with another person's vertical, stands.** With the shape and vertical of the recorders by @lemonleks ([#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986)) whales go up and down together at +0.18 (0.08 to 0.36), and a later whale's depth goes with the earlier ones at +0.23 (0.14 to 0.33), before +0.29. All planned votes hold, also widened for heavy days. [Four tests on depth again](../experiments/upright/README.md).
 
@@ -93,6 +93,8 @@ The tables above treat earlier and later whales alike, as @siriusfreak pointed o
 | Down or up | -5% (-7 to -3) | -2% (-6 to 0) |
 | Pace | **-15%** (-21 to -11) | **-6%** (-11 to -2) |
 
+**Corrected on 2026-12-25:** one lander had [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md), and the weights are learned mostly on it. With this put right the left column hardly changes (-13, -18, -4 and -16%). The far whales give **-11%** (-16 to -7) for course, **-9%** (-14 to -1) for depth, -1.4% (-4.2 to -0.3) for down or up and **-7%** (-13 to -1.5) for pace ([output](../experiments/lander-moved/scores/after/forecast.txt)). The depth is no firmer for it: its weight rests on few days. Without one of them -7% is left. @solucas1 [found this](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8067761641).
+
 With the right range ([output](../experiments/moves-together/range-fix/review.txt)). As first scored the far whales gave -10%, -4%, -2% and -6%. Made after the likeness was known, so a gain was expected. The left column includes whales that came back. The right one leaves out near companions too, and its weights come from few days. No sound enters beyond where, how deep and how fast a whale clicks.
 
 **It does not tell the whales of one recording apart.** @lwroo [gave all whales of a recording the same forecast](https://github.com/DenisSergeevitch/whales2human/pull/2097#issuecomment-7992184979), the mean of theirs, and it did better. We get the same with a [program of our own](../experiments/moves-together/scene.txt).
@@ -117,16 +119,18 @@ So the whole gain lies between recordings. Course is left out here, because its 
 | **Less the usual course of the day and other whales at the same spot** | **+0.29 (0.22 to 0.43)** | 583 on 48 |
 | Whales of other days | -0.02 | |
 
-- **As a forecast** it takes 12% (7 to 18%) off the squared error, with the coefficient of the first row. In the middle the later whale still lies 121 m from an earlier one.
+*Corrected on 2026-12-26: strangers had come from other recorders of a site too. With those of the own recorder the three planned numbers are +0.28 (0.22 to 0.41), +0.31 (0.16 to 0.46) and +0.25 (0.17 to 0.47), and the verdict stays ([both ways](../experiments/own-recorder/README.md)).*
+
+- **As a forecast** it takes 13% (6 to 19%) off the squared error (12%, 7 to 18%, before the [tilt of one lander](../experiments/adeon/lander-moved.md) was put right), with the coefficient of the first row. In the middle the later whale still lies 121 m from an earlier one.
 - **Attempts to break it** ([output](../experiments/depth-ahead/after.txt)): a limit of 5 m/s leaves +0.32 (0.24 to 0.46), bearings 45 degrees apart or more +0.23 (0.17 to 0.45), without the three heaviest days +0.33 (0.15 to 0.49). A [second program](../experiments/depth-ahead/recount.txt) without shared code gives the same pairs.
 - **Our plan was wrong in one sentence.** It says that no earlier whale of these seasons had been compared with a later one. The table above had done so, by another measure. The plan stands as frozen, with a note.
-- **Much of the gain over the 3% is the shorter wait**, as @DenisSergeevitch found in review. Half of the 3,081 pairs wait 6 minutes or less, and 858 come from one recording. Asked separately ([output](../experiments/depth-ahead/waits.txt)):
+- **Much of the gain over the 3% is the shorter wait**, as @DenisSergeevitch found in review. Half of the 3,081 pairs wait 6 minutes or less, and 858 come from one recording. Asked separately, with the tilt put right ([output](../experiments/lander-moved/scores/after/ahead-waits.txt), [as first scored](../experiments/depth-ahead/waits.txt)):
 
-  | Pairs | Squared error taken off | Later whales, days |
-  | --- | --- | --- |
-  | Waits under 12 minutes | 14% (7 to 19%) | 544 on 47 |
-  | **Waits of 12 minutes or more** | **2% (-4 to 17%)** | 280 on 20 |
-  | Different recordings | 9% (4 to 18%) | 432 on 30 |
+  | Pairs | Squared error taken off | As first scored | Later whales, days |
+  | --- | --- | --- | --- |
+  | Waits under 12 minutes | 15% (6 to 21%) | 14% (7 to 19%) | 544 on 47 |
+  | **Waits of 12 minutes or more** | **0% (-7 to 18%)** | 2% (-4 to 17%) | 280 on 20 |
+  | Different recordings | 9% (3 to 19%) | 9% (4 to 18%) | 432 on 30 |
 
   So the depth of a surely different whale is foretold for some ten minutes. Beyond that we cannot say.
 - **Still one site.** Savannah Deep alone gives +0.16 (-0.18 to 0.55) on 39 later whales.

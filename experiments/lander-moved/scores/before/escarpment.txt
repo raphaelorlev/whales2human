@@ -1,0 +1,14 @@
+3383 whales on 175 days, 4621 pairs in 501 recordings on 88 days
+  ble384: 1152 whales, 1159 pairs on 32 days
+  ble705: 1184 whales, 1327 pairs on 30 days
+  ble508: 750 whales, 2005 pairs on 11 days
+  ble501: 297 whales, 130 pairs on 15 days
+two whales of one recording        +0.44 (+0.38 to +0.52), 4621 pairs on 88 days
+less strangers at the same place   +0.44 (+0.38 to +0.51), 4621 pairs on 88 days
+  -> HELD
+  ble: +0.44 (+0.38 to +0.52), 4621 pairs on 88 days
+    ble384: +0.42 (+0.32 to +0.52), 1159 pairs on 32 days
+    ble705: +0.50 (+0.36 to +0.61), 1327 pairs on 30 days
+    ble508: +0.35 (+0.24 to +0.54), 2005 pairs on 11 days
+    ble501: +0.67 (+0.47 to +0.84), 130 pairs on 15 days
+  nearer than 2 km: +0.60 (+0.48 to +0.71), 702 pairs on 59 days

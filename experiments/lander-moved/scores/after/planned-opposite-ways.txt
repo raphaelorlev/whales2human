@@ -1,0 +1,4 @@
+depth  at most 1.5 hours apart   same way +0.45 (+0.21 to +0.72) 1555 pairs, 42 station-days · opposite ways +0.59 (+0.20 to +0.98) 505 pairs, 29 station-days · same less opposite -0.14 (-0.36 to +0.12)  97.5%
+depth  three days apart or more  same way -0.01 (-0.05 to +0.04) 36578 pairs, 90 station-days · opposite ways +0.01 (-0.04 to +0.06) 37499 pairs, 91 station-days · same less opposite -0.01 (-0.05 to +0.02)  97.5%
+pace   at most 1.5 hours apart   same way +0.47 (+0.30 to +0.71) 1674 pairs, 46 station-days · opposite ways +0.31 (+0.17 to +0.45) 543 pairs, 35 station-days · same less opposite +0.16 (+0.01 to +0.39)  97.5%
+pace   three days apart or more  same way +0.01 (-0.03 to +0.05) 43056 pairs, 91 station-days · opposite ways -0.00 (-0.04 to +0.03) 44172 pairs, 93 station-days · same less opposite +0.01 (-0.03 to +0.05)  97.5%

@@ -1,0 +1,126 @@
+(1) deep dives (max >= 300 m) of the full records, by fate
+tag | deep dives | record edge | no onset | short | hunts that qualify | of these removed by plan rule 3 (cued)
+  sw14_106a | 6 | 1 | 0 | 0 | 5 | 0 (0)
+  sw14_106b | 8 | 1 | 0 | 0 | 7 | 0 (0)
+  sw14_114a | 6 | 0 | 0 | 0 | 6 | 0 (0)
+  sw14_114b | 7 | 1 | 0 | 0 | 6 | 0 (0)
+  sw14_119a | 9 | 1 | 0 | 0 | 8 | 0 (0)
+  sw14_119b | 8 | 1 | 2 | 0 | 5 | 0 (0)
+  sw15_061b | 7 | 1 | 0 | 0 | 6 | 0 (0)
+  sw15_078a | 8 | 1 | 0 | 0 | 7 | 0 (0)
+  sw15_078b | 3 | 1 | 0 | 0 | 2 | 0 (0)
+  sw15_078c | 9 | 0 | 1 | 0 | 8 | 6 (1)
+  sw15_085a | 7 | 1 | 0 | 0 | 6 | 0 (0)
+  sw15_090a | 7 | 0 | 0 | 0 | 7 | 0 (0)
+  sw15_090b | 7 | 1 | 0 | 0 | 6 | 0 (0)
+  sw15_091a | 9 | 1 | 0 | 0 | 8 | 8 (2)
+  sw15_091b | 7 | 1 | 0 | 0 | 6 | 0 (0)
+  sw15_097a | 7 | 1 | 0 | 0 | 6 | 0 (0)
+  sw15_100a | 3 | 0 | 0 | 0 | 3 | 0 (0)
+  sw15_100b | 8 | 1 | 0 | 0 | 7 | 0 (0)
+  sw16_103a | 6 | 0 | 0 | 0 | 6 | 0 (0)
+  sw16_115b | 1 | 1 | 0 | 0 | 0 | 0 (0)
+  sw16_133a | 7 | 1 | 0 | 0 | 6 | 0 (0)
+  sw16_134a | 4 | 1 | 0 | 0 | 3 | 0 (0)
+  all | 144 | 17 | 3 | 0 | 124 | 14 (3)
+
+(2) the score with the hunts of plan rule 3 restored
+  as planned
+    development 73 hunts, 22 cued, b -0.0249 (-0.1236 to +0.0269); later 37, 10 cued
+    later MSE: constant (development mean) 0.0158, rival 0.0219, rival + coda 0.0225; dMSE -0.00061 (-2.8%)
+    date bootstrap of dMSE -0.00276 to +0.00111; without one date -0.00163 to +0.00022, negative in 5 of 6
+    within-tag shuffle: null mean -0.00132 (5% to 95%: -0.00233 to -0.00045), p 0.1020
+  cuts lifted, clocks as recorded
+    development 79 hunts, 23 cued, b -0.0074 (-0.1030 to +0.0543); later 45, 12 cued
+    later MSE: constant (development mean) 0.0238, rival 0.0205, rival + coda 0.0206; dMSE -0.00009 (-0.4%)
+    date bootstrap of dMSE -0.00077 to +0.00035; without one date -0.00030 to +0.00013, negative in 5 of 6
+  cuts lifted, clicks of sw15_091a set back 11.23 s after 6,432 s (T-429)
+    development 79 hunts, 23 cued, b -0.0074 (-0.1030 to +0.0543); later 45, 12 cued
+    later MSE: constant (development mean) 0.0238, rival 0.0207, rival + coda 0.0208; dMSE -0.00009 (-0.4%)
+    date bootstrap of dMSE -0.00077 to +0.00035; without one date -0.00031 to +0.00013, negative in 5 of 6
+    within-tag shuffle: null mean -0.00028 (5% to 95%: -0.00052 to -0.00007), p 0.0739
+  codas of sw15_078c after 16,346 s moved by -17 to +17 s: cues unchanged at 35 of 35 whole seconds
+
+(3) the later score hunt by hunt
+  as planned: largest rival error sw16_103a dive at 15420 s: own coda 0, input of the rival outside the range of the development hunts: yes, hunt about 2 times the forecast; 55% of the squared error of 37 hunts
+    dMSE leaving out one hunt: -0.00097 to +0.00030, positive for 1 of 37 hunts
+    as planned, without that hunt
+    development 73 hunts, 22 cued, b -0.0249 (-0.1236 to +0.0269); later 36, 10 cued
+    later MSE: constant (development mean) 0.0156, rival 0.0102, rival + coda 0.0099; dMSE +0.00030 (+2.9%)
+    date bootstrap of dMSE -0.00082 to +0.00135; without one date -0.00042 to +0.00058, negative in 1 of 6
+  cuts lifted: largest rival error sw16_103a dive at 15420 s: own coda 0, input of the rival outside the range of the development hunts: yes, hunt about 2 times the forecast; 46% of the squared error of 45 hunts
+    dMSE leaving out one hunt: -0.00019 to +0.00014, positive for 1 of 45 hunts
+    cuts lifted, without that hunt
+    development 79 hunts, 23 cued, b -0.0074 (-0.1030 to +0.0543); later 44, 12 cued
+    later MSE: constant (development mean) 0.0238, rival 0.0115, rival + coda 0.0113; dMSE +0.00014 (+1.2%)
+    date bootstrap of dMSE -0.00017 to +0.00042; without one date -0.00002 to +0.00021, negative in 1 of 6
+
+(4) hunts whose dive starts after the last annotated coda (any caller) of their tag: no cue possible
+tag | hunts | dive starts after the last annotated coda | first click before the first annotated coda
+  sw14_106b | 7 | 0 | 6
+  sw14_114a | 6 | 1 | 5
+  sw14_114b | 6 | 0 | 1
+  sw14_119a | 8 | 7 | 0
+  sw14_119b | 5 | 4 | 0
+  sw15_078a | 7 | 6 | 0
+  sw15_085a | 6 | 2 | 0
+  sw15_090b | 6 | 0 | 1
+  sw15_097a | 6 | 5 | 0
+  sw15_100a | 3 | 0 | 2
+  sw15_100b | 7 | 3 | 0
+  sw16_103a | 6 | 0 | 1
+  sw16_134a | 3 | 2 | 0
+  all | 110 | 30 | 16; silent hunts in all 78
+  only hunts that start before the last annotated coda
+    development 53 hunts, 22 cued, b -0.0294 (-0.1234 to +0.0414); later 27, 10 cued
+    later MSE: constant (development mean) 0.0192, rival 0.0298, rival + coda 0.0320; dMSE -0.00217 (-7.3%)
+    date bootstrap of dMSE -0.00776 to +0.00216; without one date -0.00420 to +0.00045, negative in 5 of 6
+    within-tag shuffle: null mean -0.00333 (5% to 95%: -0.00497 to -0.00196), p 0.0945
+    later dMSE without the hunt of (3): +0.00051 on 26 hunts
+    development b without one date: -0.0693 to -0.0097
+  only hunts between the first and the last annotated coda
+    development 40 hunts, 22 cued, b -0.0589 (-0.1572 to -0.0088); later 24, 10 cued
+    later MSE: constant (development mean) 0.0216, rival 0.0206, rival + coda 0.0223; dMSE -0.00169 (-8.2%)
+    date bootstrap of dMSE -0.00533 to +0.00282; without one date -0.00368 to -0.00041, negative in 6 of 6
+    within-tag shuffle: null mean -0.00222 (5% to 95%: -0.00471 to -0.00008), p 0.4795
+    later dMSE without the hunt of (3): -0.00015 on 23 hunts
+    development b without one date: -0.0849 to -0.0503
+  between the first and the last annotated coda, cuts of plan rule 3 lifted
+    development 43 hunts, 23 cued, b -0.0503 (-0.1335 to -0.0044); later 27, 12 cued
+    later MSE: constant (development mean) 0.0242, rival 0.0196, rival + coda 0.0201; dMSE -0.00057 (-2.9%)
+    date bootstrap of dMSE -0.00383 to +0.00269; without one date -0.00194 to +0.00033, negative in 4 of 6
+    within-tag shuffle: null mean -0.00145 (5% to 95%: -0.00327 to +0.00019), p 0.2435
+    later dMSE without the hunt of (3): +0.00040 on 26 hunts
+    development b without one date: -0.0781 to -0.0420
+  only dives with an annotated coda in them (coverage control of the plan)
+    development 31 hunts, 22 cued, b -0.0560 (-0.2043 to +0.0558); later 16, 10 cued
+    later MSE: constant (development mean) 0.0249, rival 0.0149, rival + coda 0.0134; dMSE +0.00142 (+9.6%)
+    date bootstrap of dMSE -0.00233 to +0.00371; without one date +0.00007 to +0.00232, negative in 0 of 6
+    within-tag shuffle: null mean -0.00038 (5% to 95%: -0.00321 to +0.00215), p 0.1640
+    later dMSE without the hunt of (3): +0.00142 on 16 hunts
+    development b without one date: -0.1100 to -0.0144
+  coverage control, cuts of plan rule 3 lifted
+    development 32 hunts, 23 cued, b -0.0561 (-0.1479 to +0.0551); later 19, 12 cued
+    later MSE: constant (development mean) 0.0302, rival 0.0208, rival + coda 0.0197; dMSE +0.00102 (+4.9%)
+    date bootstrap of dMSE -0.00198 to +0.00353; without one date -0.00013 to +0.00181, negative in 1 of 6
+    within-tag shuffle: null mean -0.00108 (5% to 95%: -0.00350 to +0.00118), p 0.0658
+    later dMSE without the hunt of (3): +0.00102 on 19 hunts
+    development b without one date: -0.1050 to -0.0159
+
+(5) without sw16_134a (sw16_115b has no hunts, so dropping both tags drops only this one)
+  as planned, without sw16_134a
+    development 73 hunts, 22 cued, b -0.0249 (-0.1236 to +0.0269); later 34, 9 cued
+    later MSE: constant (development mean) 0.0165, rival 0.0231, rival + coda 0.0237; dMSE -0.00056 (-2.4%)
+    date bootstrap of dMSE -0.00309 to +0.00132; without one date -0.00170 to +0.00036, negative in 4 of 5
+    within-tag shuffle: null mean -0.00146 (5% to 95%: -0.00253 to -0.00056), p 0.0508
+
+(6) refits of the own-coda coefficient, 95% date bootstrap
+  later dates alone: -0.0853 (-0.2040 to +0.0526)
+  all 13 dates: -0.0288 (-0.1084 to +0.0331)
+  coda alone against a constant: development difference -0.0060, later dMSE +0.00004
+
+(7) size of effect a two-group difference would show, hunts taken as independent
+  spread 0.148 (all later hunts), 10 cued and 27 silent, this later sample: seen half the time at 11%, 80% of the time at 15%
+  spread 0.148 (all later hunts), 17 cued and 76 silent, the Azores drawing, 17 of 93 descents with a coda (T-2152): seen half the time at 8%, 80% of the time at 11%
+  spread 0.101 (without the hunt of (3)), 10 cued and 27 silent, this later sample: seen half the time at 7%, 80% of the time at 10%
+  spread 0.101 (without the hunt of (3)), 17 cued and 76 silent, the Azores drawing, 17 of 93 descents with a coda (T-2152): seen half the time at 5%, 80% of the time at 8%

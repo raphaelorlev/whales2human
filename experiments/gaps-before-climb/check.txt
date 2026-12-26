@@ -1,0 +1,31 @@
+nominal cases 225 B/context/step/reversed/shift 4305.572039 4339.858313 4255.540424 4624.176202 4448.077479 Z +9.215894
+deletions +11.930812 +8.641269 +8.920036 +12.994705 +10.044128 +8.925475 +2.050052
+Z interval -10.277515 28.709304
+sw14_106a issues, late, B bouts, worst ordinal and excess loss 9 6 2 8 1929.6420
+sw14_106b issues, late, B bouts, worst ordinal and excess loss 6 3 2 6 1992.1246
+sw14_114a issues, late, B bouts, worst ordinal and excess loss 10 6 5 7 2362.1982
+sw14_114b issues, late, B bouts, worst ordinal and excess loss 12 5 5 3 2228.6639
+sw14_119a issues, late, B bouts, worst ordinal and excess loss 17 6 5 3 1292.5985
+sw14_119b issues, late, B bouts, worst ordinal and excess loss 15 6 5 8 1848.7599
+sw15_061b issues, late, B bouts, worst ordinal and excess loss 21 13 5 5 2011.3052
+sw15_061c issues, late, B bouts, worst ordinal and excess loss 17 10 5 8 3514.1064
+sw15_078a issues, late, B bouts, worst ordinal and excess loss 11 7 4 4 2229.1676
+sw15_078b issues, late, B bouts, worst ordinal and excess loss 10 2 3 5 1356.4902
+sw15_078c issues, late, B bouts, worst ordinal and excess loss 11 6 3 4 756.0577
+sw15_090a issues, late, B bouts, worst ordinal and excess loss 31 11 6 21 2300.6255
+sw15_090b issues, late, B bouts, worst ordinal and excess loss 21 12 6 12 2373.7806
+sw15_091a issues, late, B bouts, worst ordinal and excess loss 13 3 8 11 2708.8200
+sw15_091b issues, late, B bouts, worst ordinal and excess loss 17 9 7 13 3693.6009
+sw15_100a issues, late, B bouts, worst ordinal and excess loss 3 2 1 3 116.6522
+sw15_100b issues, late, B bouts, worst ordinal and excess loss 1 1 1 1 1771.8242
+matched, max absolute difference 5.58e-13
+earlier cases 236 B/context/step/reversed/shift 3980.922067 3839.375783 3862.417885 4016.333681 3929.693562 Z +3.847895
+matched, max absolute difference 8.38e-13
+later cases 224 B/context/step/reversed/shift 4105.615858 4298.277048 4264.003406 4532.550689 4414.978563 Z +6.713682
+matched, max absolute difference 5.99e-13
+strict cases 76 B/context/step/reversed/shift 4462.205589 5879.626942 6002.267139 5956.986745 6024.970527 Z -1.132010
+matched, max absolute difference 1.08e-12
+steady cases 104 B/context/step/reversed/shift 4987.857100 6052.309713 6205.242382 6099.377044 6178.160792 Z -2.646633
+matched, max absolute difference 5.68e-13
+wearers cases 225 B/context/step/reversed/shift 3694.800170 4139.069335 4216.895899 4261.242770 4206.051052 Z +1.108672
+matched, max absolute difference 8.53e-13

@@ -1,0 +1,39 @@
+885 windows of 264 whales on 12 days. Depth by AMAR384 less depth by AMAR705, one value for each whale. Water over AMAR705 868 m
+28 October to 4 November, 213 whales
+  published vertical        all             193 whales   more than 100 m apart  33%   half of them within  70 m   middle  +16 m   correlation 0.79
+  published vertical        within 4 km     116 whales   more than 100 m apart  16%   half of them within  48 m   middle  -15 m   correlation 0.96
+  published vertical        within 2.5 km    64 whales   more than 100 m apart  12%   half of them within  50 m   middle  -30 m   correlation 0.96
+  that to 25 September      all             177 whales   more than 100 m apart  62%   half of them within 127 m   middle  +53 m   correlation 0.61
+  that to 25 September      within 4 km      99 whales   more than 100 m apart  48%   half of them within  96 m   middle  -35 m   correlation 0.89
+  that to 25 September      within 2.5 km    52 whales   more than 100 m apart  54%   half of them within 111 m   middle  -86 m   correlation 0.87
+  its own, by echoes        all             191 whales   more than 100 m apart  10%   half of them within  17 m   middle   +1 m   correlation 0.96
+  its own, by echoes        within 4 km     135 whales   more than 100 m apart   4%   half of them within  12 m   middle   -2 m   correlation 0.98
+  its own, by echoes        within 2.5 km    65 whales   more than 100 m apart   0%   half of them within   8 m   middle   -4 m   correlation 0.99
+from 5 November, 51 whales
+  published vertical        all              42 whales   more than 100 m apart  93%   half of them within 453 m   middle +453 m   correlation 0.57
+  published vertical        within 4 km       6 whales   more than 100 m apart  67%   half of them within 164 m   middle +164 m
+  that of 28 October        all              45 whales   more than 100 m apart  84%   half of them within 265 m   middle +265 m   correlation 0.78
+  that of 28 October        within 4 km       7 whales   more than 100 m apart  43%   half of them within  84 m   middle  +84 m
+  its own, by this lander   all              47 whales   more than 100 m apart   0%   half of them within  13 m   middle   -4 m   correlation 0.99
+  its own, by this lander   within 4 km      17 whales   more than 100 m apart   0%   half of them within  13 m   middle   -8 m   correlation 0.99
+  its own, by this lander   within 2.5 km     5 whales   more than 100 m apart   0%   half of them within   4 m   middle   +1 m
+
+885 windows of 264 whales on 12 days. Depth by AMAR384 less depth by AMAR705, one value for each whale. Water over AMAR705 900 m
+28 October to 4 November, 213 whales
+  published vertical        all             190 whales   more than 100 m apart  34%   half of them within  72 m   middle  +10 m   correlation 0.79
+  published vertical        within 4 km     112 whales   more than 100 m apart  18%   half of them within  56 m   middle  -21 m   correlation 0.95
+  published vertical        within 2.5 km    61 whales   more than 100 m apart  15%   half of them within  60 m   middle  -28 m   correlation 0.96
+  that to 25 September      all             175 whales   more than 100 m apart  62%   half of them within 126 m   middle  +49 m   correlation 0.61
+  that to 25 September      within 4 km      96 whales   more than 100 m apart  48%   half of them within  95 m   middle  -36 m   correlation 0.89
+  that to 25 September      within 2.5 km    49 whales   more than 100 m apart  57%   half of them within 110 m   middle  -82 m   correlation 0.87
+  its own, by echoes        all             188 whales   more than 100 m apart  11%   half of them within  21 m   middle   -4 m   correlation 0.96
+  its own, by echoes        within 4 km     129 whales   more than 100 m apart   5%   half of them within  15 m   middle   -6 m   correlation 0.98
+  its own, by echoes        within 2.5 km    61 whales   more than 100 m apart   0%   half of them within  15 m   middle  -10 m   correlation 0.99
+from 5 November, 51 whales
+  published vertical        all              42 whales   more than 100 m apart  93%   half of them within 449 m   middle +449 m   correlation 0.57
+  published vertical        within 4 km       6 whales   more than 100 m apart  67%   half of them within 155 m   middle +155 m
+  that of 28 October        all              45 whales   more than 100 m apart  84%   half of them within 255 m   middle +255 m   correlation 0.77
+  that of 28 October        within 4 km       7 whales   more than 100 m apart  43%   half of them within  88 m   middle  +74 m
+  its own, by this lander   all              47 whales   more than 100 m apart   2%   half of them within  15 m   middle  -10 m   correlation 0.99
+  its own, by this lander   within 4 km      17 whales   more than 100 m apart   6%   half of them within  30 m   middle  -23 m   correlation 0.99
+  its own, by this lander   within 2.5 km     5 whales   more than 100 m apart   0%   half of them within  30 m   middle  -30 m
