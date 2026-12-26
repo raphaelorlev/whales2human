@@ -18,9 +18,9 @@ TABLES = BASE.parent / "whale-minutes"
 RESERVE = BASE.parent / "adeon-coupling-files.csv"
 
 
-def verify(path, digest):
+def verify(path, digest, alternative=None):
     with path.open("rb") as f:
-        if hashlib.file_digest(f, "sha256").hexdigest() != digest:
+        if hashlib.file_digest(f, "sha256").hexdigest() not in (digest, alternative):
             raise ValueError(f"Wrong version of {path.name}")
 
 
@@ -34,12 +34,16 @@ def inputs(folder):
     import duckdb
 
     verify(BASE / "heard.py", "9c1311e49a7ceb5ec8a46fbccff522fcf53574cd800746e8d77ddb003f4958ed")
-    verify(BASE / "inputs.csv", "e0b670bc61e6a89f280b8d4727d46c8faf0928c6cf173132dbacd966b0da838f")
+    # The alternate #3637 manifest changes only the pin for days.csv.
+    verify(BASE / "inputs.csv", "e0b670bc61e6a89f280b8d4727d46c8faf0928c6cf173132dbacd966b0da838f",
+           "585d7f1bc225e47654546adae164f4611c5b8d22bad80ee8b0daac4e8b6d24ba")
     verify(BASE / "left-out.csv", "88977ac16913a80ee94a77667e772140f06df0e8a84979aaaa4bc6cb31464049")
     verify(RESERVE, "945ae98bf5473196c2e7701ad8860bdb595e0c23f73b66832f7a7c6133488c01")
     for r in rows(BASE / "inputs.csv"):
         key = r["file"]
-        verify((folder if key.endswith(".parquet") else TABLES) / key, r["sha256"])
+        # T-3158 changed nine VAC dolphin values, no BLE row or kind.
+        updated = "9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308" if key == "days.csv" else None
+        verify((folder if key.endswith(".parquet") else TABLES) / key, r["sha256"], updated)
 
     h = SimpleNamespace(**run_path(str(BASE / "heard.py")))
     held = {tuple(Path(r["path"]).name.split(".")[:2])
