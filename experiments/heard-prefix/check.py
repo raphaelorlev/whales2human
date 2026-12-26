@@ -144,9 +144,7 @@ if __name__ == "__main__":
 
     here = Path(__file__).resolve().parent
     runner = run_path(str(here / "run.py"))
-    runner["verify"](runner["BASE"] / "heard.py",
-                     "9c1311e49a7ceb5ec8a46fbccff522fcf53574cd800746e8d77ddb003f4958ed")
-    parent = run_path(str(runner["BASE"] / "heard.py"))
+    parent = run_path(str(runner["checked_parent"]()))
     verify(runner["prefix"], parent["pushed"])
     print("Past phases, prefix invariance and synthetic displaced trains agree")
     with (here / "worlds.csv").open(newline="") as f:

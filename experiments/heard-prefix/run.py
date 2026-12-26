@@ -24,6 +24,13 @@ def verify(path, digest, alternative=None):
             raise ValueError(f"Wrong version of {path.name}")
 
 
+def checked_parent():
+    # PR #3637 changes only how the parent fetches its pinned inputs.
+    verify(BASE / "heard.py", "9c1311e49a7ceb5ec8a46fbccff522fcf53574cd800746e8d77ddb003f4958ed",
+           "2fa06343cca9ec8847291ca5fd6294a166960397ba7dc6b869a4ad6690c057be")
+    return BASE / "heard.py"
+
+
 def rows(path):
     with (gzip.open if path.suffix == ".gz" else open)(path, "rt", newline="") as f:
         yield from csv.DictReader(f)
@@ -33,9 +40,7 @@ def inputs(folder):
     """Apply recording exclusions before requesting any click rows from DuckDB."""
     import duckdb
 
-    # #3637 changes only how the parent fetches its pinned inputs.
-    verify(BASE / "heard.py", "9c1311e49a7ceb5ec8a46fbccff522fcf53574cd800746e8d77ddb003f4958ed",
-           "2fa06343cca9ec8847291ca5fd6294a166960397ba7dc6b869a4ad6690c057be")
+    parent = checked_parent()
     verify(BASE / "inputs.csv", "e0b670bc61e6a89f280b8d4727d46c8faf0928c6cf173132dbacd966b0da838f")
     verify(BASE / "left-out.csv", "88977ac16913a80ee94a77667e772140f06df0e8a84979aaaa4bc6cb31464049")
     verify(RESERVE, "945ae98bf5473196c2e7701ad8860bdb595e0c23f73b66832f7a7c6133488c01")
@@ -45,7 +50,7 @@ def inputs(folder):
         updated = "9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308" if key == "days.csv" else None
         verify((folder if key.endswith(".parquet") else TABLES) / key, r["sha256"], updated)
 
-    h = SimpleNamespace(**run_path(str(BASE / "heard.py")))
+    h = SimpleNamespace(**run_path(str(parent)))
     held = {tuple(Path(r["path"]).name.split(".")[:2])
             for r in rows(RESERVE) if r["split"] == "held"}
     left = {(r["recorder"], r["recording"]) for r in rows(BASE / "left-out.csv")}
