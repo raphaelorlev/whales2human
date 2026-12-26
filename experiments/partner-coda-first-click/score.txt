@@ -1,0 +1,32 @@
+[8 lines withheld on 26 December 2026: they give the first click of each copied dive]
+Counts: {'dives': 57, 'missing': 0, 'clicking': 0, 'copied': 8, 'censored': 2, 'risk': 49, 'bins': 2008, 'dropped': 326, 'events': np.int64(38)}
+Directions (listener<-partner): [('061c', '061b'), ('078a', '078c'), ('078c', '078a'), ('090a', '090b'), ('090b', '090a'), ('091a', '091b'), ('091b', '091a'), ('119a', '119b'), ('119b', '119a')]
+Bins 2008, events 38, bins with C30=1: 111, events in them: 5
+Dives with a C30 bin: 7; groups: ['A', 'B', 'C']
+  group A: bins 1258, events 21, C30 bins [withheld], dives 23
+  group B: bins 651, events 13, C30 bins [withheld], dives 14
+  group C: bins 99, events 4, C30 bins 48, dives 4
+Held-out rival probability summed over C30 bins: 7.914 (observed events there 5)
+
+(a) LOGO gain full - rival: -37.6877 bits; per held-out group {A: -31.0140, B: -6.8067, C: +0.1330}
+(c) C30 coefficient (standardised, all bins): +0.1482; raw-scale +0.6486
+(d) Placebo F30 gain: -30.8775 bits; per group {A: -27.8298, B: -2.9380, C: -0.1096}
+(b) Time-shift null: mean -13.1024, 95th pct +16.7574, p = 0.8900 (999 draws)
+Conditions: {'a': False, 'b': np.False_, 'c': np.True_, 'd': False, 'e': False, 'f': False}
+VERDICT: inconclusive (exposure)
+
+Dives with a C30 bin (listener, s0, wait to t1 or censor, events in C30 bins):
+  [7 rows withheld on 26 December 2026: they give each first click to 5 s]
+
+Sensitivities (LOGO gain, bits; C30 bins; events in C30 bins):
+[8 lines withheld on 26 December 2026: they give the first click of each copied dive]
+  s1 no own coda in last 60 s: -26.1475; per group {A: -15.3246, B: -6.7865, C: -4.0364}; bins 1921, C30 bins 69, events there 2
+  s5 10-s bins: -17.8106; per group {A: -14.5166, B: -3.9988, C: +0.7048}; bins 1018, C30 bins 55, events there 5
+  s6 copied-train dives kept: -63.8330; per group {A: -55.6727, B: -8.4715, C: +0.3113}; bins 2210, C30 bins 221, events there 10
+[8 lines withheld on 26 December 2026: they give the first click of each copied dive]
+  s2 within 60 s of a partner excerpt: -0.7537; per group {A: -2.9217, B: +1.6117, C: +0.5562}; bins 281, C30 bins 111, events there 5
+  s3 without group A: C30 coefficient +0.3830
+  s3 without group B: C30 coefficient -0.0984
+  s3 without group C: C30 coefficient +0.1591
+  s4 partner clicked in last 30 s: bins 1084, C30 bins 1, events there 1, held-out rival expected 0.242
+  s4 partner silent in last 30 s: bins 924, C30 bins 110, events there 4, held-out rival expected 7.672

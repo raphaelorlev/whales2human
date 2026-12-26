@@ -1,0 +1,87 @@
+POST HOC, after the score and an independent review. Nothing here decides the verdict.
+
+1. Listener clicks after its first click that lie within 10 ms of a partner click at one constant lag
+   dive                 lag ms   of the first 14   of the first 60 s
+  the 7 dives with a cue
+   061c 7,248                -           0/14              0/52
+   061c 11,550               -           0/14              0/53
+   061c 14,934           -1376           0/14              5/58
+   090a 21,311              +9          11/14             90/93
+   090a 29,778             +57          13/14             72/73
+   090b 28,329             -57          12/14             72/74
+   091b 5,809               +4          14/14             62/62
+  the 8 dives that abstained as copied
+   119b 2,541               +4          14/14             76/76
+   119a 4,402               -4          14/14             76/76
+   061c 427                 -2          14/14             65/66
+   061c 18,274             +87          14/14             45/46
+   090b 4,311              +82          14/14             77/77
+   090a 5,764              -82          14/14             77/77
+   091b 13,034             -41          14/14             37/37
+   091a 15,027             +41          14/14             37/37
+  the other 40 dives at risk with a first click before 600 s, largest shares in 60 s: 091a 7,803 98% (100% of the first 14), 091b 9,525 35% (0% of the first 14), 091a 11,497 30% (0% of the first 14), 119b 17,821 18% (7% of the first 14), 119a 25,121 15% (36% of the first 14), 078c 10,497 14% (0% of the first 14)
+  dives at risk with half or more shared, by either count: 090a 21,311, 090a 29,778, 090b 28,329, 091a 7,803, 091b 5,809
+  first click in a cue step: 5 of the 7 dives with a cue, 3 of the 4 among them with half or more shared
+  shares in 60 s over all 55 dives, below one half: at most 35%; one half or more: at least 97%
+  why the planned rule missed them: gaps among the first 8 that differ by more than 3 ms from the best aligned partner run, and the largest difference
+   090a 21,311: 6 of 8 gaps, 519 ms; counted from its first shared click, number 4: 3 of 8 gaps, 15 ms
+   090a 29,778: 2 of 8 gaps, 20 ms
+   090b 28,329: 2 of 8 gaps, 20 ms
+   091a 7,803: 4 of 8 gaps, 1013 ms
+   091b 5,809: 1 of 8 gaps, 3 ms
+
+2. The planned table with and without the dives of part 1 whose first train is on both lists
+  as planned: 41 dives scored, 2008 steps, 38 first clicks; cue steps 111 in 7 dives of group(s) ABC, first clicks there 5; gain -37.69 bits (A -31.01, B -6.81, C +0.13); placebo -30.88; coefficient +0.148
+  without them: 37 dives scored, 1843 steps, 34 first clicks; cue steps 48 in 3 dives of group(s) C, first clicks there 2; gain +0.36 bits (A +0.67, B -0.31, C +0.00); placebo -0.12; coefficient -0.045
+  matched count as planned: 5 first clicks in cue steps, 0.49 expected (111 of 111 cue steps with a match); within 60 s of a partner excerpt 5 against 0.18 (97 of 111, from 170 steps without a cue and 2 first clicks in them)
+  matched count without them: 2 first clicks in cue steps, 0.13 expected (48 of 48 cue steps with a match); within 60 s of a partner excerpt 2 against 0.00 (42 of 48, from 117 steps without a cue and 2 first clicks in them)
+  dives with a cue left: 061c 7,248, 061c 11,550, 061c 14,934
+  steps with a cue left by group: A 0, B 0, C 48
+  first clicks in cue steps left: 2
+
+3. Partner codas that the listener's tag credits to the listener too
+  061b: cannot be checked against 061c. S19A lists no coda on 061c, so for its 99 steps the listener's own codas and third voices are unknown, not absent
+  078c: 0 of 22 own codas are own codas of 078a as well
+  078a: 0 of 70 own codas are own codas of 078c as well
+  090b: 8 of 40 own codas are own codas of 090a as well, lag -86 to +55 ms
+  090a: 8 of 142 own codas are own codas of 090b as well, lag -55 to +86 ms
+  091b: 6 of 54 own codas are own codas of 091a as well, lag -5 to -3 ms
+  091a: 6 of 56 own codas are own codas of 091b as well, lag +3 to +5 ms
+  119b: 37 of 54 own codas are own codas of 119a as well, lag -3 to +12 ms
+  119a: 37 of 59 own codas are own codas of 119b as well, lag -12 to +3 ms
+   090a 29,778: some partner codas that can set the cue are credited to the listener too, lag +54 to +55 ms (clicks +57 ms)
+   090b 28,329: some partner codas that can set the cue are credited to the listener too, lag -55 to -54 ms (clicks -57 ms)
+   091b 5,809: some partner codas that can set the cue are credited to the listener too, lag +3 to +5 ms (clicks +4 ms)
+   4 dives of tags with listed codas: 41 partner codas can set the cue, 12 of them credited to the listener too
+   3 dives of tags without listed codas: 36 partner codas can set the cue, double credit cannot be checked
+  cue and earlier partner codas without the doubly credited ones: 41 dives scored, 2008 steps, 38 first clicks; cue steps 89 in 7 dives of group(s) ABC, first clicks there 5; gain -32.42 bits (A -31.47, B -1.17, C +0.23); placebo -27.40; coefficient +0.267
+
+4. Planned sensitivity s6, copied dives kept: the exposure rule it would have met
+  copied dives kept: 47 dives scored, 2210 steps, 44 first clicks; cue steps 221 in 13 dives of group(s) ABC, first clicks there 10; gain -63.83 bits (A -55.67, B -8.47, C +0.31); placebo -29.99; coefficient +0.149
+  (f) at least 10 dives from 2 groups: 13 dives, 3 groups -> met; (a) gain > 0: no. The frozen rule would print: forecast fails
+
+5. Dives at risk without a scored first click, and dives with no scored step
+  dives at risk 49, with at least one scored step 41: A 23, B 14, C 4
+   078a 9,410: no scored steps, the step of its first click starts before the partner's first listed click, 0 partner codas from 30 s before leaving to the first click
+   078a 19,628: no scored steps, the step of its first click lies where the partner's depth is cut or missing, 0 partner codas from 30 s before leaving to the first click
+   078a 23,213: no scored steps, the step of its first click lies where the partner's depth is cut or missing, 0 partner codas from 30 s before leaving to the first click
+   078a 26,446: no scored steps, the step of its first click lies where the partner's depth is cut or missing, 0 partner codas from 30 s before leaving to the first click
+   078a 29,873: no scored steps, the step of its first click lies where the partner's depth is cut or missing, 0 partner codas from 30 s before leaving to the first click
+   090b 173: no scored steps, the step of its first click starts before the partner's first listed click, 0 partner codas from 30 s before leaving to the first click
+   090a 33,595: some scored steps, the step of its first click starts after the partner's last listed click, 0 partner codas from 30 s before leaving to the first click
+   091a 4,422: no scored steps, the step of its first click starts before the partner's first listed click, 0 partner codas from 30 s before leaving to the first click
+   091a 7,803: no scored steps, the step of its first click starts before the partner's first listed click, 14 partner codas from 30 s before leaving to the first click
+
+6. Readings and corrections
+  an hour added to TagOnTime of 078a, 090b, 091a and 091b (dive-order.md): 41 dives scored, 2008 steps, 38 first clicks; cue steps 111 in 7 dives of group(s) ABC, first clicks there 5; gain -38.20 bits (A -31.65, B -6.66, C +0.10); placebo -33.95; coefficient +0.149
+  penalty read as the full sum of squared coefficients: 41 dives scored, 2008 steps, 38 first clicks; cue steps 111 in 7 dives of group(s) ABC, first clicks there 5; gain -17.69 bits (A -13.44, B -4.44, C +0.18); placebo -12.16; coefficient +0.134
+  third-voice match only 0 to 3 s after the partner coda: 41 dives scored, 2008 steps, 38 first clicks; cue steps 111 in 7 dives of group(s) ABC, first clicks there 5; gain -31.62 bits (A -23.25, B -8.85, C +0.48); placebo -15.92; coefficient +0.160
+
+7. Aligned Dominica pairs the plan left out, same rules, exposure only (clocks as in T-2862)
+  listener views at risk 61, copied 0, cue steps 30
+  dives with a cue that are not among the 7: 100b 6,669 (first click in a cue step: no), 114a 7,872 (first click in a cue step: no)
+  total with the 7: 9, 10 were asked for
+
+8. How many dives could have had a cue
+  dives at risk with a partner coda ending from 30 s before leaving 10 m to 595 s after, whenever the listener starts: 9; with the partner's click record covering it: 8
+  the pairs of part 7 add 3 and 2: 100b 6,669, 106b 17,202, 114a 7,872

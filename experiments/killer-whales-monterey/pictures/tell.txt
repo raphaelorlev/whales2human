@@ -1,0 +1,6 @@
+before: 20 rows, killer whales by each reader 0, 0, by all 0, unsure 1
+confirmed: 20 rows, killer whales by each reader 20, 20, by all 20, unsure 0
+encounter: 38 rows, killer whales by each reader 23, 28, by all 21, unsure 23
+refused: 13 rows, killer whales by each reader 0, 0, by all 0, unsure 0
+song: 20 rows, killer whales by each reader 11, 4, by all 4, unsure 9
+after the call, only what all readers took for killer whales: 19 encounters, whales in 9.5% of the minutes, 7.8% expected, ratio 1.21 (0.60 to 1.81), chance 0.77104, as low in 79.74% of 3400 moves, which spread 1.06 times as much as expected, laid whales found 45%, before 38%

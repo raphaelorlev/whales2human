@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="sans-serif" font-size="13" fill="#222">
+<rect width="760" height="330" fill="#fff"/>
+<rect x="296.6" y="46" width="93.8" height="226" fill="#f3efe6"/>
+<text x="343.5" y="36" text-anchor="middle" fill="#555">around the call</text>
+<path d="M62 272.0H672" stroke="#ddd"/><text x="54" y="276.0" text-anchor="end" fill="#555">0</text>
+<path d="M62 201.4H672" stroke="#ddd"/><text x="54" y="205.4" text-anchor="end" fill="#555">0.5</text>
+<path d="M62 130.8H672" stroke="#777"/><text x="54" y="134.8" text-anchor="end" fill="#555">1</text>
+<path d="M62 60.1H672" stroke="#ddd"/><text x="54" y="64.1" text-anchor="end" fill="#555">1.5</text>
+<text x="680" y="134.8" fill="#555">as expected</text>
+<path d="M85.5 192.9V99.7" stroke="#0072b2" stroke-width="2.5"/><circle cx="85.5" cy="146.3" r="5" fill="#0072b2"/>
+<path d="M132.4 167.5V82.7" stroke="#0072b2" stroke-width="2.5"/><circle cx="132.4" cy="125.1" r="5" fill="#0072b2"/>
+<path d="M179.3 161.8V58.7" stroke="#0072b2" stroke-width="2.5"/><circle cx="179.3" cy="109.6" r="5" fill="#0072b2"/>
+<path d="M226.2 163.2V94.0" stroke="#0072b2" stroke-width="2.5"/><circle cx="226.2" cy="129.3" r="5" fill="#0072b2"/>
+<path d="M273.2 174.5V101.1" stroke="#0072b2" stroke-width="2.5"/><circle cx="273.2" cy="137.8" r="5" fill="#0072b2"/>
+<path d="M320.1 156.2V70.0" stroke="#0072b2" stroke-width="2.5"/><circle cx="320.1" cy="113.8" r="5" fill="#0072b2"/>
+<path d="M367.0 166.1V88.4" stroke="#d55e00" stroke-width="2.5"/><circle cx="367.0" cy="126.5" r="5" fill="#d55e00"/>
+<path d="M413.9 159.0V81.3" stroke="#0072b2" stroke-width="2.5"/><circle cx="413.9" cy="119.4" r="5" fill="#0072b2"/>
+<path d="M460.8 161.8V89.8" stroke="#0072b2" stroke-width="2.5"/><circle cx="460.8" cy="126.5" r="5" fill="#0072b2"/>
+<path d="M507.8 188.7V103.9" stroke="#0072b2" stroke-width="2.5"/><circle cx="507.8" cy="146.3" r="5" fill="#0072b2"/>
+<path d="M554.7 173.1V75.7" stroke="#0072b2" stroke-width="2.5"/><circle cx="554.7" cy="123.7" r="5" fill="#0072b2"/>
+<path d="M601.6 168.9V79.9" stroke="#0072b2" stroke-width="2.5"/><circle cx="601.6" cy="125.1" r="5" fill="#0072b2"/>
+<path d="M648.5 151.9V50.2" stroke="#0072b2" stroke-width="2.5"/><circle cx="648.5" cy="101.1" r="5" fill="#0072b2"/>
+<text x="85.5" y="290" text-anchor="middle" fill="#555">-6</text>
+<text x="132.4" y="290" text-anchor="middle" fill="#555">-5</text>
+<text x="179.3" y="290" text-anchor="middle" fill="#555">-4</text>
+<text x="226.2" y="290" text-anchor="middle" fill="#555">-3</text>
+<text x="273.2" y="290" text-anchor="middle" fill="#555">-2</text>
+<text x="320.1" y="290" text-anchor="middle" fill="#555">-1</text>
+<text x="367.0" y="290" text-anchor="middle" fill="#555">0</text>
+<text x="413.9" y="290" text-anchor="middle" fill="#555">+1</text>
+<text x="460.8" y="290" text-anchor="middle" fill="#555">+2</text>
+<text x="507.8" y="290" text-anchor="middle" fill="#555">+3</text>
+<text x="554.7" y="290" text-anchor="middle" fill="#555">+4</text>
+<text x="601.6" y="290" text-anchor="middle" fill="#555">+5</text>
+<text x="648.5" y="290" text-anchor="middle" fill="#555">+6</text>
+<text x="367" y="316" text-anchor="middle">the hour that begins so many hours after the call</text>
+<text x="16" y="159" text-anchor="middle" transform="rotate(-90 16 159)">heard, over expected</text></svg>

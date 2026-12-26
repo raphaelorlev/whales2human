@@ -1,0 +1,25 @@
+2016-05-22 67800 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=599/600 alarms=360/360
+2016-05-22 60600 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=599/600 alarms=360/360
+2017-05-23 1200 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2017-05-22 80400 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=599/600 alarms=360/360
+2016-04-16 85800 whale=10/10 clicks=259/259 noise=10/10 laid=3/3 calls=600/600 alarms=360/360
+2016-04-16 78600 whale=10/10 clicks=97/97 noise=10/10 laid=7/7 calls=600/600 alarms=360/360
+2020-04-17 16800 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2020-04-17 9600 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2026-06-14 22200 whale=10/10 clicks=134/134 noise=10/10 laid=7/7 calls=600/600 alarms=360/360
+2026-06-14 15000 whale=10/10 clicks=439/439 noise=10/10 laid=4/4 calls=600/600 alarms=360/360
+2020-02-14 63000 whale=10/10 clicks=27/27 noise=10/10 laid=9/9 calls=600/600 alarms=360/360
+2020-02-14 55800 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2016-04-05 67200 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2016-04-05 60000 whale=10/10 clicks=97/97 noise=10/10 laid=8/8 calls=600/600 alarms=360/360
+2020-05-31 74400 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2020-05-31 67200 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2025-08-26 38400 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2025-08-26 31200 whale=10/10 clicks=56/56 noise=10/10 laid=9/9 calls=600/600 alarms=360/360
+2016-11-07 41400 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2016-11-07 34200 whale=10/10 clicks=0/0 noise=10/10 laid=10/10 calls=600/600 alarms=360/360
+2026-07-05 4200 whale=10/10 clicks=568/568 noise=10/10 laid=2/2 calls=600/600 alarms=360/360
+2026-07-04 83400 whale=10/10 clicks=147/147 noise=10/10 laid=7/7 calls=600/600 alarms=360/360
+2019-03-26 66000 whale=10/10 clicks=37/37 noise=10/10 laid=9/9 calls=600/600 alarms=360/360
+2019-03-26 58800 whale=10/10 clicks=148/148 noise=10/10 laid=7/7 calls=599/600 alarms=360/360
+Total whale=240/240 clicks=2009/2009 noise=240/240 laid=202/202 calls=14396/14400 alarms=8640/8640

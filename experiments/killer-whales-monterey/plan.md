@@ -173,9 +173,15 @@ So a yes and a no will mean something, but an "undecided" is likely, and it leav
 4. The first commit said that the authors had checked every alarm of April 2018 by ear. That was an earlier version of their detector.
 5. The minutes and alarms of the development months are in the repository, and the sample that will be made again from the sound is fixed.
 
-**24 December 2026, 23:50 UTC.** The output now also says how many encounters do not count and why, as @DenisSergeevitch asked. In the development months all seven drop out of question 1: five had no sperm whales before, and two fall into classes with fewer than 200 yardsticks. No number of the score changes.
+**24 December 2026, 23:28 UTC** (this line said 23:50 until 26 December, the commit is from 23:28). The output now also says how many encounters do not count and why, as @DenisSergeevitch asked. In the development months all seven drop out of question 1: five had no sperm whales before, and two fall into classes with fewer than 200 yardsticks. No number of the score changes.
 
 The scan itself, the questions, the limits and all other parts of the rule are as they were.
+
+## Scored on 26 December 2026, 07:11 UTC
+
+Once, after all 240 parts of [the scan](https://github.com/lemonleks/whales2human/actions/runs/51660303246) were complete at 07:01 ([run](https://github.com/lemonleks/whales2human/actions/runs/51912853854), [output](score.txt), [result](../../theories/failed/killer-whales-monterey.md)). **After the call: no. Around the call: no.** The rule was not changed after 24 December.
+
+**What this plan had not said.** The minutes of the development months in this folder were made without two settings that the [steps](#every-step) below name: the detector calculates in 32 bits on every machine, and a laid whale counts only if at least half of the clicks found are its own. The scan of all days had both from its start on 24 December, 20:19 UTC. So the development months, scanned again with all other days, are not digit for digit the same. No whale minute differs, all 732 alarms of killer whales are there again with 11 more, and they make the same seven encounters. But dolphins have 3,951 alarms, not 3,318, and laid whales are found in 5% fewer minutes ([again](development-again.txt), [minutes](development-again)).
 
 ## Checked before the test
 

@@ -6,6 +6,8 @@
 
 **What we can say:** at this place, a visit of killer whales is no example of how a strong reaction to a known sound looks on one microphone. That was our hope. This does not show that sperm whales ignore killer whales. Most callers there probably eat fish.
 
+*26 December 2026: the same question off Monterey, with certain times of the calls, gives a planned "no", with doubts of its own ([T-2734](killer-whales-monterey.md)).*
+
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2672](https://github.com/DenisSergeevitch/whales2human/pull/2672) · 24 December 2026, corrected the same day after a review · [plan, public before the score, with later notes](../../experiments/killer-whale-visits/plan.md) · [score](../../experiments/killer-whale-visits/results/score.txt) · [replay](../../experiments/README.md#killer-whale-visits)
 
 ## Where the data come from

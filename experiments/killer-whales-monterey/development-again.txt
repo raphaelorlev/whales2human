@@ -1,0 +1,43 @@
+7 encounters with killer whales in 2952 days
+after the call: no encounter counts: too few
+  encounters that do not count: 0 for a gap in the recording, 5 for no sperm whales in the three hours before, 0 for humpback song in the hour before, 0 for another background than before, 2 for fewer than 200 yardsticks in the class
+around the call: 1 encounters, whales in 1.7% of the minutes, 47.5% expected, ratio 0.04 (-1.26 to 1.33), chance 0.06500, as low in 25.00% of 7 moves, which spread 1.05 times as much as expected, laid whales found 59%, before 56%: too few
+  encounters that do not count: 0 for a gap in the recording, 5 for no sperm whales in the three hours before, 0 for humpback song in the hour before, 0 for another background than before, 1 for fewer than 200 yardsticks in the class
+
+Without the 0 of 7 encounters on the days that #1670 has set aside:
+  after the call: no encounter counts: too few
+  around the call: 1 encounters, whales in 1.7% of the minutes, 47.5% expected, ratio 0.04 (-1.26 to 1.33), chance 0.06500, as low in 25.00% of 7 moves, which spread 1.05 times as much as expected, laid whales found 59%, before 56%: too few
+
+Without the 0 of 7 encounters with alarms in the middle of humpback song in the twelve hours before, which may have begun there:
+  after the call: no encounter counts: too few
+  around the call: 1 encounters, whales in 1.7% of the minutes, 47.5% expected, ratio 0.04 (-1.26 to 1.33), chance 0.06500, as low in 25.00% of 7 moves, which spread 1.05 times as much as expected, laid whales found 59%, before 56%: too few
+
+The hour that begins so many hours after the call became certain:
+  -6: 1 encounters, whales in 6.7% of the minutes, 44.1% expected, ratio 0.15 (-1.10 to 1.40), chance 0.12500, as low in 10.00% of 9 moves, which spread 1.00 times as much as expected, laid whales found 0%, before 0%
+  -5: 1 encounters, whales in 0.0% of the minutes, 0.7% expected, ratio 0.00 (-5.52 to 5.52), chance 0.87434, as low in 11.11% of 8 moves, which spread 1.00 times as much as expected, laid whales found 38%, before 52%
+  -4: no encounter counts
+  -3: no encounter counts
+  -2: no encounter counts
+  -1: 1 encounters, whales in 3.3% of the minutes, 44.1% expected, ratio 0.08 (-1.17 to 1.32), chance 0.08000, as low in 22.22% of 8 moves, which spread 1.00 times as much as expected, laid whales found 69%, before 56%
+  +0: no encounter counts
+  +1: 1 encounters, whales in 11.7% of the minutes, 0.7% expected, ratio 15.99 (10.79 to 21.19), chance 1.00000, as low in 100.00% of 12 moves, which spread 1.00 times as much as expected, laid whales found 38%, before 33%
+  +2: no encounter counts
+  +3: 1 encounters, whales in 15.0% of the minutes, 44.1% expected, ratio 0.34 (-1.09 to 1.77), chance 0.27337, as low in 25.00% of 11 moves, which spread 1.15 times as much as expected, laid whales found 9%, before 12%
+  +4: 1 encounters, whales in 0.0% of the minutes, 0.3% expected, ratio 0.00 (-7.61 to 7.61), chance 0.92964, as low in 88.89% of 8 moves, which spread 1.00 times as much as expected, laid whales found 68%, before 86%
+  +5: no encounter counts
+  +6: no encounter counts
+
+The first question in other ways:
+  from the first of the five alarms on: no encounter counts
+  whatever the background does: 1 encounters, whales in 0.0% of the minutes, 1.5% expected, ratio 0.00 (-8.32 to 8.32), chance 0.79000, as low in 66.67% of 26 moves, which spread 1.25 times as much as expected, laid whales found 38%, before 28%
+  yardsticks 6 hours away from any call: no encounter counts
+  yardsticks 24 hours away from any call: no encounter counts
+  yardsticks 48 hours away from any call: no encounter counts
+  a call is certain with alarm number 1: 2 encounters, whales in 5.0% of the minutes, 55.9% expected, ratio 0.09 (-0.69 to 0.87), chance 0.01585, as low in 3.70% of 26 moves, which spread 1.00 times as much as expected, laid whales found 17%, before 31%
+  a call is certain with alarm number 3: no encounter counts
+  a call is certain with alarm number 10: no encounter counts
+  as first published, with alarm number 3 and whatever the humpback whales do: 3 encounters, whales in 0.0% of the minutes, 1.2% expected, ratio 0.00 (-3.81 to 3.81), chance 0.44502, as low in 7.69% of 64 moves, which spread 1.00 times as much as expected, laid whales found 42%, before 33%
+
+Dolphins, at least a day away from killer whales, 34 encounters:
+  after the call: 1 encounters, whales in 100.0% of the minutes, 82.4% expected, ratio 1.21 (0.67 to 1.76), chance 1.00000, as low in 100.00% of 55 moves, which spread 1.00 times as much as expected, laid whales found 0%, before 33%: too few
+  around the call: 3 encounters, whales in 32.8% of the minutes, 16.6% expected, ratio 1.97 (0.80 to 3.13), chance 1.00000, as low in 100.00% of 51 moves, which spread 1.00 times as much as expected, laid whales found 3%, before 16%: too few

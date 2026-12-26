@@ -1,0 +1,21 @@
+counts {'dives': 57, 'copied': 8, 'clicking': 0, 'missing': 0, 'risk': 49, 'censored': np.int64(2), 'dropped': 326} bins 2008 events 38
+C30 bins 111 events in them 5 cue dives 7 groups ['A', 'B', 'C']
+gain -37.6752 bits per group {'A': np.float64(-30.988157020993143), 'B': np.float64(-6.821272399349662), 'C': np.float64(0.13425674690717812)}
+placebo -30.8836 bits per group {'A': np.float64(-27.833605512584764), 'B': np.float64(-2.940959380000217), 'C': np.float64(-0.10899118906504464)}
+C30 coefficient (standardised) +0.1482
+time-shift null (199 draws, seed 7): p = 0.880
+conditions {'a': np.False_, 'b': np.False_, 'c': np.True_, 'd': np.False_, 'e': np.False_, 'f': False}
+verdict inconclusive (exposure)
+
+post hoc: clicks of the first 60 s that the partner's list has at one lag (densest 20 ms of all differences up to 5 s)
+  091b 5809: 62 of 62
+  090a 21311: 90 of 93
+  090a 29778: 72 of 73
+  090b 28329: 72 of 74
+  061c 7248: 0 of 52
+  061c 11550: 0 of 53
+  061c 14934: 5 of 58
+scored dives 41 of them with half or more shared ['090a 21311', '090a 29778', '090b 28329', '091b 5809']
+matched count, first clicks in cue steps / expected / cue steps / cue dives: 5 / 0.49 / 111 / 7
+the same without the shared dives: 2 / 0.13 / 48 / 3
+planned gain without them +0.39 bits, placebo -0.09
