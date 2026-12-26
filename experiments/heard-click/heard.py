@@ -17,7 +17,8 @@ RECORDERS = ("BLE2017-501", "BLE2018-508", "BLE2018-384", "BLE2019-705")   # one
 UNSEEN = RECORDERS[:2]                 # nobody looked at two whales at once there; T-1545 did on the other two, with another measure
 TWICE = ("BLE2018-384", "20191028T143956Z")   # from then on a second recorder beside it heard the same whales
 CLICKS = "https://github.com/lemonleks/whales2human/releases/download/whale-minutes/"
-TABLES = HERE.parent / "whale-minutes"  # places of the whales, how well a recording fits, days: in this repository
+TABLES = HERE.parent / "whale-minutes"
+SNAPSHOT = "https://raw.githubusercontent.com/lemonleks/whales2human/ec3e8f423492d92fe9789ec87dec7933ad46bde9/experiments/whale-minutes/"
 SOUND, FLOOR = 1500.0, 868.0           # m/s; m, depth of the recorder
 FIT, HEARD = 70, 30                    # % of loud clicks that fit the array; clicks a whale needs in a minute
 EVEN, LIMITS = 0.25, (0.2, 2.5)        # a click is on the beat if within a quarter of a beat of the expected moment; a beat lasts 0.2 to 2.5 s
@@ -138,13 +139,33 @@ def pair(A, B, rho):
 
 
 # ---------------------------------------------------------------- recordings
+def checked_input(folder, key, pins, url=None):
+    """Use the scored revision. A changing checkout must not change the inputs."""
+    digest = pins[key]
+    if url is None:
+        local = TABLES / key
+        if local.is_file() and hashlib.sha256(local.read_bytes()).hexdigest() == digest:
+            return local
+        url = SNAPSHOT + key
+    path = folder / key
+    if path.exists():
+        data = path.read_bytes()
+    else:
+        with urllib.request.urlopen(url, timeout=300) as response:
+            data = response.read()
+    if hashlib.sha256(data).hexdigest() != digest:
+        raise SystemExit(f"{key}: not the file in inputs.csv")
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("xb") as f:
+            f.write(data)
+    return path
+
+
 def fetch(folder, name, pins, keep):
     import duckdb
     def get(key, url=None):
-        path = folder / key if url else TABLES / key
-        if url and not path.exists(): path.write_bytes(urllib.request.urlopen(url, timeout=300).read())
-        if hashlib.sha256(path.read_bytes()).hexdigest() != pins[key]: raise SystemExit(f"{key}: not the file in inputs.csv")
-        return path
+        return checked_input(folder, key, pins, url)
     rows = lambda path: csv.DictReader(io.StringIO((gzip.decompress(path.read_bytes()) if path.suffix == ".gz" else path.read_bytes()).decode()))
     fit = {r["recording"] for r in rows(get(f"recordings/{name}.csv.gz")) if r["fit"] and float(r["fit"]) >= FIT}
     kind = {r["day"]: r["kind"] for r in rows(get("days.csv")) if r["recorder"] == name}; places = {}
