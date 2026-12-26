@@ -1,0 +1,11 @@
+Development observed 0.6000872 uniform 0.4121196
+Matched all 18 digests and 1073 predictions
+C P D flat 0.2585693 0.1352058 0.2681466 0.2745751
+C-P by pair +0.174317 +0.133667 +0.132356 +0.144211 +0.098064 +0.116801 +0.095200 +0.121491 +0.094164
+After scoring, best constant per clip minus P +0.0358617 better clips 13
+band  n weight  forecast  observed
+0 236 0.2364 0.0320 0.0292
+1 74 0.0985 0.3548 0.2740
+2 245 0.2461 0.4998 0.4621
+3 255 0.2084 0.7230 0.7482
+4 263 0.2106 0.8594 0.9672

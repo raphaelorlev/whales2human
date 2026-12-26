@@ -18,7 +18,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('tables', type=Path)
     parser.add_argument('audio', type=Path)
-    parser.add_argument('--rows', type=Path, help='new file for a local copy of all predictions and labels')
+    parser.add_argument('--rows', type=Path, help='new file for derived predictions and labels')
     args = parser.parse_args()
     lander = detector(args.tables)
     files = checked_audio(args.audio, held=True)
@@ -52,8 +52,8 @@ def main():
             kept += target.sum()
             rates.append([target.mean(), *preds.mean(axis=0)])
             loss.append(((preds-target[:, None])**2).mean(axis=0))
-            detail.extend([k+1, entry[0], h[-1], *p, int(y)]
-                          for h,p,y in zip(ix, preds, target))
+            detail.extend([len(rates), h[-1], f'{p[1]:.10f}', int(p[2]), int(y)]
+                          for h, p, y in zip(ix, preds, target))
         total += n
         survived += kept
         v = np.mean(loss[-2:], axis=0)
@@ -76,8 +76,8 @@ def main():
     print('insufficient' if confirmed < .95*1967 else 'supported' if success else 'failed')
     if args.rows:
         with args.rows.open('x', newline='') as f:
-            out = csv.writer(f)
-            out.writerow(['pair', 'recording', 'j', *LABELS, 'intact'])
+            out = csv.writer(f, lineterminator='\n')
+            out.writerow(['clip', 'j', 'P', 'D', 'intact'])
             out.writerows(detail)
 
 

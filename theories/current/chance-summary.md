@@ -71,6 +71,7 @@ That last page says it does not show that the effects are absent. A later note o
 1. Run your whole rule on worlds without an effect that keep each animal's own rhythm and the gaps in the record. [The null bench](../../tools/null-bench.md) does part of this for exchanges of codas. Its whales share no mood, noise or company, so real false alarms can be higher.
 2. Print where the shuffled values lie, and how many cases the shuffle can change.
 3. Plant the effect in the raw record, all cases together, and pass it through every step. Say [what the study could detect](../../.agents/skills/autoresearch/references/commands/classic.md#what-could-this-study-detect) before the score.
+   In [54 clips combined in pairs](../../discoveries/six-in-mixtures.md), scattering the observed losses at random underestimated the number of intact six-click runs. For tests that require several earlier marks in a row, check losses by level above background too.
 4. Name the unit and fix its weight in the plan. Print the score with one vote per date or animal and with one vote per case, and say how much the largest unit carries.
 5. Call a range calibrated only if you measured how often it holds the truth.
 
