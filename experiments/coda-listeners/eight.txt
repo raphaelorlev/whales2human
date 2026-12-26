@@ -1,0 +1,4 @@
+first recording     recordings   16 kHz: codas, by chance   8 kHz: codas, by chance, found again   8 kHz, lower threshold
+20181129T030618Z           33               68,        11              29,         4,          25        27, 5, 23
+20190416T140618Z           29               80,         2              40,         4,          26        40, 5, 26
+both: of 148 codas 51 are found again at 8 kHz, 34%, and 49 with the lower threshold, 33%

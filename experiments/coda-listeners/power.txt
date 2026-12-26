@@ -1,0 +1,44 @@
+4 encounters, 407 pairs of coda and listener, 63 bouts
+   0% more listeners pause: found   0%, 'no change of more than 8 points'  68%
+   5% more listeners pause: found  18%, 'no change of more than 8 points'   8%
+   8% more listeners pause: found  53%, 'no change of more than 8 points'   1%
+   10% more listeners pause: found  76%, 'no change of more than 8 points'   0%
+   15% more listeners pause: found  96%, 'no change of more than 8 points'   0%
+   the pace of all changes by 0%: found   0%, 'at most 4%'   0%
+   the pace of all changes by 3%: found  18%, 'at most 4%'   0%
+   the pace of all changes by 4%: found  42%, 'at most 4%'   0%
+   the pace of all changes by 5%: found  68%, 'at most 4%'   0%
+   the pace of all changes by 7%: found  92%, 'at most 4%'   0%
+6 encounters, 610 pairs of coda and listener, 94 bouts
+   0% more listeners pause: found   0%, 'no change of more than 8 points'  94%
+   5% more listeners pause: found  54%, 'no change of more than 8 points'  16%
+   8% more listeners pause: found  86%, 'no change of more than 8 points'   2%
+   10% more listeners pause: found  98%, 'no change of more than 8 points'   0%
+   15% more listeners pause: found 100%, 'no change of more than 8 points'   0%
+   the pace of all changes by 0%: found   0%, 'at most 4%'  65%
+   the pace of all changes by 3%: found  54%, 'at most 4%'   2%
+   the pace of all changes by 4%: found  82%, 'at most 4%'   0%
+   the pace of all changes by 5%: found  98%, 'at most 4%'   0%
+   the pace of all changes by 7%: found 100%, 'at most 4%'   0%
+8 encounters, 813 pairs of coda and listener, 126 bouts
+   0% more listeners pause: found   0%, 'no change of more than 8 points'  94%
+   5% more listeners pause: found  74%, 'no change of more than 8 points'  11%
+   8% more listeners pause: found  96%, 'no change of more than 8 points'   0%
+   10% more listeners pause: found 100%, 'no change of more than 8 points'   0%
+   15% more listeners pause: found 100%, 'no change of more than 8 points'   0%
+   the pace of all changes by 0%: found   0%, 'at most 4%'  92%
+   the pace of all changes by 3%: found  76%, 'at most 4%'   8%
+   the pace of all changes by 4%: found  96%, 'at most 4%'   0%
+   the pace of all changes by 5%: found 100%, 'at most 4%'   0%
+   the pace of all changes by 7%: found 100%, 'at most 4%'   0%
+10 encounters, 1017 pairs of coda and listener, 157 bouts
+   0% more listeners pause: found   2%, 'no change of more than 8 points'  96%
+   5% more listeners pause: found  86%, 'no change of more than 8 points'   5%
+   8% more listeners pause: found 100%, 'no change of more than 8 points'   0%
+   10% more listeners pause: found 100%, 'no change of more than 8 points'   0%
+   15% more listeners pause: found 100%, 'no change of more than 8 points'   0%
+   the pace of all changes by 0%: found   0%, 'at most 4%'  94%
+   the pace of all changes by 3%: found  90%, 'at most 4%'   3%
+   the pace of all changes by 4%: found  98%, 'at most 4%'   0%
+   the pace of all changes by 5%: found 100%, 'at most 4%'   0%
+   the pace of all changes by 7%: found 100%, 'at most 4%'   0%

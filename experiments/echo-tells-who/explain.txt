@@ -1,0 +1,11 @@
+68 pairs up to 20 s apart with two clear spacings
+
+ group            pairs   both spacings confirmed by the second reader
+ one, alike         33      31      one voice, one place: as we had expected
+ one, unsteady       6       5      one voice, but the echo of one of the two calls is not even like itself (steady below .3)
+ one, late           8       8      one voice, but 10 s or more apart: the whale has moved on, or its echo has changed
+ one, open           4       3      one voice, two places: we do not know why
+ two, apart          6       5      two voices, two places: as we had expected
+ two, one place      8       8      two voices, one place: two whales side by side, or one that has turned
+ two, half           1       1      two voices, and the echoes are half alike (.15 to .25)
+ two, judge          2       2      the spacings differ, but the rows of pulses are alike (.3 or more): the judge may have misread one whale

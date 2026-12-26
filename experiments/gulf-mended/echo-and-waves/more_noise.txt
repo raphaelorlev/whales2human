@@ -1,0 +1,3 @@
+18 quiet encounters, 215 pieces of one minute
+noise 6 dB louder: the tail of the echo becomes 0.86 times as long (0.73 to 0.98), that of the click itself 0.66 times (0.45 to 1.10); 153 pieces in 17 encounters still stand out
+noise 12 dB louder: the tail of the echo becomes 0.42 times as long (0.22 to 0.72), that of the click itself 0.40 times (0.28 to 0.57); 80 pieces in 15 encounters still stand out

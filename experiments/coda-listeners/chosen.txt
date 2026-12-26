@@ -1,0 +1,21 @@
+191 codas cut out
+69 recordings, 17539 codas added
+17539 codas added in 69 recordings. A row of the search lies over 47% of them, one with clear pulses over 37%
+What the whales do, less what they usually do in the same encounter at all added codas. 95% by drawing recordings, the usual value drawn too
+  silent the choice, found by a rule                                               8145 +0.118 points (-0.626 to +0.939)
+  silent the choice, and with clear pulses                                         6323 +0.392 points (-0.494 to +1.334)
+  silent the detector, the same whales with the coda in the sound, less without   18938 +0.153 points (+0.067 to +0.253)
+  silent both together, with the coda in the sound, clear pulses                   6323 +0.565 points (-0.345 to +1.550)
+  silent told only without the coda 0, only with it 0; silent only with it 34, only without it 5
+  loud   the choice, found by a rule                                               7375 -0.045 dB (-0.088 to +0.011)
+  loud   the choice, and with clear pulses                                         5719 -0.029 dB (-0.072 to +0.029)
+  loud   the detector, the same whales with the coda in the sound, less without   17141 -0.001 dB (-0.003 to +0.001)
+  loud   both together, with the coda in the sound, clear pulses                   5718 -0.030 dB (-0.072 to +0.029)
+  loud   told only without the coda 1, only with it 3
+  pace   the choice, found by a rule                                               4904 +0.016 % (-0.199 to +0.284)
+  pace   the choice, and with clear pulses                                         3788 -0.058 % (-0.287 to +0.241)
+  pace   the detector, the same whales with the coda in the sound, less without   11471 -0.004 % (-0.012 to +0.004)
+  pace   both together, with the coda in the sound, clear pulses                   3781 -0.079 % (-0.306 to +0.225)
+  pace   told only without the coda 12, only with it 5
+  course the choice, found by a rule                                               7564 +0.003 of the score (-0.011 to +0.019)
+  course the choice, and with clear pulses                                         5845 -0.003 of the score (-0.018 to +0.013)

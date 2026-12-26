@@ -1,0 +1,5 @@
+83 encounters, 78 days on 14 recorders
+mean delay of the energy after the beginning of the echo: middle 4.7 ms, from -2.5 to 7.1
+goes together with the value of smear.py: +0.83
+tail and wind: +0.57, p = 0.0001
+tail and height of the waves: +0.60, p = 0.0001

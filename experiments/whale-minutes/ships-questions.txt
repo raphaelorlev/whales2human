@@ -1,0 +1,12 @@
+BLE2018-384 at first       8 ships, north -132.8, misses 1.0
+BLE2018-384 from 20191003 no ship
+BLE2018-384 from 20191028 no ship
+BLE2018-384 from 20191105 no ship
+WIL2019-532 at first       8 ships, north   63.0, misses 1.0
+WIL2019-532 from 20200406 11 ships, north   62.8, misses 1.3
+VAC2018-510 at first       8 ships, north -149.6, misses 1.6
+VAC2018-510 from 20190317  8 ships, north -148.3, misses 1.3
+WIL2017-511 at first       7 ships, north -105.3, misses 1.1
+WIL2017-511 from 20180524  3 ships, north -103.0, misses 0.7
+HAT2019-378, hydrophones as the guide has them: 16 of 30 recordings left out, the others miss by 4.3
+HAT2019-378, hydrophones as we took them: 4 of 30 recordings left out, the others miss by 1.3

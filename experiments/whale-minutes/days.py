@@ -22,7 +22,7 @@ import listen
 import numpy as np
 
 MD5, SURE, HIGH, ENOUGH = "d5047c0668e850ad58f1c5aaefe0eb86", 0.15, 0.68, 4
-HEARD = {"sperm": {"SpermWhale"}, "pilot": {"PilotWhaleWhistle", "PilotKillerWhaleWhistle"}, "dolphin": {"DolphinClick", "DolphinWhistle"}}
+HEARD = {"sperm": {"SpermWhale"}, "pilot": {"PilotWhaleWhistle", "PilotKillerWhaleWhistle"}, "dolphin": {"DolphinClick", "DolphinWhistle", "DolphinWhistles"}}
 FIELDS = ["recorder", "day", "recordings", "whales", "with_pulses", "low", *(f"jasco_{k}" for k in HEARD), "kind"]
 
 
@@ -45,7 +45,10 @@ def hours(path):
                     t = datetime.datetime.strptime(r[next(c for c in sheet.fieldnames if c.startswith("Time") and "UTC" in c)], "%Y-%m-%d %H:%M")
                 except ValueError:
                     continue
-                out[site, t] = {k: any(r[c] == "1" for c in some) for k, some in columns.items() if some}
+                for k, some in columns.items():  # two sheets of WIL share 19 hours
+                    if some:
+                        now = out.setdefault((site, t), {})
+                        now[k] = now.get(k, False) or any(r[c] == "1" for c in some)
     return out
 
 

@@ -142,6 +142,8 @@ def _high(y, sos):
 
 @njit(fastmath=True, cache=True)
 def _energy(y, w):
+    # After very loud sounds an error of rounding stays in this sum of 32 bits (found by @GusevV1987 in #2975). The published tables come from it, so it stays as it is.
+    # For new work run your program through ../gulf-mended/mended.py, which has the same sum in 64 bits.
     n = len(y); e = np.empty(n, np.float32); s = np.float32(0.); f = np.float32(1. / w)
     for i in range(n + w // 2):
         if i < n: s += y[i] * y[i]

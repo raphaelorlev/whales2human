@@ -1,0 +1,7 @@
+hunts removed by plan rule 3: sw15_078c 6 (1 cued), sw15_091a 8 (2 cued)
+dives that start after the last annotated coda: 30 hunts outside the annotated span: 46 of 110 all silent: True
+as planned: dev 73 (22 cued), b -0.0249 (-0.1249 to +0.0258); later 37 (10), MSE constant 0.0158 rival 0.0219, dMSE -0.00061; without sw16_103a at 15,420 s: rival 0.0102, dMSE +0.00030
+cuts lifted: dev 79 (23 cued), b -0.0074 (-0.1030 to +0.0552); later 45 (12), MSE constant 0.0238 rival 0.0207, dMSE -0.00009; without sw16_103a at 15,420 s: rival 0.0115, dMSE +0.00014
+dive starts before the last annotated coda: dev 53 (22 cued), b -0.0294 (-0.1230 to +0.0335); later 27 (10), MSE constant 0.0192 rival 0.0298, dMSE -0.00217; without sw16_103a at 15,420 s: rival 0.0121, dMSE +0.00051
+inside the annotated span: dev 40 (22 cued), b -0.0589 (-0.1550 to -0.0064); later 24 (10), MSE constant 0.0216 rival 0.0206, dMSE -0.00169; without sw16_103a at 15,420 s: rival 0.0134, dMSE -0.00015
+inside the annotated span, cuts lifted: dev 43 (23 cued), b -0.0503 (-0.1342 to +0.0003); later 27 (12), MSE constant 0.0242 rival 0.0196, dMSE -0.00057; without sw16_103a at 15,420 s: rival 0.0151, dMSE +0.00040

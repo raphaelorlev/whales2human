@@ -1,0 +1,3 @@
+dev 73 hunts 22 own-cued; later 37 hunts 10 own-cued
+dev own coefficient -0.0249; later MSE R 0.0219 C 0.0225 dMSE -0.00061
+later dMSE R+heard vs R -0.00012
