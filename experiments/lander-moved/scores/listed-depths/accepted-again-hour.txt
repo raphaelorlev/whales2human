@@ -1,0 +1,236 @@
+ALL PARTNERS
+
+course
+  development: 907 whales with a value, 0 dropped (fewer than 5 other days), 690 scored, 30 of them without 10 clock whales (c = 0)
+  test: 1092 whales with a value, 0 dropped (fewer than 5 other days), 820 scored, 287 of them without 10 clock whales (c = 0)
+  weights G0 0.568, G1 0.568, G2 0.566, clock weight a -0.350
+  PRIMARY, by site and week          G0 +13.3% (+9.1 to +16.7)  G1 +13.3% (+9.1 to +16.7)  G2 +13.1% (+9.0 to +16.6)  [820 whales, 50 weeks]
+    reading: zero kept               G0 +13.3% (+9.1 to +16.7)  G1 +13.3% (+9.1 to +16.7)  G2 +13.1% (+9.0 to +16.6)  [820 whales, 50 weeks]
+    against wrong days, 745 of 820 whales: G2 +13.0%, wrong days -0.0% (95th percentile +0.7%), p = 0.0005: stands
+    reading: steady velocity removed G0 +13.5% (+9.5 to +17.3)  G1 +15.3% (+11.6 to +20.4)  G2 +14.6% (+10.9 to +19.8)  [810 whales, 46 weeks]
+    against wrong days, 745 of 810 whales: G2 +13.8%, wrong days +0.1% (95th percentile +1.4%), p = 0.0005: stands
+  VERDICT STANDS; by the first rule: stands
+  station-days drawn                 G0 +13.3% (+9.5 to +16.6)  G1 +13.3% (+9.5 to +16.6)  G2 +13.1% (+9.4 to +16.5)  [820 whales, 70 station_days]
+  first half of each deployment      G0  +9.8% (-0.3 to +17.4)  G1  +9.8% (-0.3 to +17.4)  G2 +10.5% (+0.8 to +17.9)  [181 whales, 26 weeks]
+  second half of each deployment     G0 +14.2% (+10.1 to +18.7)  G1 +14.2% (+10.1 to +18.7)  G2 +13.8% (+9.4 to +18.4)  [639 whales, 25 weeks]
+  station ble alone                  G0 +13.7% (+9.5 to +17.6)  G1 +13.7% (+9.5 to +17.6)  G2 +13.5% (+9.3 to +17.5)  [741 whales, 35 weeks]
+  station sav alone                  G0  +8.1% (-40.7 to +23.6)  G1  +8.1% (-40.7 to +23.6)  G2  +8.0% (-40.5 to +23.5)  [28 whales, 7 weeks]
+  station wil alone                  G0  +9.8% (-18.0 to +17.9)  G1  +9.8% (-18.0 to +17.9)  G2  +9.8% (-20.0 to +18.8)  [51 whales, 8 weeks]
+  deployment ble AMAR501 alone       G0 +12.7% (-3.8 to +20.9)  G1 +12.7% (-3.8 to +20.9)  G2 +12.6% (-4.5 to +21.2)  [94 whales, 14 weeks]
+  deployment ble AMAR508 alone       G0 +11.5% (-2.6 to +13.9)  G1 +11.5% (-2.6 to +13.9)  G2 +11.4% (-2.1 to +13.2)  [316 whales, 6 weeks]
+  deployment ble AMAR705 alone       G0 +17.5% (+11.0 to +23.4)  G1 +17.5% (+11.0 to +23.4)  G2 +17.2% (+10.4 to +23.4)  [331 whales, 15 weeks]
+  deployment sav AMAR505 alone       G0  -5.7% (-14.8 to -2.5)  G1  -5.7% (-14.8 to -2.5)  G2  -5.7% (-14.7 to -2.5)  [3 whales, 2 weeks]
+  deployment sav AMAR510 alone       G0 -10.4% (-10.4 to -10.4)  G1 -10.4% (-10.4 to -10.4)  G2 -10.4% (-10.4 to -10.4)  [4 whales, 1 weeks]
+  deployment sav AMAR679 alone       G0 +11.6% (-58.8 to +27.2)  G1 +11.6% (-58.8 to +27.2)  G2 +11.6% (-58.5 to +27.1)  [21 whales, 4 weeks]
+  deployment wil AMAR379 alone       G0 +10.8% (-16.8 to +17.7)  G1 +10.8% (-16.8 to +17.7)  G2 +10.8% (-20.5 to +18.7)  [46 whales, 5 weeks]
+  deployment wil AMAR511 alone       G0 -60.9% (-60.9 to -60.9)  G1 -60.9% (-60.9 to -60.9)  G2 -60.5% (-60.5 to -60.5)  [3 whales, 1 weeks]
+  deployment wil AMAR532 alone       G0 +30.1% (+29.8 to +66.3)  G1 +30.1% (+29.8 to +66.3)  G2 +30.0% (+29.7 to +67.0)  [2 whales, 2 weeks]
+  without ble                        G0  +9.0% (-18.9 to +19.1)  G1  +9.0% (-18.9 to +19.1)  G2  +9.0% (-19.7 to +19.3)  [79 whales, 15 weeks]
+  G2 with one station-day left out: +12.4% (without ble20200706) to +13.9% (without ble20180909)
+  slow term in place of the clock    G0 +13.3% (+9.1 to +16.7)  G1 +13.3% (+9.1 to +16.7)  G2 +13.2% (+9.1 to +16.6)  [820 whales, 50 weeks]
+  slow term in place of the clock: stands by the first rule (no vote)
+  scale per deployment too           G0 +13.3% (+9.1 to +16.7)  G1 +14.1% (+10.2 to +17.7)  G2 +13.9% (+10.0 to +17.6)  [820 whales, 50 weeks]
+  scale per deployment too: stands by the first rule (no vote)
+  course centred too                 G0 +13.5% (+9.5 to +17.3)  G1 +14.0% (+10.4 to +17.8)  G2 +13.9% (+10.2 to +17.8)  [810 whales, 46 weeks]
+  course centred too: stands by the first rule (no vote)
+
+depth
+  development: 842 whales with a value, 0 dropped (fewer than 5 other days), 641 scored, 31 of them without 10 clock whales (c = 0)
+  test: 996 whales with a value, 28 dropped (fewer than 5 other days), 746 scored, 288 of them without 10 clock whales (c = 0)
+  weights G0 0.562, G1 0.576, G2 0.532, clock weight a 0.487
+  PRIMARY, by site and week          G0 +13.7% (+2.9 to +20.7)  G1 +11.0% (+2.3 to +20.9)  G2  +9.9% (+2.0 to +19.6)  [746 whales, 44 weeks]
+    reading: as above                G0 +13.7% (+2.9 to +20.7)  G1 +11.0% (+2.3 to +20.9)  G2  +9.9% (+2.0 to +19.6)  [746 whales, 44 weeks]
+    against wrong days, 682 of 746 whales: G2 +11.4%, wrong days -0.2% (95th percentile +1.0%), p = 0.0005: stands
+  VERDICT STANDS; by the first rule: stands
+  station-days drawn                 G0 +13.7% (+5.8 to +20.2)  G1 +11.0% (+3.8 to +19.4)  G2  +9.9% (+3.3 to +17.8)  [746 whales, 64 station_days]
+  first half of each deployment      G0 +17.1% (-2.4 to +31.6)  G1 +18.9% (-2.4 to +34.6)  G2 +17.8% (-2.8 to +33.0)  [199 whales, 25 weeks]
+  second half of each deployment     G0 +12.4% (-2.7 to +17.8)  G1  +7.6% (-2.9 to +14.6)  G2  +6.4% (-1.9 to +12.9)  [547 whales, 21 weeks]
+  station ble alone                  G0 +16.3% (+6.5 to +24.2)  G1 +12.7% (+4.2 to +24.3)  G2 +11.3% (+3.7 to +22.4)  [677 whales, 33 weeks]
+  station sav alone                  G0  +8.3% (-115.0 to +35.6)  G1 +22.7% (-69.5 to +71.5)  G2 +22.6% (-62.0 to +70.5)  [20 whales, 4 weeks]
+  station wil alone                  G0 -15.6% (-45.2 to +7.8)  G1 -13.9% (-39.9 to +10.9)  G2 -12.9% (-36.3 to +11.1)  [49 whales, 7 weeks]
+  deployment ble AMAR501 alone       G0 +17.1% (-27.3 to +34.2)  G1 +21.5% (-27.0 to +39.4)  G2 +20.2% (-21.7 to +37.0)  [88 whales, 12 weeks]
+  deployment ble AMAR508 alone       G0 +15.4% (-17.0 to +26.1)  G1  +9.1% (-5.9 to +29.3)  G2  +6.3% (-10.5 to +19.6)  [274 whales, 6 weeks]
+  deployment ble AMAR705 alone       G0 +17.2% (+6.2 to +31.9)  G1 +12.3% (+2.6 to +21.6)  G2 +12.8% (+5.6 to +22.3)  [315 whales, 15 weeks]
+  deployment sav AMAR679 alone       G0  +8.3% (-115.0 to +35.6)  G1 +22.7% (-69.5 to +71.5)  G2 +22.6% (-62.0 to +70.5)  [20 whales, 4 weeks]
+  deployment wil AMAR379 alone       G0 -15.7% (-45.2 to +8.2)  G1 -15.0% (-43.7 to +9.8)  G2 -14.0% (-39.2 to +9.6)  [47 whales, 5 weeks]
+  deployment wil AMAR532 alone       G0 -10.8% (-1080.5 to -0.4)  G1 +13.7% (-2779.4 to +20.5)  G2 +13.1% (-2428.5 to +19.0)  [2 whales, 2 weeks]
+  without ble                        G0  -8.1% (-40.0 to +11.3)  G1  -0.9% (-30.4 to +22.9)  G2  -0.3% (-27.3 to +22.7)  [69 whales, 11 weeks]
+  G2 with one station-day left out: +8.2% (without ble20180330) to +10.9% (without ble20180911)
+  slow term in place of the clock    G0 +13.7% (+2.9 to +20.7)  G1 +11.0% (+2.3 to +20.9)  G2 +10.6% (+1.9 to +20.6)  [746 whales, 44 weeks]
+  slow term in place of the clock: stands by the first rule (no vote)
+  scale per deployment too           G0 +13.7% (+2.9 to +20.7)  G1 +11.0% (+4.1 to +19.0)  G2 +10.2% (+4.0 to +18.1)  [746 whales, 44 weeks]
+  scale per deployment too: stands by the first rule (no vote)
+
+vertical_speed
+  development: 842 whales with a value, 0 dropped (fewer than 5 other days), 641 scored, 31 of them without 10 clock whales (c = 0)
+  test: 996 whales with a value, 28 dropped (fewer than 5 other days), 746 scored, 288 of them without 10 clock whales (c = 0)
+  weights G0 0.169, G1 0.188, G2 0.157, clock weight a 0.421
+  PRIMARY, by site and week          G0  +3.9% (+1.9 to +7.1)  G1  +4.2% (+1.7 to +8.1)  G2  +4.0% (+2.0 to +7.3)  [746 whales, 44 weeks]
+    reading: as above                G0  +3.9% (+1.9 to +7.1)  G1  +4.2% (+1.7 to +8.1)  G2  +4.0% (+2.0 to +7.3)  [746 whales, 44 weeks]
+    against wrong days, 682 of 746 whales: G2 +3.2%, wrong days +0.1% (95th percentile +1.0%), p = 0.0005: stands
+  VERDICT STANDS (no vote); by the first rule: stands
+  station-days drawn                 G0  +3.9% (+2.0 to +6.4)  G1  +4.2% (+1.7 to +7.4)  G2  +4.0% (+2.0 to +6.6)  [746 whales, 64 station_days]
+  first half of each deployment      G0  +3.6% (-1.5 to +7.5)  G1  +6.0% (-0.0 to +10.6)  G2  +5.7% (+1.0 to +9.3)  [199 whales, 25 weeks]
+  second half of each deployment     G0  +4.1% (+2.1 to +9.3)  G1  +3.3% (+1.3 to +8.7)  G2  +3.1% (+1.5 to +7.6)  [547 whales, 21 weeks]
+  station ble alone                  G0  +3.4% (+1.4 to +6.3)  G1  +3.3% (+0.9 to +7.0)  G2  +3.3% (+1.4 to +6.4)  [677 whales, 33 weeks]
+  station sav alone                  G0  +2.7% (+1.1 to +63.3)  G1  +7.7% (+6.2 to +70.6)  G2  +6.7% (+5.3 to +64.0)  [20 whales, 4 weeks]
+  station wil alone                  G0 +11.0% (+0.5 to +24.1)  G1 +13.5% (+0.5 to +27.7)  G2 +11.4% (+0.1 to +23.4)  [49 whales, 7 weeks]
+  deployment ble AMAR501 alone       G0  +0.0% (-3.4 to +5.5)  G1  +0.6% (-3.3 to +5.4)  G2  +1.8% (-2.2 to +5.7)  [88 whales, 12 weeks]
+  deployment ble AMAR508 alone       G0  +2.7% (+1.5 to +12.0)  G1  +2.3% (+0.8 to +13.4)  G2  +2.2% (+1.2 to +11.4)  [274 whales, 6 weeks]
+  deployment ble AMAR705 alone       G0  +5.7% (+1.0 to +8.5)  G1  +5.8% (-0.8 to +9.8)  G2  +5.4% (+0.4 to +8.4)  [315 whales, 15 weeks]
+  deployment sav AMAR679 alone       G0  +2.7% (+1.1 to +63.3)  G1  +7.7% (+6.2 to +70.6)  G2  +6.7% (+5.3 to +64.0)  [20 whales, 4 weeks]
+  deployment wil AMAR379 alone       G0  +4.4% (-4.5 to +16.9)  G1  +4.9% (-16.5 to +21.1)  G2  +4.1% (-18.4 to +17.7)  [47 whales, 5 weeks]
+  deployment wil AMAR532 alone       G0 +26.1% (+26.0 to +38.0)  G1 +29.8% (+28.8 to +35.9)  G2 +25.2% (+24.4 to +30.6)  [2 whales, 2 weeks]
+  without ble                        G0  +9.1% (+1.1 to +22.1)  G1 +11.9% (+2.9 to +25.8)  G2 +10.1% (+2.4 to +21.8)  [69 whales, 11 weeks]
+  G2 with one station-day left out: +3.2% (without ble20200503) to +4.7% (without ble20180910)
+  slow term in place of the clock    G0  +3.9% (+1.9 to +7.1)  G1  +4.2% (+1.7 to +8.1)  G2  +4.1% (+1.8 to +8.0)  [746 whales, 44 weeks]
+  slow term in place of the clock: stands by the first rule (no vote)
+  scale per deployment too           G0  +3.9% (+1.9 to +7.1)  G1  +4.3% (+1.6 to +8.2)  G2  +4.0% (+1.8 to +7.2)  [746 whales, 44 weeks]
+  scale per deployment too: stands by the first rule (no vote)
+
+pace
+  development: 1924 whales with a value, 0 dropped (fewer than 5 other days), 1556 scored, 48 of them without 10 clock whales (c = 0)
+  test: 1966 whales with a value, 29 dropped (fewer than 5 other days), 1503 scored, 158 of them without 10 clock whales (c = 0)
+  weights G0 0.456, G1 0.483, G2 0.481, clock weight a 0.107
+  PRIMARY, by site and week          G0 +16.0% (+10.4 to +23.2)  G1 +17.2% (+9.3 to +26.8)  G2 +17.1% (+9.3 to +26.7)  [1503 whales, 60 weeks]
+    reading: as above                G0 +16.0% (+10.4 to +23.2)  G1 +17.2% (+9.3 to +26.8)  G2 +17.1% (+9.3 to +26.7)  [1503 whales, 60 weeks]
+    against wrong days, 1425 of 1503 whales: G2 +16.1%, wrong days -0.0% (95th percentile +0.8%), p = 0.0005: stands
+  VERDICT STANDS; by the first rule: stands
+  station-days drawn                 G0 +16.0% (+10.6 to +22.6)  G1 +17.2% (+9.8 to +25.9)  G2 +17.1% (+9.7 to +25.8)  [1503 whales, 94 station_days]
+  first half of each deployment      G0 +16.0% (+4.3 to +29.3)  G1 +15.3% (+4.1 to +26.2)  G2 +14.8% (+3.5 to +25.8)  [356 whales, 31 weeks]
+  second half of each deployment     G0 +16.0% (+9.7 to +25.3)  G1 +17.9% (+8.1 to +31.5)  G2 +18.0% (+8.2 to +31.6)  [1147 whales, 30 weeks]
+  station ble alone                  G0 +14.4% (+8.7 to +21.4)  G1 +15.7% (+7.4 to +25.9)  G2 +15.7% (+7.2 to +25.8)  [1371 whales, 42 weeks]
+  station sav alone                  G0 +22.8% (-11.2 to +50.3)  G1 +37.6% (-3.6 to +64.4)  G2 +37.6% (-3.6 to +64.3)  [43 whales, 6 weeks]
+  station wil alone                  G0 +40.9% (+8.0 to +57.1)  G1 +35.9% (+20.3 to +46.3)  G2 +35.7% (+20.3 to +46.2)  [89 whales, 12 weeks]
+  deployment ble AMAR501 alone       G0 +13.9% (-2.7 to +30.7)  G1 +19.1% (-6.6 to +28.5)  G2 +19.8% (-5.6 to +28.8)  [192 whales, 16 weeks]
+  deployment ble AMAR508 alone       G0 +10.6% (+2.9 to +15.5)  G1  +8.6% (+6.3 to +16.6)  G2  +8.4% (+6.2 to +15.4)  [584 whales, 6 weeks]
+  deployment ble AMAR705 alone       G0 +18.0% (+7.0 to +29.4)  G1 +20.3% (+3.6 to +35.1)  G2 +20.1% (+3.3 to +34.8)  [595 whales, 20 weeks]
+  deployment sav AMAR510 alone       G0 +64.5% (+64.5 to +64.5)  G1 +74.6% (+74.6 to +74.6)  G2 +74.5% (+74.5 to +74.5)  [3 whales, 1 weeks]
+  deployment sav AMAR679 alone       G0  +6.6% (-33.4 to +21.2)  G1 +11.4% (-29.7 to +23.9)  G2 +11.4% (-29.6 to +23.8)  [40 whales, 5 weeks]
+  deployment wil AMAR379 alone       G0 +38.4% (+4.2 to +41.5)  G1 +36.1% (+8.6 to +36.9)  G2 +35.9% (+9.2 to +36.7)  [66 whales, 5 weeks]
+  deployment wil AMAR511 alone       G0 +14.1% (-37.9 to +37.4)  G1 +12.4% (-2.1 to +25.5)  G2 +12.4% (-2.0 to +25.5)  [14 whales, 3 weeks]
+  deployment wil AMAR532 alone       G0 +62.9% (-50.1 to +75.7)  G1 +51.1% (+5.2 to +71.8)  G2 +51.0% (+5.2 to +71.7)  [9 whales, 4 weeks]
+  without ble                        G0 +36.7% (+12.8 to +49.8)  G1 +36.4% (+20.4 to +49.8)  G2 +36.3% (+20.4 to +49.7)  [132 whales, 18 weeks]
+  G2 with one station-day left out: +14.1% (without ble20200626) to +18.7% (without ble20200706)
+  slow term in place of the clock    G0 +16.0% (+10.4 to +23.2)  G1 +17.2% (+9.3 to +26.8)  G2 +18.0% (+9.8 to +27.8)  [1503 whales, 60 weeks]
+  slow term in place of the clock: stands by the first rule (no vote)
+  scale per deployment too           G0 +16.0% (+10.4 to +23.2)  G1 +17.1% (+9.7 to +26.7)  G2 +17.1% (+9.6 to +26.7)  [1503 whales, 60 weeks]
+  scale per deployment too: stands by the first rule (no vote)
+
+FAR VARIANT: partners too far away to be the same whale (no vote)
+
+course
+  development: 907 whales with a value, 0 dropped (fewer than 5 other days), 252 scored, 9 of them without 10 clock whales (c = 0)
+  test: 1092 whales with a value, 0 dropped (fewer than 5 other days), 357 scored, 126 of them without 10 clock whales (c = 0)
+  weights G0 0.401, G1 0.401, G2 0.401, clock weight a -0.350
+  PRIMARY, by site and week          G0 +11.8% (+7.7 to +15.3)  G1 +11.8% (+7.7 to +15.3)  G2 +11.8% (+8.2 to +15.4)  [357 whales, 21 weeks]
+    reading: zero kept               G0 +11.8% (+7.7 to +15.3)  G1 +11.8% (+7.7 to +15.3)  G2 +11.8% (+8.2 to +15.4)  [357 whales, 21 weeks]
+    against wrong days, 175 of 357 whales: G2 +12.7%, wrong days +0.1% (95th percentile +1.4%), p = 0.0005: stands
+    reading: steady velocity removed G0 +11.8% (+7.7 to +15.1)  G1 +11.8% (+7.3 to +15.4)  G2 +11.4% (+7.6 to +15.0)  [356 whales, 20 weeks]
+    against wrong days, 175 of 356 whales: G2 +11.9%, wrong days -0.0% (95th percentile +0.7%), p = 0.0005: stands
+  VERDICT STANDS (no vote); by the first rule: stands
+  station-days drawn                 G0 +11.8% (+8.1 to +16.1)  G1 +11.8% (+8.1 to +16.1)  G2 +11.8% (+8.2 to +16.2)  [357 whales, 25 station_days]
+  first half of each deployment      G0  +9.4% (+4.8 to +23.2)  G1  +9.4% (+4.8 to +23.2)  G2  +9.2% (+5.6 to +24.1)  [150 whales, 10 weeks]
+  second half of each deployment     G0 +13.6% (+7.4 to +17.2)  G1 +13.6% (+7.4 to +17.2)  G2 +13.7% (+7.7 to +17.2)  [207 whales, 12 weeks]
+  station ble alone                  G0 +11.8% (+7.7 to +15.1)  G1 +11.8% (+7.7 to +15.1)  G2 +11.7% (+8.2 to +15.3)  [352 whales, 17 weeks]
+  station sav alone                  G0 +14.2% (-14.7 to +19.1)  G1 +14.2% (-14.7 to +19.1)  G2 +14.2% (-14.7 to +19.1)  [2 whales, 2 weeks]
+  station wil alone                  G0 +19.4% (-13.6 to +97.8)  G1 +19.4% (-13.6 to +97.8)  G2 +19.4% (-13.6 to +97.8)  [3 whales, 2 weeks]
+  deployment ble AMAR501 alone       G0  +8.2% (+6.6 to +21.1)  G1  +8.2% (+6.6 to +21.1)  G2 +10.2% (+8.4 to +24.8)  [24 whales, 5 weeks]
+  deployment ble AMAR508 alone       G0 +12.4% (-77.5 to +15.7)  G1 +12.4% (-77.5 to +15.7)  G2 +12.0% (-79.5 to +14.9)  [172 whales, 4 weeks]
+  deployment ble AMAR705 alone       G0 +11.4% (+4.7 to +20.7)  G1 +11.4% (+4.7 to +20.7)  G2 +11.6% (+5.0 to +20.7)  [156 whales, 8 weeks]
+  deployment sav AMAR679 alone       G0 +14.2% (-14.7 to +19.1)  G1 +14.2% (-14.7 to +19.1)  G2 +14.2% (-14.7 to +19.1)  [2 whales, 2 weeks]
+  deployment wil AMAR379 alone       G0 -13.6% (-13.6 to -13.6)  G1 -13.6% (-13.6 to -13.6)  G2 -13.6% (-13.6 to -13.6)  [2 whales, 1 weeks]
+  deployment wil AMAR511 alone       G0 +97.8% (+97.8 to +97.8)  G1 +97.8% (+97.8 to +97.8)  G2 +97.8% (+97.8 to +97.8)  [1 whales, 1 weeks]
+  without ble                        G0 +14.7% (-14.3 to +34.3)  G1 +14.7% (-14.3 to +34.3)  G2 +14.7% (-14.3 to +34.3)  [5 whales, 4 weeks]
+  G2 with one station-day left out: +10.4% (without ble20180911) to +13.4% (without ble20180910)
+  slow term in place of the clock    G0 +11.8% (+7.7 to +15.3)  G1 +11.8% (+7.7 to +15.3)  G2 +11.7% (+7.6 to +15.2)  [357 whales, 21 weeks]
+  slow term in place of the clock: stands by the first rule (no vote)
+  scale per deployment too           G0 +11.8% (+7.7 to +15.3)  G1 +11.7% (+7.5 to +15.8)  G2 +11.7% (+7.8 to +16.0)  [357 whales, 21 weeks]
+  scale per deployment too: stands by the first rule (no vote)
+  course centred too                 G0 +11.8% (+7.7 to +15.1)  G1 +12.0% (+8.3 to +15.8)  G2 +12.0% (+8.5 to +15.9)  [356 whales, 20 weeks]
+  course centred too: stands by the first rule (no vote)
+
+depth
+  development: 842 whales with a value, 0 dropped (fewer than 5 other days), 239 scored, 9 of them without 10 clock whales (c = 0)
+  test: 996 whales with a value, 28 dropped (fewer than 5 other days), 324 scored, 115 of them without 10 clock whales (c = 0)
+  weights G0 0.206, G1 0.217, G2 0.175, clock weight a 0.487
+  PRIMARY, by site and week          G0  +6.2% (-2.2 to +11.2)  G1  +4.4% (-1.2 to +12.2)  G2  +3.0% (-0.9 to +9.5)  [324 whales, 20 weeks]
+    reading: as above                G0  +6.2% (-2.2 to +11.2)  G1  +4.4% (-1.2 to +12.2)  G2  +3.0% (-0.9 to +9.5)  [324 whales, 20 weeks]
+    against wrong days, 170 of 324 whales: G2 +6.0%, wrong days -4.2% (95th percentile -0.8%), p = 0.0005: undecided
+  VERDICT UNDECIDED (no vote); by the first rule: undecided
+  station-days drawn                 G0  +6.2% (-1.4 to +11.5)  G1  +4.4% (-1.5 to +10.4)  G2  +3.0% (-1.0 to +7.9)  [324 whales, 24 station_days]
+  first half of each deployment      G0 +11.7% (-5.4 to +21.7)  G1  +7.4% (-0.6 to +17.8)  G2  +4.8% (-0.1 to +12.5)  [130 whales, 10 weeks]
+  second half of each deployment     G0  +0.4% (-4.3 to +9.0)  G1  +1.8% (-5.3 to +12.4)  G2  +1.6% (-3.7 to +9.9)  [194 whales, 11 weeks]
+  station ble alone                  G0  +6.3% (-1.8 to +11.7)  G1  +4.6% (-1.0 to +13.0)  G2  +3.1% (-0.8 to +10.1)  [319 whales, 17 weeks]
+  station sav alone                  G0 -27.3% (-28.6 to +92.9)  G1 -14.4% (-19.5 to +65.8)  G2 -11.3% (-15.6 to +55.7)  [2 whales, 2 weeks]
+  station wil alone                  G0  +9.1% (+9.1 to +9.1)  G1  +9.9% (+9.9 to +9.9)  G2 +11.0% (+11.0 to +11.0)  [3 whales, 1 weeks]
+  deployment ble AMAR501 alone       G0 +10.9% (-14.5 to +21.0)  G1 +13.9% (-14.6 to +23.5)  G2 +10.9% (-10.8 to +15.9)  [21 whales, 5 weeks]
+  deployment ble AMAR508 alone       G0  +7.7% (-9.0 to +10.6)  G1  +4.3% (+0.9 to +16.0)  G2  +2.8% (+2.3 to +12.3)  [150 whales, 4 weeks]
+  deployment ble AMAR705 alone       G0  +2.3% (-6.1 to +17.9)  G1  +2.0% (-7.9 to +16.7)  G2  +1.2% (-5.7 to +13.0)  [148 whales, 8 weeks]
+  deployment sav AMAR679 alone       G0 -27.3% (-28.6 to +92.9)  G1 -14.4% (-19.5 to +65.8)  G2 -11.3% (-15.6 to +55.7)  [2 whales, 2 weeks]
+  deployment wil AMAR379 alone       G0  +9.1% (+9.1 to +9.1)  G1  +9.9% (+9.9 to +9.9)  G2 +11.0% (+11.0 to +11.0)  [3 whales, 1 weeks]
+  without ble                        G0 -12.4% (-28.6 to +92.9)  G1  -6.3% (-19.5 to +65.8)  G2  -3.8% (-15.6 to +55.7)  [5 whales, 3 weeks]
+  G2 with one station-day left out: +2.2% (without ble20200615) to +4.1% (without ble20200706)
+  slow term in place of the clock    G0  +6.2% (-2.2 to +11.2)  G1  +4.4% (-1.2 to +12.2)  G2  +4.2% (-1.7 to +12.1)  [324 whales, 20 weeks]
+  slow term in place of the clock: undecided by the first rule (no vote)
+  scale per deployment too           G0  +6.2% (-2.2 to +11.2)  G1  +4.0% (-2.4 to +12.3)  G2  +2.7% (-1.7 to +9.5)  [324 whales, 20 weeks]
+  scale per deployment too: undecided by the first rule (no vote)
+
+vertical_speed
+  development: 842 whales with a value, 0 dropped (fewer than 5 other days), 239 scored, 9 of them without 10 clock whales (c = 0)
+  test: 996 whales with a value, 28 dropped (fewer than 5 other days), 324 scored, 115 of them without 10 clock whales (c = 0)
+  weights G0 0.104, G1 0.112, G2 0.115, clock weight a 0.421
+  PRIMARY, by site and week          G0  +1.0% (-0.2 to +4.1)  G1  +0.2% (-0.9 to +3.2)  G2  +0.7% (-0.6 to +4.1)  [324 whales, 20 weeks]
+    reading: as above                G0  +1.0% (-0.2 to +4.1)  G1  +0.2% (-0.9 to +3.2)  G2  +0.7% (-0.6 to +4.1)  [324 whales, 20 weeks]
+    against wrong days, 170 of 324 whales: G2 +4.0%, wrong days -0.1% (95th percentile +0.3%), p = 0.0005: undecided
+  VERDICT UNDECIDED (no vote); by the first rule: undecided
+  station-days drawn                 G0  +1.0% (-0.1 to +3.3)  G1  +0.2% (-0.9 to +2.5)  G2  +0.7% (-0.6 to +3.2)  [324 whales, 24 station_days]
+  first half of each deployment      G0  +0.6% (-3.2 to +6.1)  G1  -0.2% (-2.0 to +5.5)  G2  +0.1% (-2.7 to +4.3)  [130 whales, 10 weeks]
+  second half of each deployment     G0  +1.4% (-0.5 to +4.3)  G1  +0.5% (-1.4 to +3.3)  G2  +1.2% (-1.0 to +4.8)  [194 whales, 11 weeks]
+  station ble alone                  G0  +0.8% (-0.4 to +3.8)  G1  -0.1% (-1.3 to +2.5)  G2  +0.5% (-1.0 to +3.4)  [319 whales, 17 weeks]
+  station sav alone                  G0 +15.0% (+5.9 to +43.8)  G1 +17.9% (+7.8 to +41.2)  G2 +18.3% (+7.9 to +42.1)  [2 whales, 2 weeks]
+  station wil alone                  G0  +4.0% (+4.0 to +4.0)  G1  +3.1% (+3.1 to +3.1)  G2  +3.2% (+3.2 to +3.2)  [3 whales, 1 weeks]
+  deployment ble AMAR501 alone       G0  -6.0% (-9.9 to -1.8)  G1  -4.6% (-12.5 to +0.9)  G2  -2.5% (-12.6 to +3.6)  [21 whales, 5 weeks]
+  deployment ble AMAR508 alone       G0  -0.1% (-2.3 to +0.2)  G1  -1.0% (-3.9 to -0.3)  G2  -0.5% (-3.2 to -0.0)  [150 whales, 4 weeks]
+  deployment ble AMAR705 alone       G0  +4.5% (+2.5 to +7.9)  G1  +3.4% (+2.2 to +6.4)  G2  +3.6% (+1.6 to +7.7)  [148 whales, 8 weeks]
+  deployment sav AMAR679 alone       G0 +15.0% (+5.9 to +43.8)  G1 +17.9% (+7.8 to +41.2)  G2 +18.3% (+7.9 to +42.1)  [2 whales, 2 weeks]
+  deployment wil AMAR379 alone       G0  +4.0% (+4.0 to +4.0)  G1  +3.1% (+3.1 to +3.1)  G2  +3.2% (+3.2 to +3.2)  [3 whales, 1 weeks]
+  without ble                        G0  +9.8% (+4.0 to +43.8)  G1 +12.1% (+3.1 to +41.2)  G2 +12.4% (+3.2 to +42.1)  [5 whales, 3 weeks]
+  G2 with one station-day left out: +0.3% (without ble20200626) to +1.1% (without ble20180910)
+  slow term in place of the clock    G0  +1.0% (-0.2 to +4.1)  G1  +0.2% (-0.9 to +3.2)  G2  +0.3% (-0.7 to +3.2)  [324 whales, 20 weeks]
+  slow term in place of the clock: undecided by the first rule (no vote)
+  scale per deployment too           G0  +1.0% (-0.2 to +4.1)  G1  +0.4% (-0.6 to +3.5)  G2  +0.9% (-0.3 to +4.6)  [324 whales, 20 weeks]
+  scale per deployment too: undecided by the first rule (no vote)
+
+pace
+  development: 1924 whales with a value, 0 dropped (fewer than 5 other days), 925 scored, 18 of them without 10 clock whales (c = 0)
+  test: 1966 whales with a value, 29 dropped (fewer than 5 other days), 750 scored, 46 of them without 10 clock whales (c = 0)
+  weights G0 0.210, G1 0.235, G2 0.231, clock weight a 0.107
+  PRIMARY, by site and week          G0  +7.0% (+2.6 to +13.8)  G1  +8.0% (+0.5 to +18.5)  G2  +7.8% (+0.4 to +18.2)  [750 whales, 35 weeks]
+    reading: as above                G0  +7.0% (+2.6 to +13.8)  G1  +8.0% (+0.5 to +18.5)  G2  +7.8% (+0.4 to +18.2)  [750 whales, 35 weeks]
+    against wrong days, 560 of 750 whales: G2 +9.7%, wrong days -0.1% (95th percentile +1.0%), p = 0.0005: stands
+  VERDICT STANDS (no vote); by the first rule: stands
+  station-days drawn                 G0  +7.0% (+2.0 to +13.1)  G1  +8.0% (+0.1 to +17.3)  G2  +7.8% (+0.1 to +17.0)  [750 whales, 46 station_days]
+  first half of each deployment      G0  +7.6% (-1.4 to +15.1)  G1  +4.9% (-3.6 to +13.1)  G2  +4.6% (-3.6 to +12.7)  [308 whales, 20 weeks]
+  second half of each deployment     G0  +6.7% (+0.4 to +15.9)  G1  +9.4% (-1.9 to +22.4)  G2  +9.2% (-1.7 to +22.0)  [442 whales, 19 weeks]
+  station ble alone                  G0  +7.0% (+2.3 to +14.1)  G1  +8.0% (+0.2 to +19.2)  G2  +7.8% (+0.1 to +18.8)  [719 whales, 25 weeks]
+  station sav alone                  G0  -5.2% (-27.4 to +28.2)  G1  -8.0% (-12.8 to +22.5)  G2  -7.8% (-12.6 to +22.3)  [8 whales, 4 weeks]
+  station wil alone                  G0 +11.5% (-0.5 to +20.5)  G1 +12.1% (+4.9 to +23.3)  G2 +12.0% (+4.9 to +23.0)  [23 whales, 6 weeks]
+  deployment ble AMAR501 alone       G0 +16.8% (+2.7 to +20.2)  G1 +22.2% (-1.5 to +26.5)  G2 +22.4% (-0.4 to +26.5)  [73 whales, 8 weeks]
+  deployment ble AMAR508 alone       G0  +2.4% (-15.3 to +9.4)  G1  -1.7% (-14.3 to +1.2)  G2  -1.9% (-14.4 to +0.6)  [336 whales, 6 weeks]
+  deployment ble AMAR705 alone       G0  +8.0% (+1.9 to +19.9)  G1 +10.1% (-0.2 to +25.8)  G2  +9.8% (-0.1 to +25.2)  [310 whales, 11 weeks]
+  deployment sav AMAR679 alone       G0  -5.2% (-27.4 to +28.2)  G1  -8.0% (-12.8 to +22.5)  G2  -7.8% (-12.6 to +22.3)  [8 whales, 4 weeks]
+  deployment wil AMAR379 alone       G0 +11.5% (+9.9 to +16.8)  G1 +18.6% (+5.6 to +32.1)  G2 +18.4% (+5.5 to +31.7)  [11 whales, 2 weeks]
+  deployment wil AMAR511 alone       G0 +10.6% (-16.7 to +23.6)  G1  +5.6% (+2.6 to +8.8)  G2  +5.6% (+2.6 to +8.8)  [11 whales, 3 weeks]
+  deployment wil AMAR532 alone       G0 +26.1% (+26.1 to +26.1)  G1 +60.3% (+60.3 to +60.3)  G2 +59.7% (+59.7 to +59.7)  [1 whales, 1 weeks]
+  without ble                        G0  +7.9% (-3.9 to +17.0)  G1  +7.7% (-1.6 to +18.1)  G2  +7.6% (-1.6 to +17.9)  [31 whales, 10 weeks]
+  G2 with one station-day left out: +4.6% (without ble20200626) to +9.8% (without ble20200706)
+  slow term in place of the clock    G0  +7.0% (+2.6 to +13.8)  G1  +8.0% (+0.5 to +18.5)  G2  +8.6% (+1.1 to +19.0)  [750 whales, 35 weeks]
+  slow term in place of the clock: stands by the first rule (no vote)
+  scale per deployment too           G0  +7.0% (+2.6 to +13.8)  G1  +7.4% (-0.1 to +18.2)  G2  +7.2% (-0.2 to +17.9)  [750 whales, 35 weeks]
+  scale per deployment too: undecided by the first rule (no vote)
+
+README sentence, the verdict (course, depth, pace: stands, stands, stands): stands
+
+README sentence, by the first rule (course, depth, pace: stands, stands, stands): stands
+"Falls" means: at most half of the published gain is left once deployment and clock are taken out. It does not mean "no memory".

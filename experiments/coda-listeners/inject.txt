@@ -1,0 +1,5 @@
+63 recordings, the 40 loudest codas (27 to 36 dB) added at random, found again as a coda in 55% of cases
+322 hunting whales just before an added coda
+pause: 55 without the coda, 56 with it, changed in 1 (+0.3 points)
+lost: 21 without the coda, 21 with it, changed in 0 (+0.0 points)
+change of log pace: 182 whales, +0.0001 more with the coda (SD 0.0017); told only without it 0, only with it 0

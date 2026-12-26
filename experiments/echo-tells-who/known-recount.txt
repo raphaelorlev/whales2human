@@ -1,0 +1,5 @@
+1707 calls, 1687 counted, 3297 pairs
+1. Steady: 84.5 of 100. Alike with a call an hour or more away: 0.4 of 100
+2. 190 pairs with one spacing, 68 with two: 0.78 (0.71 to 0.89; 0.71 to 0.87), evened out 0.78 (0.68 to 0.87; 0.68 to 0.87). With a second hump 100 and 27: 0.73 (0.65 to 0.90; 0.63 to 0.89)
+3. 533 pairs alike, 463 not alike: 0.72 (0.66 to 0.75; 0.65 to 0.76), evened out 0.67 (0.64 to 0.72; 0.62 to 0.72)
+4. Same place in 69 of 100 next calls (171): 69 (62 to 83; 61 to 78). One spacing in 86 of 100 next calls (49): 86 (70 to 94; 77 to 95)

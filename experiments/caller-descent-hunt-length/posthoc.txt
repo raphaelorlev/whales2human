@@ -1,0 +1,28 @@
+(d) deep dives (max >= 300 m) by fate: tag deep edge no_onset short depth_gap kept
+  sw14_106a 6 1 0 0 0 5
+  sw14_106b 8 1 0 0 0 7
+  sw14_114a 6 0 0 0 0 6
+  sw14_114b 7 1 0 0 0 6
+  sw14_119a 9 1 0 0 0 8
+  sw14_119b 8 1 2 0 0 5
+  sw15_061b 7 1 0 0 0 6
+  sw15_078a 8 1 0 0 0 7
+  sw15_078b 3 1 0 0 0 2
+  sw15_078c 3 1 0 0 0 2
+  sw15_085a 7 1 0 0 0 6
+  sw15_090a 7 0 0 0 0 7
+  sw15_090b 7 1 0 0 0 6
+  sw15_091a 1 1 0 0 0 0
+  sw15_091b 7 1 0 0 0 6
+  sw15_097a 7 1 0 0 0 6
+  sw15_100a 3 0 0 0 0 3
+  sw15_100b 8 1 0 0 0 7
+  sw16_103a 6 0 0 0 0 6
+  sw16_115b 1 1 0 0 0 0
+  sw16_133a 7 1 0 0 0 6
+  sw16_134a 4 1 0 0 0 3
+
+as planned, shuffle within tag: dev 73 hunts (22 cued), b -0.0249 (-0.1236 to +0.0269); later 37 (10 cued), dMSE -0.00061, shuffle within tag p 0.1020
+(b) as planned, shuffle within date: dev 73 hunts (22 cued), b -0.0249 (-0.1236 to +0.0269); later 37 (10 cued), dMSE -0.00061, shuffle within date p 0.0989
+(a) one tag per date (first by name): dev 45 hunts (15 cued), b +0.0147 (-0.0792 to +0.0776); later 30 (8 cued), dMSE -0.00067, shuffle within tag p 0.2243
+(c) without sw16_115b and sw16_134a: dev 73 hunts (22 cued), b -0.0249 (-0.1236 to +0.0269); later 34 (9 cued), dMSE -0.00056, shuffle within tag p 0.0508

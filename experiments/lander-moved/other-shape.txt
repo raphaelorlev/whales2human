@@ -1,0 +1,10 @@
+Sounds more than 3 degrees below the horizon, mean of the recordings: our shape and vertical, those of #2986, and recordings better by 2 points with ours : with theirs
+  to 25 September 2019     1366 recordings    2.2%   2.3%    26 : 7
+  3 to 23 October 2019      174 recordings    2.9%   5.2%    46 : 8
+  from 28 October 2019      239 recordings    3.2%   1.8%    25 : 40
+  from 5 November 2019       80 recordings    0.3%   0.1%     0 : 1
+Depth by AMAR384 less depth by AMAR705, whales within 4 km of both
+  from 28 October 2019    ours             135 whales, half of them within  12 m, more than 100 m apart   4%, middle   -2 m
+  from 28 October 2019    those of #2986   143 whales, half of them within  36 m, more than 100 m apart   4%, middle   +6 m
+  from 5 November 2019    ours              17 whales, half of them within  13 m, more than 100 m apart   0%, middle   -8 m
+  from 5 November 2019    those of #2986    43 whales, half of them within  11 m, more than 100 m apart   2%, middle  -11 m

@@ -1,0 +1,69 @@
+SIDEWAYS SPEED coefficients {'another whale': [0.347], 'all the others': [0.414], 'its own': [0.523], "its own and another's": [0.488, 0.203], 'a whale of the hour': [0.199], 'a whale of another day': [-0.05]}
+  spread of what came: 0.972
+  -- every recording alike
+  another whale                                 +0.9% (-3.5 to +5.9), 3361 forecasts, 36 days
+  all the others                                +1.2% (-4.1 to +6.8), 3361 forecasts, 36 days
+  its own                                       +8.5% (-1.2 to +17.7), 3361 forecasts, 36 days
+  its own and another's                        +10.0% (+0.7 to +19.2), 3361 forecasts, 36 days
+  a whale of the hour                           +2.1% (+0.6 to +3.3), 3227 forecasts, 32 days
+  a whale of another day                        -0.3% (-0.9 to +0.4), 3361 forecasts, 36 days
+  what another whale adds to its own            +1.5% (-0.9 to +4.2), 3361 forecasts, 36 days
+  -- every forecast alike
+  another whale                                 +2.7% (-2.0 to +7.6), 3361 forecasts, 36 days
+  what another whale adds to its own            +1.0% (-0.6 to +3.7), 3361 forecasts, 36 days
+  -- every day alike
+  another whale                                 +5.4% (-4.2 to +12.9), 3361 forecasts, 36 days
+  what another whale adds to its own            +3.2% (-0.8 to +7.9), 3361 forecasts, 36 days
+  another whale, 2017-2018                      +1.0% (-6.5 to +9.9), 1914 forecasts, 16 days
+  another whale, 2019-2020                      +0.8% (-3.6 to +6.3), 1447 forecasts, 20 days
+DEPTH coefficients {'another whale': [0.562], 'all the others': [0.636], 'its own': [0.874], "its own and another's": [0.803, 0.149], 'a whale of the hour': [0.363], 'a whale of another day': [0.071]}
+  spread of what came: 201.803
+  -- every recording alike
+  another whale                                +19.5% (+3.4 to +35.9), 3447 forecasts, 30 days
+  all the others                               +23.1% (+5.5 to +40.0), 3447 forecasts, 30 days
+  its own                                      +85.1% (+78.5 to +89.1), 3447 forecasts, 30 days
+  its own and another's                        +86.5% (+80.7 to +89.8), 3447 forecasts, 30 days
+  a whale of the hour                           +9.1% (-1.0 to +18.1), 3304 forecasts, 26 days
+  a whale of another day                        -0.8% (-2.2 to +0.8), 3447 forecasts, 30 days
+  what another whale adds to its own            +1.5% (-0.1 to +3.1), 3447 forecasts, 30 days
+  -- every forecast alike
+  another whale                                +20.2% (+3.0 to +35.6), 3447 forecasts, 30 days
+  what another whale adds to its own            +1.8% (+0.2 to +2.6), 3447 forecasts, 30 days
+  -- every day alike
+  another whale                                +35.9% (+10.8 to +53.5), 3447 forecasts, 30 days
+  what another whale adds to its own            +2.4% (+0.7 to +4.6), 3447 forecasts, 30 days
+  another whale, 2017-2018                     +22.3% (+3.3 to +46.6), 1937 forecasts, 13 days
+  another whale, 2019-2020                     +16.3% (-15.1 to +43.4), 1510 forecasts, 17 days
+SPEED UP OR DOWN coefficients {'another whale': [0.138], 'all the others': [0.171], 'its own': [0.471], "its own and another's": [0.47, 0.006], 'a whale of the hour': [0.099], 'a whale of another day': [0.09]}
+  spread of what came: 0.586
+  -- every recording alike
+  another whale                                 -1.5% (-5.4 to +1.6), 3459 forecasts, 32 days
+  all the others                                -1.9% (-6.8 to +1.9), 3459 forecasts, 32 days
+  its own                                      +23.1% (+9.9 to +34.4), 3459 forecasts, 32 days
+  its own and another's                        +23.1% (+9.8 to +34.3), 3459 forecasts, 32 days
+  a whale of the hour                           +1.5% (-1.1 to +3.9), 3323 forecasts, 28 days
+  a whale of another day                        -0.1% (-2.4 to +1.6), 3459 forecasts, 32 days
+  what another whale adds to its own            -0.1% (-0.2 to +0.0), 3459 forecasts, 32 days
+  -- every forecast alike
+  another whale                                 -0.1% (-1.4 to +2.0), 3459 forecasts, 32 days
+  what another whale adds to its own            +0.0% (-0.0 to +0.1), 3459 forecasts, 32 days
+  -- every day alike
+  another whale                                 -4.3% (-13.0 to +2.4), 3459 forecasts, 32 days
+  what another whale adds to its own            -0.2% (-0.5 to +0.0), 3459 forecasts, 32 days
+  another whale, 2017-2018                      -4.7% (-11.9 to -0.4), 1947 forecasts, 14 days
+  another whale, 2019-2020                      +1.7% (-2.3 to +4.6), 1512 forecasts, 18 days
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/017644400554/scratchpad/four/fc/forecast/forecast.py", line 164, in <module>
+    c = cases(kind, FILES["development"][kind == "pace"])
+  File "/tmp/claude-0/s/017644400554/scratchpad/four/fc/forecast/forecast.py", line 87, in cases
+    v, b, e, rec, site = table(kind, name)
+                         ~~~~~^^^^^^^^^^^^
+  File "/tmp/claude-0/s/017644400554/scratchpad/four/fc/forecast/forecast.py", line 39, in table
+    w = {(r["recording"], r["whale"]): r for r in csv.DictReader(gzip.open(HERE.parent / "leaders" / f"whales-{name}.csv.gz", "rt"))}
+                                                                 ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/gzip.py", line 66, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+  File "/usr/local/lib/python3.13/gzip.py", line 205, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/s/017644400554/scratchpad/four/fc/leaders/whales-adeon-2018-2020.csv.gz'

@@ -1,0 +1,63 @@
+4200 calls, 1378 of them in new stretches, 2240 readable, in 120 encounters
+struck out by the eye: 3 of 64 deep callers and 0 of 16 without an echo
+
+FIRST QUESTION
+deep callers in new sound, taken for a call by the eye
+   fast: 4 of 46 go down (9%, 3% to 29%), 31 level, 11 up, in 14 encounters
+   slower: 2 of 15 go down (13%, 0% to 42%), 8 level, 5 up, in 10 encounters
+   difference, fast less slower: -5% (90% limits -23% to +12%)
+   no tie 
+
+SECOND QUESTION
+votes by lot, by the program
+   fast: down 2, level 5, up 4, cannot tell 5, no echo 71 of 87
+   slower: down 1, level 1, up 1, cannot tell 3, no echo 69 of 75
+   p = 0.56 that fast is not higher; this test notices 30% of the dives, so 23.7 fast callers would be seen going down if 91% did, as off Dominica; at most 57% of fast callers go down (bar 67%)
+   does not carry over
+the same votes, echoes by the eye
+   fast: down 1, level 5, up 3, cannot tell 2, no echo 76 of 87
+   slower: down 1, level 0, up 1, cannot tell 2, no echo 71 of 75
+   p = 0.79 that fast is not higher; this test notices 30% of the dives, so 23.7 fast callers would be seen going down if 91% did, as off Dominica; at most 36% of fast callers go down (bar 67%)
+   does not carry over
+
+BOTH ROUNDS TOGETHER: does not carry over 
+
+Without a vote
+deep callers in new sound, before the look
+   fast: 4 of 47 go down (9%, 3% to 28%), 32 level, 11 up, in 14 encounters
+   slower: 2 of 17 go down (12%, 0% to 36%), 10 level, 5 up, in 11 encounters
+   difference, fast less slower: -3% (90% limits -20% to +13%)
+deep callers of both rounds
+   fast: 12 of 84 go down (14%, 6% to 30%), 49 level, 23 up, in 24 encounters
+   slower: 9 of 44 go down (20%, 5% to 39%), 21 level, 14 up, in 25 encounters
+   difference, fast less slower: -6% (90% limits -17% to +7%)
+deep callers of both rounds, of the fast ones only quick even fives (T-2597)
+   fast: 6 of 27 go down (22%, 7% to 43%), 14 level, 7 up, in 13 encounters
+   slower: 9 of 44 go down (20%, 5% to 40%), 21 level, 14 up, in 25 encounters
+   difference, fast less slower: +2% (90% limits -12% to +17%)
+added after a review: deep callers in new sound without encounter 107, which has the most of them
+   fast: 3 of 21 go down (14%, 0% to 35%), 12 level, 6 up, in 13 encounters
+   slower: 2 of 10 go down (20%, 0% to 50%), 7 level, 1 up, in 9 encounters
+   difference, fast less slower: -6% (90% limits -31% to +19%)
+added after the count: deep callers in new sound, when any drift towards a later echo counts as going down
+   fast: 18 of 46 go down (39%, 12% to 50%), 12 level, 16 up, in 14 encounters
+   slower: 4 of 15 go down (27%, 8% to 56%), 4 level, 7 up, in 10 encounters
+   difference, fast less slower: +12% (90% limits -24% to +30%)
+added after the count: the same for both rounds
+   fast: 29 of 84 go down (35%, 16% to 48%), 21 level, 34 up, in 24 encounters
+   slower: 15 of 44 go down (34%, 19% to 51%), 7 level, 22 up, in 25 encounters
+   difference, fast less slower: +0% (90% limits -18% to +15%)
+   place S3: fast 2 of 2 down, 0 level, 0 up (2 encounters), slower 0 of 0 down, 0 level, 0 up (0 encounters)
+   place S3 moved: fast 1 of 3 down, 1 level, 1 up (3 encounters), slower 2 of 3 down, 0 level, 1 up (3 encounters)
+   place S6: fast 1 of 34 down, 27 level, 6 up (4 encounters), slower 0 of 9 down, 5 level, 4 up (4 encounters)
+   place S9: fast 0 of 5 down, 2 level, 3 up (4 encounters), slower 0 of 2 down, 2 level, 0 up (2 encounters)
+   place S9 moved: fast 0 of 2 down, 1 level, 1 up (1 encounters), slower 0 of 1 down, 1 level, 0 up (1 encounters)
+   season dep02: fast 2 of 10 down, 5 level, 3 up (7 encounters), slower 0 of 4 down, 4 level, 0 up (3 encounters)
+   season dep03: fast 1 of 4 down, 2 level, 1 up (3 encounters), slower 0 of 1 down, 1 level, 0 up (1 encounters)
+   season dep04: fast 1 of 32 down, 24 level, 7 up (4 encounters), slower 2 of 10 down, 3 level, 5 up (6 encounters)
+   all readable calls, down: 12 of 21 start fast, in 14 encounters
+   all readable calls, level: 49 of 70 start fast, in 19 encounters
+   all readable calls, up: 23 of 37 start fast, in 17 encounters
+   all readable calls, cannot tell: 75 of 106 start fast, in 36 encounters
+   all readable calls, no echo: 1157 of 1955 start fast, in 95 encounters
+   a whale leaves the surface around the vote: fast 7 of 87, slower 7 of 75

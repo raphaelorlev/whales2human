@@ -1,0 +1,8 @@
+phr_a_04, 547 calls to draw from
+   two halves of a made call: 0.58 in the middle, 0.22 to 0.89 in 90 of 100, .25 or more in 92 of 100
+   one place, two voices:     0.72 in the middle, 0.41 to 0.91 in 90 of 100, .25 or more in 99 of 100
+   one voice, two places:     0.04 in the middle, 0.01 to 0.09 in 90 of 100, .25 or more in 0 of 100
+phr_b_13, 547 calls to draw from
+   two halves of a made call: 0.57 in the middle, 0.12 to 0.90 in 90 of 100, .25 or more in 87 of 100
+   one place, two voices:     0.61 in the middle, 0.23 to 0.89 in 90 of 100, .25 or more in 94 of 100
+   one voice, two places:     0.05 in the middle, 0.02 to 0.10 in 90 of 100, .25 or more in 0 of 100

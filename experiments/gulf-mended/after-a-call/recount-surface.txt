@@ -1,0 +1,2 @@
+87 encounters, factor 0.615. After the calls 25 whales leave, 6 beyond the first; forecast 1.88. p: a 0.052, b 0.029, c 0.023
+the first program finds the same number of leaving whales at 2610 of 2610 moments, at 87 of 87 calls; pieces differ by 0.1 on average

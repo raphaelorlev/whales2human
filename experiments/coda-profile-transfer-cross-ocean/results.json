@@ -1,0 +1,690 @@
+{
+  "inputs": {
+    "S01_sha256": "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45",
+    "S782M_sha256": "67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71"
+  },
+  "overall_verdict": "SUPPORTED",
+  "parameters": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 52052,
+    "min_donor_dates": 2,
+    "perm_draws": 199,
+    "perm_seed": 52053
+  },
+  "plan_commit": "08470d1c83a8d2dd23d261c25d8b85e95ea35b99",
+  "posthoc": {
+    "added_after_scoring": true,
+    "circularity_random_centroids": {
+      "datasets": {
+        "S01_ALL": {
+          "real_codas": {
+            "mae_count_only_mean": 0.10946156650406363,
+            "mae_exact_mean": 0.049295241949190834,
+            "mode": "real_codas",
+            "n_p_null_eq_0005": 20,
+            "n_pass_5pct_and_p005": 20,
+            "p_null_max": 0.005,
+            "pct_reduction_vs_count_max": 62.019495648777074,
+            "pct_reduction_vs_count_mean": 54.90420440182532,
+            "pct_reduction_vs_count_min": 47.694802455629734,
+            "pct_reduction_vs_zero_mean": 69.02735038558117,
+            "perm_draws": 199,
+            "seed": 52060,
+            "trials": 20
+          },
+          "typeless_shuffled_icis": {
+            "mae_count_only_mean": 0.18458657021991295,
+            "mae_exact_mean": 0.09846518437867036,
+            "mode": "typeless_shuffled_icis",
+            "n_p_null_eq_0005": 20,
+            "n_pass_5pct_and_p005": 20,
+            "p_null_max": 0.005,
+            "pct_reduction_vs_count_max": 53.089643128975446,
+            "pct_reduction_vs_count_mean": 46.50514992999993,
+            "pct_reduction_vs_count_min": 39.63487348033564,
+            "pct_reduction_vs_zero_mean": 54.744071328050666,
+            "perm_draws": 199,
+            "seed": 52062,
+            "trials": 20
+          }
+        },
+        "S782M_CLEAN_CONF80": {
+          "real_codas": {
+            "mae_count_only_mean": 0.18486037114002007,
+            "mae_exact_mean": 0.07098586965805509,
+            "mode": "real_codas",
+            "n_p_null_eq_0005": 20,
+            "n_pass_5pct_and_p005": 20,
+            "p_null_max": 0.005,
+            "pct_reduction_vs_count_max": 67.03796499635685,
+            "pct_reduction_vs_count_mean": 61.29804543426909,
+            "pct_reduction_vs_count_min": 52.533046729063415,
+            "pct_reduction_vs_zero_mean": 80.25703420082542,
+            "perm_draws": 199,
+            "seed": 52060,
+            "trials": 20
+          },
+          "typeless_shuffled_icis": {
+            "mae_count_only_mean": 0.36733335933792266,
+            "mae_exact_mean": 0.1349009993874603,
+            "mode": "typeless_shuffled_icis",
+            "n_p_null_eq_0005": 20,
+            "n_pass_5pct_and_p005": 20,
+            "p_null_max": 0.005,
+            "pct_reduction_vs_count_max": 68.22635149516607,
+            "pct_reduction_vs_count_mean": 63.190954579829075,
+            "pct_reduction_vs_count_min": 51.03477865254524,
+            "pct_reduction_vs_zero_mean": 73.60601755042953,
+            "perm_draws": 199,
+            "seed": 52062,
+            "trials": 20
+          }
+        }
+      },
+      "feature_space": "relative_ici_euclidean",
+      "perm_draws": 199,
+      "trials": 20
+    },
+    "day_shuffle_exploratory": {
+      "datasets": {
+        "S01_ALL": {
+          "diff_true_minus_shuffled_mean": 0.02097128346704033,
+          "draws": 200,
+          "n_shuffled_ge_true": 0,
+          "p_day_variation": 0.004975124378109453,
+          "seed": 52061,
+          "shuffled_days_mae_exact_max": 0.0457116770675009,
+          "shuffled_days_mae_exact_mean": 0.03996466473235317,
+          "shuffled_days_mae_exact_min": 0.03408563845581536,
+          "true_days_mae_exact": 0.0609359481993935
+        },
+        "S782M_CLEAN_CONF80": {
+          "diff_true_minus_shuffled_mean": 0.014904593152841233,
+          "draws": 200,
+          "n_shuffled_ge_true": 0,
+          "p_day_variation": 0.004975124378109453,
+          "seed": 52061,
+          "shuffled_days_mae_exact_max": 0.07691982138750388,
+          "shuffled_days_mae_exact_mean": 0.06810434031623107,
+          "shuffled_days_mae_exact_min": 0.05947013553996476,
+          "true_days_mae_exact": 0.0830089334690723
+        }
+      },
+      "draws": 200,
+      "seed": 52061
+    },
+    "ec1_donor_size_subsampling": {
+      "draws": 300,
+      "ec1_cells_with_small_ec2_donors_2to6_codas_2to3_days": 189,
+      "ec1_target_cells": 256,
+      "full_ec1_lodo_on_same_targets": {
+        "mae_count_only": 0.09640896865509221,
+        "mae_exact": 0.07595422288710627,
+        "mae_zero": 0.08358980156266473,
+        "pct_reduction_vs_count": 21.216642033754972,
+        "pct_reduction_vs_zero": 9.134581650889912
+      },
+      "seed": 52063,
+      "subsampled_ec1_matched_to_ec2": {
+        "mae_count_only_mean": 0.0990929170087981,
+        "mae_exact_mean": 0.0898614195508447,
+        "mae_zero_mean": 0.08336000966396954,
+        "n_pass_5pct_both": 27,
+        "n_pass_5pct_vs_count": 216,
+        "n_pass_5pct_vs_zero": 27,
+        "pass_rate_5pct_both_pct": 9.0,
+        "pct_reduction_vs_count_mean": 9.038246755770109,
+        "pct_reduction_vs_zero_mean": -7.82372931659301
+      }
+    },
+    "interpretation_reason": "Frozen pre-registered rule met numerically (overall_verdict=SUPPORTED), but post-hoc random-centroid and typeless-coda circularity controls also pass the rule in 20/20 trials each, so a pass does not separate whale structure from interval-derived labels.",
+    "interpretation_verdict": "CANNOT_TELL",
+    "label": "added after scoring"
+  },
+  "subsets": {
+    "S01_ALL": {
+      "criteria": {
+        "meets_ci95_gt_0": true,
+        "meets_effect_5pct": true,
+        "meets_floor": true,
+        "meets_omission_gt_0": true,
+        "meets_p_null_le_005": true
+      },
+      "cross_group": false,
+      "date_bootstrap_ci95": {
+        "count_only_minus_exact": [
+          0.04075821669164893,
+          0.0668132527693339
+        ],
+        "draws": 10000,
+        "seed": 52052,
+        "zero_minus_exact": [
+          0.07404356271962304,
+          0.10785853474371582
+        ]
+      },
+      "eligible_cells": 604,
+      "eligible_dates": 97,
+      "eligible_groups": [
+        "EC1",
+        "EC2"
+      ],
+      "eligible_years": 10,
+      "group_breakdown": {
+        "EC1": {
+          "eligible_cells": 548,
+          "eligible_dates": 91,
+          "gain_vs_count": 0.05491767157734499,
+          "gain_vs_zero": 0.09665017930933839,
+          "mae_count_only": 0.11677140340547608,
+          "mae_exact": 0.06185373182813109,
+          "mae_zero": 0.15850391113746948
+        },
+        "EC2": {
+          "eligible_cells": 56,
+          "eligible_dates": 6,
+          "gain_vs_count": 0.0356868740390569,
+          "gain_vs_zero": -0.0064376840895177395,
+          "mae_count_only": 0.08270310386926376,
+          "mae_exact": 0.04701622983020686,
+          "mae_zero": 0.04057854574068912
+        }
+      },
+      "load_counts": {
+        "collapsed_repeat": 2,
+        "excluded_noise": 600,
+        "rows": 8719,
+        "valid_vectors": 8117
+      },
+      "loss_mae_equal_date": {
+        "count_only": 0.11466408590839078,
+        "exact_form": 0.0609359481993935,
+        "zero": 0.15120955863869956
+      },
+      "omissions": {
+        "date": {
+          "min_gain_vs_count": 0.05086246934984533,
+          "min_gain_vs_zero": 0.08730505747593706,
+          "n_omissions": 97
+        },
+        "year": {
+          "min_gain_vs_count": 0.046803059843802675,
+          "min_gain_vs_zero": 0.07539137040180378,
+          "n_omissions": 10
+        }
+      },
+      "paired_cell_wins": {
+        "vs_count_only": {
+          "exact_losses": 186,
+          "exact_wins": 418,
+          "ties": 0
+        },
+        "vs_zero": {
+          "exact_losses": 177,
+          "exact_wins": 427,
+          "ties": 0
+        }
+      },
+      "paired_gain": {
+        "count_only_minus_exact": 0.05372813770899728,
+        "pct_reduction_vs_count": 46.85698864064778,
+        "pct_reduction_vs_zero": 59.700994601145574,
+        "zero_minus_exact": 0.09027361043930607
+      },
+      "permutation_null": {
+        "draws": 199,
+        "exceed_count_vs_count": 0,
+        "p_null": 0.005,
+        "perm_gain_vs_count_max": 0.023147748091202222,
+        "perm_gain_vs_count_mean": 0.01798435757756818,
+        "perm_gain_vs_count_median": 0.017964511624200333,
+        "perm_gain_vs_zero_mean": 0.07268461136492321,
+        "seed": 52053,
+        "valid_draws": 199
+      },
+      "sign_agreement": {
+        "count_only": 0.6804635761589404,
+        "exact_form": 0.8145695364238411
+      },
+      "subset": "S01_ALL",
+      "total_cells": 604,
+      "verdict": "SUPPORTED"
+    },
+    "S01_CROSS_CLAN": {
+      "criteria": {
+        "meets_ci95_gt_0": false,
+        "meets_effect_5pct": false,
+        "meets_floor": true,
+        "meets_omission_gt_0": false,
+        "meets_p_null_le_005": false
+      },
+      "cross_group": true,
+      "date_bootstrap_ci95": {
+        "count_only_minus_exact": [
+          -0.024221733590200568,
+          0.0002663494801763454
+        ],
+        "draws": 10000,
+        "seed": 52052,
+        "zero_minus_exact": [
+          -0.028837556153673293,
+          -0.0018042465232027433
+        ]
+      },
+      "eligible_cells": 307,
+      "eligible_dates": 76,
+      "eligible_groups": [
+        "EC1",
+        "EC2"
+      ],
+      "eligible_years": 9,
+      "group_breakdown": {
+        "EC1": {
+          "eligible_cells": 256,
+          "eligible_dates": 70,
+          "gain_vs_count": -0.015541456617564176,
+          "gain_vs_zero": -0.01510720524307281,
+          "mae_count_only": 0.08284686059177689,
+          "mae_exact": 0.09838831720934106,
+          "mae_zero": 0.08328111196626825
+        },
+        "EC2": {
+          "eligible_cells": 51,
+          "eligible_dates": 6,
+          "gain_vs_count": 0.032210171935979436,
+          "gain_vs_zero": -0.01682282346607939,
+          "mae_count_only": 0.09219047503638128,
+          "mae_exact": 0.059980303100401845,
+          "mae_zero": 0.043157479634322454
+        }
+      },
+      "load_counts": {
+        "collapsed_repeat": 2,
+        "excluded_noise": 600,
+        "rows": 8719,
+        "valid_vectors": 8117
+      },
+      "loss_mae_equal_date": {
+        "count_only": 0.08358451436371934,
+        "exact_form": 0.09535610556916166,
+        "zero": 0.08011345678216726
+      },
+      "omissions": {
+        "date": {
+          "min_gain_vs_count": -0.013900460113635493,
+          "min_gain_vs_zero": -0.017406832231178906,
+          "n_omissions": 76
+        },
+        "year": {
+          "min_gain_vs_count": -0.02111133625772743,
+          "min_gain_vs_zero": -0.026069591505298417,
+          "n_omissions": 9
+        }
+      },
+      "paired_cell_wins": {
+        "vs_count_only": {
+          "exact_losses": 150,
+          "exact_wins": 142,
+          "ties": 15
+        },
+        "vs_zero": {
+          "exact_losses": 175,
+          "exact_wins": 132,
+          "ties": 0
+        }
+      },
+      "paired_gain": {
+        "count_only_minus_exact": -0.011771591205442314,
+        "pct_reduction_vs_count": -14.083459472191281,
+        "pct_reduction_vs_zero": -19.026327659833687,
+        "zero_minus_exact": -0.015242648786994398
+      },
+      "permutation_null": {
+        "draws": 199,
+        "exceed_count_vs_count": 188,
+        "p_null": 0.945,
+        "perm_gain_vs_count_max": 0.008703713098272434,
+        "perm_gain_vs_count_mean": -0.001879818516269008,
+        "perm_gain_vs_count_median": -0.00042953633447559425,
+        "perm_gain_vs_zero_mean": -0.006527880596867921,
+        "seed": 52053,
+        "valid_draws": 199
+      },
+      "sign_agreement": {
+        "count_only": 0.5244299674267101,
+        "exact_form": 0.6775244299674267
+      },
+      "subset": "S01_CROSS_CLAN",
+      "total_cells": 604,
+      "verdict": "FAILED_NULL"
+    },
+    "S782M_ALL_CLEAN": {
+      "criteria": {
+        "meets_ci95_gt_0": true,
+        "meets_effect_5pct": true,
+        "meets_floor": true,
+        "meets_omission_gt_0": true,
+        "meets_p_null_le_005": true
+      },
+      "cross_group": false,
+      "date_bootstrap_ci95": {
+        "count_only_minus_exact": [
+          0.07279271173903049,
+          0.10227672816784496
+        ],
+        "draws": 10000,
+        "seed": 52052,
+        "zero_minus_exact": [
+          0.2262625338814157,
+          0.26810111749000437
+        ]
+      },
+      "eligible_cells": 831,
+      "eligible_dates": 110,
+      "eligible_groups": [
+        "BAL",
+        "HEL"
+      ],
+      "eligible_years": 16,
+      "group_breakdown": {
+        "BAL": {
+          "eligible_cells": 331,
+          "eligible_dates": 71,
+          "gain_vs_count": 0.05086603848759974,
+          "gain_vs_zero": 0.23051440409992105,
+          "mae_count_only": 0.12735038791228567,
+          "mae_exact": 0.07648434942468593,
+          "mae_zero": 0.306998753524607
+        },
+        "HEL": {
+          "eligible_cells": 500,
+          "eligible_dates": 41,
+          "gain_vs_count": 0.1497923394410865,
+          "gain_vs_zero": 0.27665840997926044,
+          "mae_count_only": 0.25239588273337105,
+          "mae_exact": 0.10260354329228455,
+          "mae_zero": 0.379261953271545
+        }
+      },
+      "load_counts": {
+        "bad_intervals": 1,
+        "collapsed_repeat": 17,
+        "excluded_contam": 412,
+        "rows": 5291,
+        "valid_vectors": 4861
+      },
+      "loss_mae_equal_date": {
+        "count_only": 0.17413412915465407,
+        "exact_form": 0.08646808534147966,
+        "zero": 0.3338265219696074
+      },
+      "omissions": {
+        "date": {
+          "min_gain_vs_count": 0.08570677668509441,
+          "min_gain_vs_zero": 0.24464028638240415,
+          "n_omissions": 110
+        },
+        "year": {
+          "min_gain_vs_count": 0.08263612585243306,
+          "min_gain_vs_zero": 0.24277221085337725,
+          "n_omissions": 16
+        }
+      },
+      "paired_cell_wins": {
+        "vs_count_only": {
+          "exact_losses": 183,
+          "exact_wins": 648,
+          "ties": 0
+        },
+        "vs_zero": {
+          "exact_losses": 115,
+          "exact_wins": 716,
+          "ties": 0
+        }
+      },
+      "paired_gain": {
+        "count_only_minus_exact": 0.0876660438131744,
+        "pct_reduction_vs_count": 50.34397578392884,
+        "pct_reduction_vs_zero": 74.09789826425116,
+        "zero_minus_exact": 0.24735843662812773
+      },
+      "permutation_null": {
+        "draws": 199,
+        "exceed_count_vs_count": 0,
+        "p_null": 0.005,
+        "perm_gain_vs_count_max": 0.04403651052718957,
+        "perm_gain_vs_count_mean": 0.03251991938512264,
+        "perm_gain_vs_count_median": 0.032630216661321876,
+        "perm_gain_vs_zero_mean": 0.2082343107087088,
+        "seed": 52053,
+        "valid_draws": 199
+      },
+      "sign_agreement": {
+        "count_only": 0.9651022864019254,
+        "exact_form": 0.9626955475330926
+      },
+      "subset": "S782M_ALL_CLEAN",
+      "total_cells": 844,
+      "verdict": "SUPPORTED"
+    },
+    "S782M_CLEAN_CONF80": {
+      "criteria": {
+        "meets_ci95_gt_0": true,
+        "meets_effect_5pct": true,
+        "meets_floor": true,
+        "meets_omission_gt_0": true,
+        "meets_p_null_le_005": true
+      },
+      "cross_group": false,
+      "date_bootstrap_ci95": {
+        "count_only_minus_exact": [
+          0.08904488277464782,
+          0.12324959350315039
+        ],
+        "draws": 10000,
+        "seed": 52052,
+        "zero_minus_exact": [
+          0.2327719068014476,
+          0.28163935645066834
+        ]
+      },
+      "eligible_cells": 701,
+      "eligible_dates": 106,
+      "eligible_groups": [
+        "BAL",
+        "HEL"
+      ],
+      "eligible_years": 16,
+      "group_breakdown": {
+        "BAL": {
+          "eligible_cells": 265,
+          "eligible_dates": 67,
+          "gain_vs_count": 0.07223658203366394,
+          "gain_vs_zero": 0.23866331914464628,
+          "mae_count_only": 0.14612410001232648,
+          "mae_exact": 0.07388751797866254,
+          "mae_zero": 0.31255083712330883
+        },
+        "HEL": {
+          "eligible_cells": 436,
+          "eligible_dates": 41,
+          "gain_vs_count": 0.15977211539107067,
+          "gain_vs_zero": 0.2890967231125509,
+          "mae_count_only": 0.25584419111229345,
+          "mae_exact": 0.09607207572122278,
+          "mae_zero": 0.3851687988337737
+        }
+      },
+      "load_counts": {
+        "bad_intervals": 1,
+        "collapsed_repeat": 11,
+        "excluded_conf80": 1380,
+        "excluded_contam": 412,
+        "rows": 5291,
+        "valid_vectors": 3487
+      },
+      "loss_mae_equal_date": {
+        "count_only": 0.18900722868041267,
+        "exact_form": 0.0830089334690723,
+        "zero": 0.3402255336680393
+      },
+      "omissions": {
+        "date": {
+          "min_gain_vs_count": 0.10355921395104226,
+          "min_gain_vs_zero": 0.25290893242940327,
+          "n_omissions": 106
+        },
+        "year": {
+          "min_gain_vs_count": 0.1018221173788073,
+          "min_gain_vs_zero": 0.25305152852087576,
+          "n_omissions": 16
+        }
+      },
+      "paired_cell_wins": {
+        "vs_count_only": {
+          "exact_losses": 134,
+          "exact_wins": 567,
+          "ties": 0
+        },
+        "vs_zero": {
+          "exact_losses": 102,
+          "exact_wins": 599,
+          "ties": 0
+        }
+      },
+      "paired_gain": {
+        "count_only_minus_exact": 0.10599829521134037,
+        "pct_reduction_vs_count": 56.0816091275377,
+        "pct_reduction_vs_zero": 75.60179197189099,
+        "zero_minus_exact": 0.257216600198967
+      },
+      "permutation_null": {
+        "draws": 199,
+        "exceed_count_vs_count": 0,
+        "p_null": 0.005,
+        "perm_gain_vs_count_max": 0.06136308863682255,
+        "perm_gain_vs_count_mean": 0.04891936989437925,
+        "perm_gain_vs_count_median": 0.04863349412459683,
+        "perm_gain_vs_zero_mean": 0.21727360400327425,
+        "seed": 52053,
+        "valid_draws": 199
+      },
+      "sign_agreement": {
+        "count_only": 0.9572039942938659,
+        "exact_form": 0.9543509272467903
+      },
+      "subset": "S782M_CLEAN_CONF80",
+      "total_cells": 714,
+      "verdict": "SUPPORTED"
+    },
+    "S782M_CROSS_DIALECT": {
+      "criteria": {
+        "meets_ci95_gt_0": true,
+        "meets_effect_5pct": true,
+        "meets_floor": true,
+        "meets_omission_gt_0": true,
+        "meets_p_null_le_005": true
+      },
+      "cross_group": true,
+      "date_bootstrap_ci95": {
+        "count_only_minus_exact": [
+          0.12423193613764387,
+          0.15457551823948495
+        ],
+        "draws": 10000,
+        "seed": 52052,
+        "zero_minus_exact": [
+          0.20728845749546262,
+          0.2501794161423956
+        ]
+      },
+      "eligible_cells": 701,
+      "eligible_dates": 110,
+      "eligible_groups": [
+        "BAL",
+        "HEL"
+      ],
+      "eligible_years": 16,
+      "group_breakdown": {
+        "BAL": {
+          "eligible_cells": 331,
+          "eligible_dates": 71,
+          "gain_vs_count": 0.14141456726782947,
+          "gain_vs_zero": 0.2146736193766065,
+          "mae_count_only": 0.23373970141582995,
+          "mae_exact": 0.09232513414800048,
+          "mae_zero": 0.306998753524607
+        },
+        "HEL": {
+          "eligible_cells": 370,
+          "eligible_dates": 41,
+          "gain_vs_count": 0.13463392026075865,
+          "gain_vs_zero": 0.25195673801795293,
+          "mae_count_only": 0.29008993664224236,
+          "mae_exact": 0.1554560163814837,
+          "mae_zero": 0.40741275439943664
+        }
+      },
+      "load_counts": {
+        "bad_intervals": 1,
+        "collapsed_repeat": 17,
+        "excluded_contam": 412,
+        "rows": 5291,
+        "valid_vectors": 4861
+      },
+      "loss_mae_equal_date": {
+        "count_only": 0.2550916778690912,
+        "exact_form": 0.11558431379706981,
+        "zero": 0.3442146679574695
+      },
+      "omissions": {
+        "date": {
+          "min_gain_vs_count": 0.13785515271529608,
+          "min_gain_vs_zero": 0.22555253281735438,
+          "n_omissions": 110
+        },
+        "year": {
+          "min_gain_vs_count": 0.1354892883803312,
+          "min_gain_vs_zero": 0.223978405195026,
+          "n_omissions": 16
+        }
+      },
+      "paired_cell_wins": {
+        "vs_count_only": {
+          "exact_losses": 130,
+          "exact_wins": 517,
+          "ties": 54
+        },
+        "vs_zero": {
+          "exact_losses": 115,
+          "exact_wins": 586,
+          "ties": 0
+        }
+      },
+      "paired_gain": {
+        "count_only_minus_exact": 0.1395073640720214,
+        "pct_reduction_vs_count": 54.689108338381104,
+        "pct_reduction_vs_zero": 66.42086332841832,
+        "zero_minus_exact": 0.22863035416039973
+      },
+      "permutation_null": {
+        "draws": 199,
+        "exceed_count_vs_count": 0,
+        "p_null": 0.005,
+        "perm_gain_vs_count_max": 0.08384117126275151,
+        "perm_gain_vs_count_mean": 0.04128194508063679,
+        "perm_gain_vs_count_median": 0.03964517819816893,
+        "perm_gain_vs_zero_mean": 0.09916321617562811,
+        "seed": 52053,
+        "valid_draws": 199
+      },
+      "sign_agreement": {
+        "count_only": 0.9643366619115549,
+        "exact_form": 0.9643366619115549
+      },
+      "subset": "S782M_CROSS_DIALECT",
+      "total_cells": 844,
+      "verdict": "SUPPORTED"
+    }
+  }
+}

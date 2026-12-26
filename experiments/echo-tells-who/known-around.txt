@@ -1,0 +1,43 @@
+RULE 2, judged by the spacing, at equal age
+   as in the plan                                      0.78    190 and  68 pairs, 28 encounters on 15 days at 2 recorders
+   humps of 4 times the scatter or more                 0.75    127 and  38
+   humps of 5 times the scatter or more                 0.70     57 and  18
+   humps of 6 times the scatter or more                 0.77     17 and   5
+   odd and even clicks within .02 ms                   0.74    161 and  52
+   one spacing up to 0.04 ms, two from 0.10 ms        0.74    138 and  96
+   one spacing up to 0.10 ms, two from 0.20 ms        0.79    190 and  60
+   one spacing up to 0.10 ms, two from 0.30 ms        0.82    190 and  44
+   one spacing up to 0.20 ms, two from 0.30 ms        0.81    213 and  44
+   only calls  0.5 to  5.0 s apart                       0.87     68 and  15
+   only calls  5.0 to 10.0 s apart                       0.83     54 and  21
+   only calls 10.0 to 20.0 s apart                       0.71     68 and  32
+   only steady calls                                   0.79    151 and  51
+   only pairs of one encounter against each other      0.79   11 encounters that have both kinds
+   without the encounter with the most pairs           0.82   (phr_a_04 13, 71 of 258 pairs)
+   without each encounter in turn                      0.77 to 0.82
+
+RULE 3, judged by the row, at equal age, steady calls
+   as in the plan                                      0.72   533 and 463 pairs, 35 encounters on 18 days at 2 recorders
+   alike from 0.2, not alike below 0.2                   0.67   621 and 580
+   alike from 0.3, not alike below 0.1                   0.76   456 and 329
+   alike from 0.4, not alike below 0.1                   0.79   301 and 329
+   alike from 0.5, not alike below 0.05                  0.83   173 and 147
+   all calls, steady or not                            0.71   587 and 654
+   only calls  0.5 to  5.0 s apart                       0.73   221 and 76
+   only calls  5.0 to 10.0 s apart                       0.72   151 and 135
+   only calls 10.0 to 20.0 s apart                       0.70   161 and 252
+   without the encounter with the most pairs           0.69   (phr_a_04 7, 338 of 1201 pairs)
+   without each encounter in turn                      0.69 to 0.73
+
+RULE 4, the next call after .6 to 2.5 s
+   as in the plan                                      place  69 of 100 (118 of 171, 22 encounters on 13 days at 2 recorders), spacing  86 of 100 (42 of 49, 15 encounters on 11 days at 2 recorders)
+   same place from 0.2                                 place  77 of 100
+   same place from 0.3                                 place  63 of 100
+   same place from 0.4                                 place  49 of 100
+   same place from 0.5                                 place  31 of 100
+   pause 0.6 to 1.0 s                                  place  45 of 100 (of 11), spacing  50 of 100 (of 2)
+   pause 1.0 to 1.5 s                                  place  76 of 100 (of 46), spacing  82 of 100 (of 11)
+   pause 1.5 to 2.0 s                                  place  66 of 100 (of 67), spacing 100 of 100 (of 15)
+   pause 2.0 to 2.5 s                                  place  72 of 100 (of 47), spacing  81 of 100 (of 21)
+   place   without the encounter with the most calls    74 (phr_a_04 7, 46 of 171); without each in turn 67 to 74; mean over encounters, each one vote 78
+   spacing without the encounter with the most calls    81 (phr_a_04 13, 17 of 49); without each in turn 81 to 89; mean over encounters, each one vote 80

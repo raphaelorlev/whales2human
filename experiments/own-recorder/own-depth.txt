@@ -1,0 +1,40 @@
+T-2559, shared depth at two more places
+  as first scored
+    two whales of one recording        +0.43 (+0.27 to +0.58), 344 pairs on 45 days
+    less strangers at the same place   +0.37 (+0.18 to +0.54), 318 pairs on 43 days
+    -> HELD
+  own recorder
+    two whales of one recording        +0.41 (+0.27 to +0.56), 344 pairs on 45 days
+    less strangers at the same place   +0.38 (+0.20 to +0.57), 259 pairs on 37 days
+    -> HELD
+T-2559, the escarpment beside it
+  as first scored
+    two whales of one recording        +0.44 (+0.38 to +0.52), 4621 pairs on 88 days
+    less strangers at the same place   +0.44 (+0.38 to +0.51), 4621 pairs on 88 days
+    -> HELD
+  own recorder
+    two whales of one recording        +0.41 (+0.34 to +0.50), 4621 pairs on 88 days
+    less strangers at the same place   +0.44 (+0.36 to +0.52), 3619 pairs on 88 days
+    -> HELD
+depth of a later whale, test
+  as first scored
+    earlier and later whale: +0.29 (+0.23 to +0.42), 3081 pairs, 634 later whales on 50 days
+    without 10 and 11 September 2018: +0.32 (+0.17 to +0.46), 394 pairs, 234 later whales on 48 days
+    less the usual course of the day and strangers at the spot: +0.29 (+0.22 to +0.43), 2713 pairs, 583 later whales on 48 days
+    HELD
+    forecast 0.34 times the mean of the earlier whales, the number taken from the first seasons: 12% of the squared error (7% to 18%)
+  own recorder
+    earlier and later whale: +0.28 (+0.22 to +0.41), 3081 pairs, 634 later whales on 50 days
+    without 10 and 11 September 2018: +0.31 (+0.16 to +0.46), 394 pairs, 234 later whales on 48 days
+    less the usual course of the day and strangers at the spot: +0.25 (+0.17 to +0.47), 1614 pairs, 403 later whales on 41 days
+    HELD
+    forecast 0.36 times the mean of the earlier whales, the number taken from the first seasons: 12% of the squared error (6% to 19%)
+shared depth by distance, test
+  as first scored
+    nearer than 2 km less 3 km or more: +0.13 (-0.03 to +0.55)
+    the same less what strangers did at the same spot: +0.08 (-0.10 to +0.52)
+    NOT CONFIRMED
+  own recorder
+    nearer than 2 km less 3 km or more: +0.11 (-0.05 to +0.52)
+    the same less what strangers did at the same spot: +0.12 (-0.06 to +0.51)
+    NOT CONFIRMED

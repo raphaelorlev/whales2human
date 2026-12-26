@@ -1,0 +1,13 @@
+Water over each lander, m: as listed at NOAA, as used in our tracks, and by the sound of whales nearer than 1.5 water depths, 95% from days drawn again
+  ble501  listed 872   used 868   by sound 860 (845 to 875), 128 whales on 20 days
+  ble508  listed 867   used 868   by sound 893 (883 to 902), 137 whales on 10 days
+  ble384  listed 868   used 868   by sound 853 (845 to 861), 446 whales on 47 days
+  ble705  listed 900   used 868   by sound 862 (853 to 867), 309 whales on 45 days
+  sav510  listed 790   used 790   by sound 762 (690 to 780), 17 whales on 4 days
+  sav505  listed 792   used 790   by sound 786 (708 to 805), 47 whales on 6 days
+  sav509  listed 790   used 790   by sound 757 (742 to 770), 132 whales on 18 days
+  sav679  listed 814   used 790   by sound 763 (725 to 769), 22 whales on 13 days
+  wil511  listed 461   used 460   by sound 402 (370 to 446), 33 whales on 10 days
+  wil379  listed 456   used 460   by sound 339 (322 to 357), 178 whales on 25 days
+  wil504  listed 460   used 460   by sound 421 (407 to 431), 144 whales on 29 days
+  wil532  listed 464   used 460   by sound 419 (400 to 434), 129 whales on 28 days

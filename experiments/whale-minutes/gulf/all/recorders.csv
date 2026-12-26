@@ -1,0 +1,9 @@
+recorder,amar,place,latitude,longitude,depth_m,samples_per_s,corner,swapped,x_cm,y_cm,up_cm,lean,toward,north,north_error,north_until
+AEON4-504,AMAR504,Jordan Basin,43.8038,-67.6769,238,16000,3,yes,47.8,48.3,51.2,6.5,29,12.9,0.6,
+AEON4JOB-929,AMAR929,Jordan Basin,43.80627,-67.68012,238,16000,3,no,49.3,48.7,50.4,4.0,168,-9.6,1.1,
+AEON2ECS-507,AMAR507,"Gulf of Maine, second site",42.84087,-66.7313,231,16000,3,yes,49.0,49.4,49.1,0,0,-75.1,0.6,
+AEON5WIB-696,AMAR696,Wilkinson Basin,42.86637,-70.0636,160,16000,3,no,47.2,48.5,51.8,0,0,177.7,1.0,
+AE22023-705,AMAR705,"Gulf of Maine, second site",42.84087,-66.7313,236,16000,3,yes,50.5,48.8,46.9,0,0,86.8,1.0,
+2022,AMAR511,Northeast Channel,42.30358,-65.98756,244,16000,3,yes,49.9,49.7,50.6,0,0,-141.9,0.8,
+2023,AMAR700,Northeast Channel,42.30367,-65.9881,244,16000,3,yes,46.0,47.6,51.1,6.1,-25,123.0,1.8,
+2024,AMAR370,Northeast Channel,42.30373,-65.98784,239,16000,3,yes,48.6,49.8,44.7,0,0,-142.8,1.2,

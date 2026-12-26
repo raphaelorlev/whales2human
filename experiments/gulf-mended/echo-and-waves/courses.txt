@@ -1,0 +1,8 @@
+83 encounters, 78 recorder days. Links within a recorder (1 = the same order, 0 = nothing)
+
+                                                     middle, ms   with the length in waves.csv   with the wind   with the height of the waves
+tail in waves.csv, mean of the pieces                     4.68                          +1.00           +0.65                          +0.79
+tail of the mean course where the line is                 5.46                          +0.90           +0.62                          +0.67
+tail of the mean course, beginnings together              5.51                          +0.92           +0.47                          +0.64
+click in waves.csv, mean of the pieces                    0.42                          +1.00           -0.74                          -0.59
+tail of the mean click                                    0.46                          +0.96           -0.69                          -0.57

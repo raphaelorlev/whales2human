@@ -1,0 +1,15 @@
+planted after every coda
+  5% of those that would neither pause nor be lost fall silent, 3.8% of all: found in 58%
+  8% of those that would neither pause nor be lost fall silent, 6.0% of all: found in 94%
+  10% of those that would neither pause nor be lost fall silent, 7.7% of all: found in 98%
+  the time between clicks 2% longer or shorter: found in 40%
+  the time between clicks 4% longer or shorter: found in 94%
+planted after five of six codas
+  5% of those that would neither pause nor be lost fall silent, 3.2% of all: found in 43%
+  8% of those that would neither pause nor be lost fall silent, 5.1% of all: found in 83%
+  10% of those that would neither pause nor be lost fall silent, 6.2% of all: found in 94%
+  the time between clicks 2% longer or shorter: found in 28%
+  the time between clicks 4% longer or shorter: found in 81%
+without 13 encounters with a hundred codas or more and at most four whales
+  pause: 45 of 316 pairs (296 events, 62 encounters), 0.1414 expected; excess +0.0010 (95% -0.0426 to +0.0446), p 0.9490, SD of moves 0.0189
+  pace: 84 bouts; change -0.0085 (95% -0.0321 to +0.0150), p 0.4760

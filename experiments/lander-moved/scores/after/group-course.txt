@@ -1,0 +1,41 @@
+A neighbours' course and the next two minutes, partial r
+  given own movement         +0.2786  95% [+0.1664, +0.4663]  432 rows, 16 station-days 
+  given the older course     +0.1135  95% [+0.0446, +0.2853]  432 rows, 16 station-days 
+  other recordings, same day +0.1021 real, +0.0055 swapped, sd 0.0535, one-sided p 0.0325, 415 rows, 9 station-days
+  given the pooled course    +0.0228  95% [-0.0418, +0.0912]  432 rows, 16 station-days 
+B neighbours' depth and the next two minutes, partial r
+  given the older depth      +0.0448  95% [-0.0322, +0.2649]  714 rows, 15 station-days 
+  other recordings, same day +0.0476 real, +0.0148 swapped, sd 0.0496, one-sided p 0.2564, 686 rows, 9 station-days
+C shared course and shared depth
+  common velocity            +0.4217  95% [+0.3481, +0.5180]  1761 rows, 26 station-days 
+    20 of 26 station-days above 0, heaviest ble20180910 47%
+    without the heaviest day +0.4575  95% [+0.3078, +0.5487]  892 rows, 25 station-days 
+    without the two heaviest +0.4291  95% [+0.2487, +0.5924]  393 rows, 24 station-days 
+    ble                      +0.4122  95% [+0.3199, +0.4910]  1751 rows, 23 station-days 
+    wil                      +1.8375  95% [+0.1224, +2.5695]  10 rows, 3 station-days 
+    product, opposite sides  -0.5920  95% [-0.9522, -0.4347]  231 rows, 6 station-days 
+    15 degrees apart         +0.3910  95% [+0.2685, +0.4860]  1410 rows, 19 station-days 
+    0-1.5 h apart            +0.3118  95% [+0.1657, +0.3414]  5381 rows, 43 station-days 
+    1.5-4 h apart            +0.1103  95% [-0.0006, +0.1504]  3136 rows, 22 station-days 
+    4-12 h apart             -0.1576  95% [-0.1739, -0.0012]  8384 rows, 16 station-days 
+    12-24 h apart            +0.0732  95% [-0.1392, +0.1152]  11349 rows, 8 station-days 
+    24-48 h apart            -0.0355  95% [-0.1272, +0.0978]  9766 rows, 14 station-days 
+  depth, same minute         +0.2372  95% [+0.1625, +0.5884]  1730 rows, 24 station-days 
+    22 of 24 station-days above 0, heaviest ble20180910 52%
+    without the heaviest day +0.2690  95% [+0.1464, +0.6868]  825 rows, 23 station-days 
+    without the two heaviest +0.4663  95% [+0.2238, +0.7940]  361 rows, 22 station-days 
+    ble                      +0.2373  95% [+0.1615, +0.6022]  1720 rows, 21 station-days 
+    wil                      +0.2098  95% [-0.2626, +0.2874]  10 rows, 3 station-days 
+    range removed            +0.2233  95% [+0.1520, +0.5207]  1730 rows, 24 station-days 
+D neighbours' movement and the next two minutes, 2017-2018, partial r
+  given own movement         +0.2786  95% [+0.1664, +0.4663]  432 rows, 16 station-days 
+  given the older course     +0.1135  95% [+0.0446, +0.2853]  432 rows, 16 station-days 
+  given the pooled course    +0.0228  95% [-0.0418, +0.0912]  432 rows, 16 station-days 
+D neighbours' movement and the next two minutes, 2018-2020, partial r
+  given own movement         +0.1758  95% [+0.0998, +0.2486]  1082 rows, 42 station-days 
+  given the older course     +0.0904  95% [+0.0115, +0.1660]  1082 rows, 42 station-days 
+  given the pooled course    -0.0011  95% [-0.0808, +0.0684]  1082 rows, 42 station-days 
+D neighbours' movement and the next two minutes, all three seasons, partial r
+  given own movement         +0.2169  95% [+0.1396, +0.2965]  1514 rows, 58 station-days 
+  given the older course     +0.1051  95% [+0.0486, +0.1621]  1514 rows, 58 station-days 
+  given the pooled course    +0.0114  95% [-0.0450, +0.0570]  1514 rows, 58 station-days 

@@ -7,6 +7,8 @@ Owner @abarsegov, with a Claude Code agent. [#1254](https://github.com/DenisSerg
 
 > **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the common velocity is +0.201 (0.076 to 0.308) and not +0.173 (0.062 to 0.263), and the forecast is still not confirmed, +0.056 (-0.009 to 0.102). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
 
+> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right verticals its common velocity is +0.201 (0.125 to 0.287) and not +0.159 (0.075 to 0.277). The forecast of the next two minutes there is +4% (0 to 7) and not +5%, and with the shape and leans that @lemonleks measured +2% (-1 to 6), so it is not settled. The planned season had another lander and does not change.
+
 ## How a single lander can see it
 
 A seafloor lander with four hydrophones hears where each click comes from. The direction changes as the whale swims, which gives its sideways speed. Two whales

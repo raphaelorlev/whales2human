@@ -1,0 +1,12 @@
+  M2, 12.42 h                          +46 m (+8 to +85) at the foretold phase,   +0 m a quarter later. Any phase: swing below 81 m. 395 recordings, 1250 whales, 60 days
+  ble384                               +46 m (+8 to +85) at the foretold phase,   +0 m a quarter later. Any phase: swing below 81 m. 395 recordings, 1250 whales, 60 days
+  other period  12.000 h: swing  30 m, chance alone gives this or more in 29%
+  other period  12.658 h: swing  12 m, chance alone gives this or more in 81%
+  other period  23.934 h: swing  30 m, chance alone gives this or more in 41%
+  other period  25.819 h: swing   7 m, chance alone gives this or more in 94%
+  other period  10.700 h: swing   5 m, chance alone gives this or more in 96%
+  other period  14.300 h: swing  28 m, chance alone gives this or more in 40%
+  a swing of 30 m in a sample like this: found in 33%
+  a swing of 40 m in a sample like this: found in 52%
+  a swing of 50 m in a sample like this: found in 72%
+  a swing of 60 m in a sample like this: found in 86%

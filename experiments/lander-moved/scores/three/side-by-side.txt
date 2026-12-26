@@ -1,0 +1,8 @@
+2379 pair-minutes, 117 recordings, 27 station-days. Horizontal distance 25/50/75% [ 613. 1120. 1817.] m, depth difference 111 m
+  all                    -0.205  95% [-0.383, -0.039]  2379 rows, 27 station-days, 17 negative, largest ble20191031 33%
+  closer than 600 m      -0.293  95% [-0.461, -0.174]  575 rows, 24 station-days, 14 negative, largest ble20191031 32%
+  600-1500 m             -0.242  95% [-0.454, -0.062]  957 rows, 23 station-days, 18 negative, largest ble20191031 39%
+  beyond 1500 m          -0.109  95% [-0.377, +0.158]  847 rows, 16 station-days, 11 negative, largest ble20191031 26%
+  ble                    -0.205  95% [-0.383, -0.039]  2379 rows, 27 station-days, 17 negative, largest ble20191031 33%
+  without largest day    -0.218  95% [-0.449, +0.010]  1858 rows, 26 station-days, 16 negative, largest ble20191030 20%
+  random courses -0.002 sd 0.083, one-sided p 0.0060

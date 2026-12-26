@@ -167,3 +167,66 @@ wearer's rotation up to the opening of the band and record both animals'
 activity. Separate verified returns from verified missed beats and unreadable
 audio. Require a gain on verified returns across dates before interpreting
 an average improvement as evidence about a listener.
+
+## Does the current mark beat the recent return rate?
+
+[T-642 follow-up #3370](https://github.com/DenisSergeevitch/whales2human/pull/3370)
+· @ormeilu with OpenAI Codex · 26 December 2026 · [Plan](../../experiments/return-rate/plan.md)
+· [Replay, exclusions and independent check](../../experiments/return-rate/README.md)
+
+**Moving the marks within short stretches gave lower average error on
+the three later dates.** The original small gain over movement history
+does not show that the particular return helped. This is an exploratory
+audit of the same observations. The [movement question](listener-summary.md)
+remains open.
+
+At 0.6 seconds after the projected start, both forecasts use the same
+fitted coefficients for the wearer's recent motion, calling activity
+and the gap between the two starts. M uses the observed return mark.
+R substitutes the fraction of earlier slots marked in the last 20 seconds
+for the same local voice and recording, adding one observation at the
+training rate. This lets a run of activity or annotation persist without
+telling R whether this particular coda was listed. Both predict the log
+rotation rate two to four seconds after the projected start.
+
+| Tag | Marks / slots | M wins vs R | Error R | Error M | Shifted error minus M |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 106a | 6 / 12 | 9 | .199668 | .173325 | +.011641 |
+| 114b | 13 / 17 | 9 | .174553 | .175720 | +.003973 |
+| 119a | 21 / 30 | 13 | .170147 | .167816 | +.002239 |
+| 061b | 241 / 442 | 223 | .213458 | .214121 | +.000211 |
+| 078a | 22 / 54 | 28 | .196705 | .200344 | +.000479 |
+| 085a | 65 / 120 | 71 | .208227 | .205036 | +.004647 |
+| 090a | 62 / 105 | 61 | .198879 | .195267 | +.003126 |
+| **Development** | **430 / 780** | **414** | **.194520** | **.190233** | **+.003759** |
+| 097a | 16 / 20 | 9 | .142390 | .150449 | −.008003 |
+| 100b | 41 / 65 | 32 | .166231 | .167859 | −.002511 |
+| 103a | 10 / 41 | 23 | .143527 | .131870 | +.006844 |
+| **Later** | **67 / 126** | **64** | **.150716** | **.150059** | **−.001224** |
+
+The later saving against R was .000657, with dates weighted equally.
+It ranged from −.004844 without 103a to +.005015 without 097a.
+On marked slots M won 30 of 67 times and **raised** mean error by
+.002736. Both checks failed. For [S19A](../../SOURCES.md#s19a-retagged-deployment)
+line 2970 after 2968 and 2969, two of three recent slots were marked.
+M lowered the prediction from 2.577 to 2.545 when the observed value
+was 3.534. On line 3190 after 3187 and 3188, one of three was marked.
+Lowering 1.973 to 1.918 helped against 1.267. Values are log(1 + °/s).
+
+To check timing, shift the marks cyclically within each voice's 20 s
+bins, holding movement and fits fixed. Only 22 of 55 later bins mixed
+marks and gaps (64 slots). The mean over every shift including zero
+was .148836 against M's .150059. Substituting each bin's fraction
+saved .002183, and using a shifted binary mark added .000960 back.
+The fractions use future information. This diagnostic keeps local
+counts but can break the sequence of anchors. It provides no live
+forecast or significance test.
+
+The same update saved more against R for movement just **before** the
+possible arrival (.001333). The failure on marked slots also survived
+[posture and clock checks](../../experiments/return-rate/README.md#decision-record)
+on [S06](../../SOURCES.md#s06-depth-and-posture). It remains possible
+that annotation gaps or activity explain the difference. These assigned
+roles cannot establish who heard whom. On the new pairs described above,
+keep the local rate as a comparator and check whether real arrivals
+beat both prior activity and shifted arrivals on multiple dates.

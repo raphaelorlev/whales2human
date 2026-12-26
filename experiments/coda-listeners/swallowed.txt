@@ -1,0 +1,2 @@
+6944 rows in 1480 recordings. A moved time sees 15% of the answers, each row the same
+measured difference in points and what it would be without that: -4.2 is -4.9, -0.7 is -0.8, +2.8 is +3.3, +8.0 is +9.4

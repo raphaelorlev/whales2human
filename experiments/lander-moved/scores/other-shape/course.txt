@@ -1,0 +1,27 @@
+879 files, 2072 whales, 7575 windows, sideways speed rms 1.24 m/s, median error 0.10 m/s
+1 common velocity, m2/s2 per component (rms speed of the group = sqrt(2 x))
+  all pairs                  +0.1608  95% [+0.1179, +0.2116]  6153 rows, 37 station-days 
+                             rms group speed 0.57 m/s
+  product, same side, cos > 0.5 +0.1380  95% [+0.0963, +0.1825]  4409 rows, 36 station-days 
+  product, across, |cos| < 0.5 +0.0126  95% [-0.1060, +0.1495]  1271 rows, 17 station-days 
+  product, opposite, cos < -0.5 -0.1910  95% [-0.3178, -0.1337]  473 rows, 11 station-days 
+  both below 300 m           +0.2213  95% [+0.1565, +0.2959]  4340 rows, 27 station-days 
+  both above 300 m           -0.0573  95% [-0.1953, +0.0807]  472 rows, 21 station-days 
+  ble                        +0.1608  95% [+0.1179, +0.2116]  6153 rows, 37 station-days 
+  27 of 37 station-days positive. Largest weights: ble20181218 +0.15 (19%), ble20191031 +0.18 (17%), ble20190826 +0.13 (11%), ble20191030 +0.16 (7%), ble20191003 +0.21 (7%), ble20191102 +0.11 (6%)
+  without ble20181218        +0.1628  95% [+0.1106, +0.2206]  4960 rows, 36 station-days 
+2 forecast of the next 2 min of sideways movement from the previous 4 min
+  neighbours, gain           +0.0184  95% [-0.0150, +0.0560]  797 rows, 33 station-days MSE 0.567 -> 0.557
+    same direction, |U| > 0.3 +0.6414  95% [+0.5867, +0.6866]  290 rows, 30 station-days 
+   correlation with the next 2 min: neighbours 0.250, own last window 0.304, own mean 0.428
+  decoys from other days, gain -0.0235  95% [-0.0743, +0.0251]  648 rows, 41 station-days MSE 0.532 -> 0.544
+    same direction, |U| > 0.3 +0.6147  95% [+0.5165, +0.7037]  231 rows, 30 station-days 
+3 whales in different recordings, by time apart
+  0-1.5 h                    +0.0867  95% [+0.0661, +0.1136]  13557 rows, 51 station-days 
+  1.5-4 h                    +0.0153  95% [-0.0118, +0.0356]  10380 rows, 37 station-days 
+  4-12 h                     -0.0066  95% [-0.0469, +0.0429]  11943 rows, 23 station-days 
+  12-24 h                    +0.0386  95% [-0.0465, +0.1124]  7190 rows, 10 station-days 
+  24-48 h                    -0.0210  95% [-0.0821, +0.0436]  15357 rows, 12 station-days 
+4 changes of heading within a recording (each whale's mean removed)
+  same 30 s                  -0.0080  95% [-0.0257, +0.0111]  6153 rows, 37 station-days 
+  30-120 s apart             +0.0117  95% [+0.0017, +0.0235]  39693 rows, 37 station-days 

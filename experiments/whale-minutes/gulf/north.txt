@@ -1,0 +1,24 @@
+gulf/all, level hydrophones as in gulf/recorders.csv
+  AEON2ECS-507 ships 7 recordings 11 left_out 7 north -75.1 north_error 0.6 clock 32 clock_error 46 miss 1.4 near_ships 0 | north given by the rule of ships.py
+  AEON4-504    ships 18 recordings 49 left_out 11 north 12.9 north_error 0.6 clock 19 clock_error 8 miss 2.0 height_off -0.8 height_miss 0.9 mast_miss 3.1 near_ships 3 | north given by the rule of ships.py
+  AEON4JOB-929 ships 14 recordings 42 left_out 8 north -9.6 north_error 1.1 clock 76 clock_error 45 miss 1.9 near_ships 0 | north given by the rule of ships.py
+  AEON5WIB-696 ships 18 recordings 30 left_out 9 north 177.7 north_error 1.0 clock 41 clock_error 8 miss 2.2 near_ships 0 | north given by the rule of ships.py
+gulf/all, the other way round
+  AEON2ECS-507 ships 7 recordings 7 left_out 11 north 49.7 north_error 27.7 clock -7 clock_error 1396 miss 3.5 height_off -24.6 height_miss 24.6 mast_miss 24.6 near_ships 1 | north not given by the rule of ships.py
+  AEON4-504    ships 11 recordings 17 left_out 43 north -3.5 north_error 84.8 clock -156 clock_error 1677 miss 6.1 near_ships 0 | north not given by the rule of ships.py
+  AEON4JOB-929 ships 10 recordings 20 left_out 30 north -18.4 north_error 23.1 clock 40 clock_error 580 miss 7.5 near_ships 0 | north not given by the rule of ships.py
+  AEON5WIB-696 ships 12 recordings 14 left_out 25 north -6.7 north_error 32.5 clock -441 clock_error 1077 miss 5.6 near_ships 0 | north not given by the rule of ships.py
+gulf/ours, level hydrophones as in gulf/recorders.csv
+  2022         ships 11 recordings 20 left_out 8 north -141.9 north_error 0.8 clock 59 clock_error 12 miss 1.8 height_off 3.4 height_miss 3.4 mast_miss 3.4 near_ships 1 | north given by the rule of ships.py
+  2023         ships 7 recordings 9 left_out 5 north 123.0 north_error 1.8 clock 18 clock_error 20 miss 0.8 near_ships 0 | north given by the rule of ships.py
+  2024         ships 12 recordings 22 left_out 1 north -142.8 north_error 1.2 clock 67 clock_error 89 miss 1.2 height_off -3.8 height_miss 3.8 mast_miss 3.8 near_ships 1 | north given by the rule of ships.py
+  AE22023-705  ships 5 recordings 9 left_out 0 north 86.8 north_error 1.0 clock 32 clock_error 36 miss 1.8 near_ships 0 | north given by the rule of ships.py
+  AEON4JOB-929 ships 12 recordings 18 left_out 5 north -10.6 north_error 0.5 clock 16 clock_error 34 miss 1.2 near_ships 0 | north given by the rule of ships.py
+  AEON5WIB-696 ships 37 recordings 71 left_out 23 north 178.7 north_error 0.5 clock 48 clock_error 4 miss 1.9 height_off -3.3 height_miss 3.3 mast_miss 3.3 near_ships 1 | north given by the rule of ships.py
+gulf/ours, the other way round
+  2022         ships 6 recordings 8 left_out 20 north -93.6 north_error 127.0 clock -1288 clock_error 1306 miss 4.1 near_ships 0 | north not given by the rule of ships.py
+  2023         ships 4 recordings 5 left_out 9 north -126.3 north_error 90.4 clock 1403 clock_error 1782 miss 3.1 near_ships 0 | north not given by the rule of ships.py
+  2024         ships 8 recordings 10 left_out 13 north 28.9 north_error 79.9 clock 205 clock_error 211 miss 6.7 height_off -17.4 height_miss 17.4 mast_miss 17.4 near_ships 1 | north not given by the rule of ships.py
+  AE22023-705  ships 4 recordings 5 left_out 4 north -116.6 north_error 73.4 clock 4 clock_error 754 miss 5.0 near_ships 0 | north not given by the rule of ships.py
+  AEON4JOB-929 ships 8 recordings 10 left_out 13 north 128.6 north_error 63.5 clock -700 clock_error 2224 miss 5.4 near_ships 0 | north not given by the rule of ships.py
+  AEON5WIB-696 ships 12 recordings 13 left_out 81 north -68.0 north_error 237.5 clock -316 clock_error 1113 miss 6.6 height_off 0.9 height_miss 3.5 mast_miss 3.5 near_ships 1 | north not given by the rule of ships.py

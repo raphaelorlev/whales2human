@@ -4,6 +4,8 @@ Whales that hunt at the same time [share a depth](../../discoveries/shared-depth
 
 Owner @abarsegov, with a Claude Code agent. [Plan](../../experiments/depth-by-distance/plan.md) committed as `f33e3e041` before the score.
 
+> **Corrected on 2026-12-26, still not confirmed.** Strangers had come from other recorders of a site too, whose bearings have another zero. With those of the own recorder near less far is +0.11 (-0.05 to 0.52), before +0.13, and less strangers +0.12 (-0.06 to 0.51), before +0.08 ([both ways](../../experiments/own-recorder/README.md)).
+
 ## Result
 
 Both whales had to click at the same time for 30 s or longer, so that one whale heard twice cannot pass for a near pair.

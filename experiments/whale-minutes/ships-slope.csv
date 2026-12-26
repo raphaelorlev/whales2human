@@ -1,0 +1,37 @@
+recorder,place,degrees,up_towards
+2022,Northeast Channel,0.2,100
+2023,Northeast Channel,0.2,100
+2024,Northeast Channel,0.2,100
+WIL2020-371,Wilmington,0.9,356
+AE22023-705,"Gulf of Maine, second site",0.1,295
+BLE2018-384,Blake Escarpment,0.1,316
+BLE2019-705,Blake Escarpment,0.1,316
+CHB2019-706,Charleston Bump,0.1,144
+HAT2019-378,Cape Hatteras,4.5,312
+JAX2020-495,Jacksonville,0.9,288
+SAV2018-509,Savannah Deep,0.1,331
+SAV2019-679,Savannah Deep,0.2,319
+VAC2019-510,Virginia Canyons,5.7,288
+WIL2018-504,Wilmington,0.9,356
+WIL2019-532,Wilmington,0.9,356
+CHB2018-507,Charleston Bump,0.1,95
+HAT2018-501,Cape Hatteras,4.0,311
+JAX2018-511,Jacksonville,0.9,289
+VAC2018-510,Virginia Canyons,5.2,292
+BLE2017-501,Blake Escarpment,0.1,316
+BLE2018-508,Blake Escarpment,0.1,316
+SAV2018-505,Savannah Deep,0.2,319
+SAV2017-510,Savannah Deep,0.1,331
+WIL2018-379,Wilmington,0.9,356
+WIL2017-511,Wilmington,0.9,356
+CHB2018-493,Charleston Bump,0.1,95
+CHB2017-507,Charleston Bump,0.1,144
+HAT2018-381,Cape Hatteras,4.0,311
+HAT2017-509,Cape Hatteras,4.5,312
+JAX2018-494,Jacksonville,0.9,289
+JAX2017-504,Jacksonville,0.9,288
+VAC2018-506,Virginia Canyons,5.2,291
+AEON4-504,Jordan Basin,0.1,31
+AEON4JOB-929,Jordan Basin,0.1,44
+AEON2ECS-507,"Gulf of Maine, second site",0.1,295
+AEON5WIB-696,Wilkinson Basin,0.5,277

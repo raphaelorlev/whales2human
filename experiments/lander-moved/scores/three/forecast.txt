@@ -1,0 +1,30 @@
+1. FORECAST FROM EARLIER WHALES, fitted on 2018-2019, scored on 2017-2018 and 2019-2020
+all partners
+  course          weight 0.62  squared error -13.6% (-17.2% to -9.4%)  865 whales, 72 station-days, lower on 68%
+  depth           weight 0.54  squared error -18.0% (-24.5% to -9.6%)  797 whales, 68 station-days, lower on 56%
+  vertical_speed  weight 0.16  squared error -4.2% (-6.5% to -2.4%)  797 whales, 68 station-days, lower on 62%
+  pace            weight 0.46  squared error -16.1% (-22.5% to -10.7%)  1520 whales, 97 station-days, lower on 69%
+whales that are too far away to be the same one
+  course          weight 0.44  squared error -11.9% (-16.5% to -7.1%)  377 whales, 23 station-days, lower on 65%
+  depth           weight 0.19  squared error -8.2% (-13.0% to -1.3%)  354 whales, 24 station-days, lower on 67%
+  vertical_speed  weight 0.09  squared error -1.3% (-3.8% to -0.3%)  354 whales, 24 station-days, lower on 75%
+  pace            weight 0.21  squared error -6.7% (-12.9% to -1.5%)  748 whales, 47 station-days, lower on 66%
+2. MEAN OF THE FOUR MEASURES
+2017-2018 and 2019-2020, all partners: same recording +0.40 (+0.29 to +0.53); 0.2 to 0.5 h +0.32 (+0.24 to +0.41); 0.5 to 1 h +0.26 (+0.19 to +0.33); 1 to 1.5 h +0.26 (+0.20 to +0.33); 0.2 to 1.5 h +0.27 (+0.20 to +0.34)
+    same recording less 0.2 to 0.5 h: +0.08 (-0.03 to +0.20)
+    same recording less 0.2 to 1.5 h: +0.13 (+0.02 to +0.26)
+2018-2019, all partners: same recording +0.30 (+0.20 to +0.41); 0.2 to 0.5 h +0.21 (+0.15 to +0.28); 0.5 to 1 h +0.24 (+0.18 to +0.31); 1 to 1.5 h +0.20 (+0.13 to +0.27); 0.2 to 1.5 h +0.22 (+0.16 to +0.28)
+    same recording less 0.2 to 0.5 h: +0.09 (-0.02 to +0.21)
+    same recording less 0.2 to 1.5 h: +0.08 (-0.02 to +0.19)
+all seasons, all partners: same recording +0.35 (+0.27 to +0.43); 0.2 to 0.5 h +0.27 (+0.22 to +0.33); 0.5 to 1 h +0.25 (+0.20 to +0.30); 1 to 1.5 h +0.23 (+0.18 to +0.28); 0.2 to 1.5 h +0.24 (+0.20 to +0.29)
+    same recording less 0.2 to 0.5 h: +0.08 (+0.01 to +0.16)
+    same recording less 0.2 to 1.5 h: +0.10 (+0.03 to +0.18)
+2017-2018 and 2019-2020, another whale: same recording +0.52 (+0.38 to +0.73); 0.2 to 0.5 h +0.29 (+0.19 to +0.39); 0.5 to 1 h +0.43 (+0.27 to +0.59); 1 to 1.5 h too few; 0.2 to 1.5 h +0.30 (+0.21 to +0.39)
+    same recording less 0.2 to 0.5 h: +0.23 (+0.09 to +0.45)
+    same recording less 0.2 to 1.5 h: +0.22 (+0.09 to +0.43)
+2018-2019, another whale: same recording +0.24 (+0.15 to +0.35); 0.2 to 0.5 h +0.21 (+0.14 to +0.28); 0.5 to 1 h +0.27 (+0.18 to +0.39); 1 to 1.5 h too few; 0.2 to 1.5 h +0.21 (+0.14 to +0.28)
+    same recording less 0.2 to 0.5 h: +0.03 (-0.06 to +0.13)
+    same recording less 0.2 to 1.5 h: +0.03 (-0.07 to +0.13)
+all seasons, another whale: same recording +0.38 (+0.29 to +0.49); 0.2 to 0.5 h +0.25 (+0.19 to +0.31); 0.5 to 1 h +0.36 (+0.25 to +0.47); 1 to 1.5 h too few; 0.2 to 1.5 h +0.26 (+0.20 to +0.32)
+    same recording less 0.2 to 0.5 h: +0.13 (+0.04 to +0.24)
+    same recording less 0.2 to 1.5 h: +0.12 (+0.04 to +0.23)

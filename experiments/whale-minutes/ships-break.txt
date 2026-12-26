@@ -1,0 +1,15 @@
+19 recorders. Noticed: directions miss the ship by more than 3 degrees in the middle, or heights by more than 5
+at two close ships or more, or the clock by more than 90 s, or more than half of the recordings have to be left out
+none                                          noticed at  0   miss   1.2   height   1.5   {}
+the two level hydrophones swapped             noticed at 19   miss   4.7   height  11.1   {'miss': 18, 'clock': 18, 'left out': 14, 'height_off': 2}
+a level hydrophone and the corner swapped     noticed at 19   miss   5.1   height  37.7   {'miss': 18, 'clock': 16, 'left out': 14, 'height_off': 1}
+a level hydrophone and the upper one swapped  noticed at 16   miss   4.5   height  78.0   {'miss': 15, 'clock': 9, 'left out': 4, 'height_off': 3}
+up turned over                                noticed at 19   miss   4.8   height  56.2   {'miss': 17, 'clock': 16, 'left out': 15, 'height_off': 1}
+a lean of 20 degrees forgotten                noticed at  6   miss   1.9   height   9.8   {'height_off': 5, 'clock': 2, 'miss': 1}
+a lean of 10 degrees forgotten                noticed at  3   miss   1.4   height   2.4   {'height_off': 3}
+a lean of 5 degrees forgotten                 noticed at  1   miss   1.3   height   1.8   {'height_off': 1}
+clock 10 minutes late                         noticed at 19   miss   1.2   height   1.4   {'clock': 19}
+clock 2 minutes late                          noticed at 18   miss   1.2   height   1.5   {'clock': 18}
+clock half a minute late                      noticed at  0   miss   1.2   height   1.5   {}
+samples a second wrong by half                noticed at 18   miss   3.1   height  11.3   {'clock': 15, 'height_off': 11, 'miss': 10}
+upright arm taken for 10% too long            noticed at  0   miss   1.2   height   1.5   {}

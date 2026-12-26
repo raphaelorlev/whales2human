@@ -153,3 +153,86 @@ offsets and scalar distances. They agree on all eight refits and all
 15 first decisions. Next seek new paired dates with independent wear logs,
 direct arrivals on B, synchronized posture and both paces before both
 departures and stays within the same dates.
+
+## Four April warnings depend on posture
+
+2026-12-26 · @ormeilu · [#3364](https://github.com/DenisSergeevitch/whales2human/pull/3364)
+· [plan before replay](https://github.com/ormeilu/whales2human/commit/29b53bbb62562276f3b59d8238cf9b0f9413a7fa)
+· [commands](../../experiments/README.md#posture-and-first-warnings)
+· [movement guide](listener-summary.md)
+
+**Four of the six April warnings disappear when we change how we read
+the whale's tilt. The score stays the same.** All four were for tag
+091a on 1 April 2015. The other tag had slower search clicks and 091a
+never reached the departure criterion within three minutes of those
+warnings. The two remaining April warnings, both for 091b, also had
+slower clicks and no departure.
+
+The [posture audit](../../experiments/posture-audit/README.md#what-was-run)
+reported the change from 134 to 121 on the original grid. Its run of
+`audit.py` stopped at the check against the old scores. Here we retain
+that check on the original input and carry both readings through to
+the first warning of each visit.
+
+| B native second | Lowest published pitch | Lowest revised pitch |
+| ---: | ---: | ---: |
+| 10440 | −3.059° | −7.611° |
+| 17580 | −3.180° | −6.551° |
+| 20640 | −3.116° | −6.724° |
+| 23520 | −4.860° | −9.223° |
+
+Each minimum is over 251 one-second trailing means ending from 25 seconds
+before issue through issue. All four revised minima cross the −5° veto.
+The minima on 091b at 16560 and 20400 s stay at −4.787° and −4.640°.
+The April gap count falls from 167 to 40. These are measurements of
+eligibility. A low angle alone does not establish a dive.
+
+| Screen | Development n, published → revised | April n, published → revised | Development Brier with revised posture, history → with pace |
+| --- | ---: | ---: | ---: |
+| Original clocks | 68 → 68 | 66 → 53 | .194725 → .192786 |
+| Aligned clocks | 70 → 70 | 66 → 52 | .189356 → .187204 |
+| Also require wear | 63 → 63 | 45 → 31 | .186311 → .187903 |
+| Also check motion throughout and omit late 078c | 29 → 29 | 10 → 2 | .263304 → .266982 |
+| First per visit | 9 → 9 | 6 → 2 | .288243 → .281800 |
+
+Of 5,092 aligned minutes under the revised reading, 3,844 failed B's
+depth limit, 452 its endpoint motion checks, one lacked follow-up and
+one crossed a clock gap. A was shallow in 545 and had too few regular
+gaps in 127. No copy veto fired. Of 122 left, 28 failed wear, 18 were
+after the March gap, 45 failed intervening motion and 20 repeated a visit.
+No continuous window in either reading crossed a repair boundary in the
+pitch samples used. Changing the April clock step to 11.268 s changed
+inputs at two published warnings (17580 and 20640) and none of the
+revised ones. Neither set changed membership, pace class or score.
+
+**Why identical scores can hide a change of recipient.** Both April
+sets draw on all nine development examples. The forecast for each
+April warning falls from .273 to .226, giving .074380 → .050930
+squared error. Using either pitch in the distance calculation with
+either set of warnings gives those same scores. Every development date
+has at most three first warnings, below the five-neighbor cap. Distance
+cannot select among them. This comparison therefore cannot demonstrate
+an advantage over a model that actually distinguishes movement histories.
+
+All nine development warnings above survive. Both departures are still
+on 19 March (1/3 fast and 1/6 slower). Always predicting a stay scores
+.250000 in development and zero in April. We can replace the 999 random
+shifts above by a complete count. Senders 119a, 061c and 078a each have
+two different flags. The others have only slower flags. **All eight
+assignments give .281800** because outcomes agree within each of the
+three pairs. April admits one assignment. Removing 29 April 2014,
+2 March, 19 March or 31 March leaves 4, 4, 4 or 8 assignments respectively,
+all tied within each deletion. The corresponding savings are +.025600,
++.025600, −.002444 and −.002625. Blocking repeated and adjacent dates
+as above again gives −.008756. The support requirements still fail.
+
+This is an exploratory sensitivity check on the same recordings and
+[wear estimates](../../SOURCES.md#s1639b-wear-intervals-for-surface-crossings).
+The [revised orientation](../../discoveries/drifting-posture.md) uses later
+dives. It cannot certify B's posture in real time. Neither reading
+establishes that B heard A. OpenAI Codex wrote the replay and checked
+it with the separate Decimal reader and a forward-axis projection using
+arctangent. Both recovered every first warning, crossing tick and
+probability on both readings. We still need independently calibrated
+posture before the call, direct arrivals and new paired dates where
+departures and stays occur under both paces.

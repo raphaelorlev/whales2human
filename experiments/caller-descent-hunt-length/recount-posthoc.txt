@@ -1,0 +1,8 @@
+dev 73 hunts 22 own-cued; later 37 hunts 10 own-cued
+dev own coefficient -0.0249; later MSE R 0.0219 C 0.0225 dMSE -0.00061
+later dMSE R+heard vs R -0.00012
+S01/retag.csv checksum ok
+S429C/clall.txt checksum ok
+dev own coefficient 95% date bootstrap -0.1151 to +0.0281
+later leave-one-date-out dMSE: -0.00065 -0.00063 -0.00163 +0.00022 -0.00051 -0.00056
+verdict: NOTHING TO HOLD

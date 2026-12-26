@@ -6,6 +6,8 @@
 
 **At the surface there is a lead, not a result.** Twice as many whales leave it in the quarter hour after a call as their own movement foretells, 26 against 12.6. But the plan had asked for whales beyond the first of each encounter, because the first may be the caller. There are 7 of them against 1.9, and that does not pass its strict rule. New sound from the Pacific points the same way and is [undecided](#next) as well.
 
+**Read again on 26 December** ([#3248](https://github.com/DenisSergeevitch/whales2human/pull/3248)). Our click finder had misread the noise after very loud sounds. With that mended, 25 whales leave the surface against 12.5 forecast, and beyond the first 6 against 1.9. The whales that hunt below do not answer either. No verdict changes. **The 298 listeners of this page are lines of echoes, not counted animals,** and one whale can give two lines. With near lines left out, as a conservative check, still no answer is seen. How many single whales listen stays open. This page keeps the numbers of the first reading, and [both stand side by side here](../../experiments/gulf-mended/README.md).
+
 No tag was needed: a microphone on the sea floor hears every whale around it.
 
 ![Top: the echo lines of several hunting whales before and after another one begins to call. Bottom: four things the listeners could do, each near zero on a scale that ends where every listener would answer](../../experiments/after-a-call/figure.png)

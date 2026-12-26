@@ -1,0 +1,18 @@
+Runs of days at one site, at most 2 days apart, drawn whole
+  course 2017-2018                +0.422  days, widened (+0.302 to +0.584)  runs (+0.358 to +0.579)  RUNS WIDENED x1.96 (+0.296 to +0.730)  gap 1 (+0.233 to +0.674)  gap 3 (+0.290 to +0.726)
+  course 2019-2020                +0.173  days, widened (-0.014 to +0.317)  runs (+0.031 to +0.268)  RUNS WIDENED x1.83 (-0.088 to +0.347)  gap 1 (-0.045 to +0.322)  gap 3 (-0.044 to +0.400)
+  side by side 2019-2020          -0.496  days, widened (-0.666 to -0.131)  runs (-0.596 to -0.269)  RUNS WIDENED x1.67 (-0.663 to -0.118)  gap 1 (-0.662 to -0.138)  gap 3 (-0.671 to -0.228)
+  depth 2017-2018                 +0.227  days, widened (+0.124 to +0.795)  runs (+0.176 to +0.513)  RUNS WIDENED x2.09 (+0.120 to +0.825)  gap 1 (+0.123 to +1.081)  gap 3 (+0.113 to +0.851)
+  depth 2018-2019                 +0.322  days, widened (+0.040 to +0.657)  runs (+0.138 to +0.530)  RUNS WIDENED x1.77 (-0.002 to +0.689)  gap 1 (-0.021 to +0.764)  gap 3 (+0.004 to +0.719)
+  depth 2019-2020                 +0.136  days, widened (-0.294 to +0.838)  runs (-0.158 to +0.635)  RUNS WIDENED x1.86 (-0.412 to +1.066)  gap 1 (-0.353 to +0.936)  gap 3 (-0.770 to +0.786)
+  forecast beside own movement    +0.221  days, widened (+0.114 to +0.329)  runs (+0.120 to +0.305)  RUNS WIDENED x1.40 (+0.079 to +0.339)  gap 1 (+0.080 to +0.337)  gap 3 (+0.077 to +0.354)
+  forecast and older course       +0.107  days, widened (+0.031 to +0.181)  runs (+0.039 to +0.163)  RUNS WIDENED x1.40 (+0.011 to +0.186)  gap 1 (+0.009 to +0.186)  gap 3 (+0.024 to +0.187)
+  DAYS ALIKE course 2017-2018     +0.466  days, widened (+0.095 to +0.870)  runs (+0.175 to +0.865)  RUNS WIDENED x1.40 (+0.058 to +1.024)  gap 1 (+0.094 to +0.954)  gap 3 (+0.060 to +1.029)
+  DAYS ALIKE depth, three seasons +0.308  days, widened (+0.142 to +0.479)  runs (+0.153 to +0.469)  RUNS WIDENED x1.13 (+0.133 to +0.491)  gap 1 (+0.134 to +0.484)  gap 3 (+0.128 to +0.492)
+  DAYS ALIKE forecast beside own  +0.530  days, widened (+0.262 to +0.803)  runs (+0.295 to +0.776)  RUNS WIDENED x1.31 (+0.222 to +0.852)  gap 1 (+0.230 to +0.851)  gap 3 (+0.215 to +0.911)
+  DAYS ALIKE forecast and older   +0.280  days, widened (+0.005 to +0.567)  runs (+0.053 to +0.528)  RUNS WIDENED x1.32 (-0.019 to +0.606)  gap 1 (-0.010 to +0.599)  gap 3 (-0.000 to +0.648)
+Likeness of days at most 2 days apart, 1 = the same value, against days that change places within site and season
+  DAYS ALIKE course 2017-2018      10 pairs of days  -0.104, mixed -0.031 (95% -0.432 to +0.359), p 0.681
+  DAYS ALIKE depth, three seasons  27 pairs of days  -0.147, mixed -0.040 (95% -0.413 to +0.361), p 0.706
+  DAYS ALIKE forecast beside own   16 pairs of days  +0.143, mixed -0.074 (95% -0.527 to +0.402), p 0.171
+  DAYS ALIKE forecast and older    16 pairs of days  -0.009, mixed -0.071 (95% -0.538 to +0.395), p 0.386

@@ -1,0 +1,11 @@
+strength 2.17. 222 other periods from 9.5 to 16 h with a phase from the development season: as strong in 2.7%
+53 visits, each moved by a random part of a tide: as strong in 1.5%
+  without the visit from 2019-10-28, 104 recordings: +22 m (-6 to +51)
+  without the visit from 2018-02-13, 14 recordings: +27 m (-0 to +54)
+  without the visit from 2020-01-13, 11 recordings: +27 m (+0 to +54)
+echoes checked
+  test seasons                         +34 m (+4 to +64) at the foretold phase,  +12 m a quarter later. Any phase: swing below 64 m. 631 recordings, 1767 whales, 93 days
+  development season                   +53 m (+8 to +98) at the foretold phase,  -21 m a quarter later. Any phase: swing below 97 m. 303 recordings, 837 whales, 47 days
+  all four recorders, 0 to 1500 m      +12 m (-31 to +56) at the foretold phase,   +2 m a quarter later. Any phase: swing below 60 m. 199 recordings, 423 whales, 77 days
+  all four recorders, 1500 to 2500 m   +38 m (+3 to +73) at the foretold phase,   -4 m a quarter later. Any phase: swing below 71 m. 385 recordings, 731 whales, 104 days
+  all four recorders, 2500 to 4000 m   +46 m (+17 to +75) at the foretold phase,   +4 m a quarter later. Any phase: swing below 73 m. 668 recordings, 1450 whales, 110 days

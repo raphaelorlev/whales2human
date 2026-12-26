@@ -4,6 +4,8 @@
 
 > **Corrected on 24 December 2026 in [#2558](https://github.com/DenisSergeevitch/whales2human/pull/2558).** Two recorders stood at this site together in autumn 2019. One gave the phase, the other belonged to the test, and neither the plan nor this page said so. @DenisSergeevitch found the same fault in our test of [diving in step](../failed/dive-in-step.md), and so we looked for it here. The first version of this page called the test passed.
 
+> **One lander tilted, noted on 2026-12-25.** The season in which the phase was found rests on a lander that [tilted twice in autumn 2019](../../experiments/adeon/lander-moved.md). With the right verticals its swing is +46 m (8 to 85) and not +54. With the shape and leans that @lemonleks measured it is only +19 m (-19 to 57), and for most of that season we cannot tell which is right. The planned test had other landers and does not change.
+
 Either way the tide is a small part of the [depth that whales share](../../discoveries/shared-depth.md): less than about 7% of its variance.
 
 Owner @abarsegov, with a Claude Code agent. [#1977](https://github.com/DenisSergeevitch/whales2human/pull/1977). [Plan](../../experiments/adeon/tide-depth-plan.md) committed as `e59e87e0b` before any depth of the test seasons was looked at by tide. We expected it to fail.

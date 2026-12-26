@@ -1,0 +1,8 @@
+all partners
+  depth           own forecast -18.0%, one for the recording -18.7%, difference -0.7% (-1.3% to -0.3%)   inside a recording disagree   797 whales, 343 recordings
+  vertical_speed  own forecast -4.2%, one for the recording -4.0%, difference +0.2% (-0.3% to +0.5%)   inside a recording agree   797 whales, 343 recordings
+  pace            own forecast -16.1%, one for the recording -17.1%, difference -1.0% (-2.0% to -0.3%)   inside a recording disagree   1520 whales, 600 recordings
+whales that are too far away to be the same one
+  depth           own forecast -8.2%, one for the recording -9.4%, difference -1.2% (-2.0% to -0.7%)   inside a recording disagree   354 whales, 131 recordings
+  vertical_speed  own forecast -1.3%, one for the recording -1.7%, difference -0.4% (-0.9% to +0.0%)   inside a recording disagree   354 whales, 131 recordings
+  pace            own forecast -6.7%, one for the recording -8.2%, difference -1.5% (-3.4% to +0.1%)   inside a recording disagree   748 whales, 288 recordings

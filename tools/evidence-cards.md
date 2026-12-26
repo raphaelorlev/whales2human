@@ -19,8 +19,8 @@ Use the actual PR number, owner, date, track and relative Markdown report.
 List existing source IDs and explain their exact use. When none apply,
 use an empty list and “No new data or external material.” The validator
 rejects changed findings, missing reasons and unknown or ambiguous IDs.
-For example, SP1 from #336 is a valid heading. Two headings currently
-share S-AZORES-ECHO. Resolve that credit manually before using it.
+For example, SP1 from #336 is a valid heading. If two headings share
+an ID, resolve that credit manually before using it.
 
 Run the first command below with --records PATH for a private draft folder.
 The example runs without arguments. Output includes a review sentence and

@@ -1,0 +1,14 @@
+(1) development coefficient b, 95% date bootstrap counted out in full
+  as planned: 73 hunts, 22 cued, 7 dates, b -0.0249, full count -0.1226 to +0.0281 (1716 combinations), 16.6% of the weight at or above zero
+  14 hunts of plan rule 3 restored: 79 hunts, 23 cued, 7 dates, b -0.0074, full count -0.1009 to +0.0570 (1716 combinations), 38.7% of the weight at or above zero
+  dive starts before the last annotated coda: 53 hunts, 22 cued, 7 dates, b -0.0294, full count -0.1234 to +0.0400 (1715 combinations), 16.1% of the weight at or above zero
+  inside the annotated span: 40 hunts, 22 cued, 7 dates, b -0.0589, full count -0.1600 to -0.0022 (1715 combinations), 2.3% of the weight at or above zero
+  inside the annotated span, 14 hunts restored: 43 hunts, 23 cued, 7 dates, b -0.0503, full count -0.1367 to +0.0036 (1715 combinations), 2.9% of the weight at or above zero
+
+(2) inside the annotated span, 2,000 random draws with seeds 1 to 40
+  lower end -0.1664 to -0.1549, upper end -0.0105 to +0.0036, upper end above zero for 12 of 40 seeds
+
+(3) one tag per date
+  first tag by name, then the span: 24 hunts, 15 cued, 6 dates, b -0.0305, full count -0.2736 to +0.1146 (455 combinations), 34.1% of the weight at or above zero
+  the span, then the first tag by name: 29 hunts, 16 cued, 7 dates, b -0.0303, full count -0.0987 to +0.0356 (1708 combinations), 15.3% of the weight at or above zero
+  every choice of one tag per date inside the span: 24 choices, b -0.0756 to -0.0066, below zero in 24, interval excludes zero in 0

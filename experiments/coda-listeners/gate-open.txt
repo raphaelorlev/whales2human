@@ -1,0 +1,4 @@
+encounter, recordings, codas, by chance, whales, with pulses | codas moved: pairs, pauses, losses | bouts and pairs with a pace
+BLE2018-384  20181129T030618Z  33   68  11  110   42 |  111.7 0.115 0.048 |  19.0  30.3
+BLE2018-384  20190416T140618Z  29   80   3   57   27 |   91.6 0.118 0.066 |  12.4  16.4
+all: 203 pairs, 31 bouts. SD of the moves: pause 0.0242, log pace 0.0174

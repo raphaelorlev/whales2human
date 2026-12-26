@@ -6,11 +6,13 @@
 
 **The click pace is alike on opposite ways too**, +0.31 (+0.17 to +0.45).
 
+> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right verticals the depth on opposite ways is +0.54 (0.32 to 0.78) over all three seasons and not +0.49 (0.26 to 0.74). The planned test had other landers and does not change.
+
 **Withdrawn: "whales on the same way click more alike".** The planned test at this site passed, +0.17 (+0.02 to +0.39), but only because days with few pairs count for more. If every pair counts alike it is +0.04 (-0.05 to +0.28), and the paces of two whales on the same way lie no closer than on opposite ways. [Details below](#the-pace-withdrawn-at-this-site).
 
 **For a listener this narrows the search.** Depth is no sign of contact between whales. No contact is shown.
 
-> **Corrected on 2026-12-23 after review.** @siriusfreak found that the result for the pace hangs on the weight of a day, which the plan had not named. @lwroo showed that the paces are no closer. @GusevV1987 found a fault in our ranges. With [the right range](https://github.com/abarsegov/whales2human/blob/5b403ccf4090797011a107de02b28685d68a4d74/experiments/adeon/range-fix.md) the planned verdicts stay. That correction is [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), not on `main` yet, and the tables in `range-fix/` can be made again only with it. After the review of @DenisSergeevitch on 24 December the depth of certain pairs and the two heavy days were added.
+> **Corrected on 2026-12-23 after review.** @siriusfreak found that the result for the pace hangs on the weight of a day, which the plan had not named. @lwroo showed that the paces are no closer. @GusevV1987 found a fault in our ranges. With [the right range](../experiments/adeon/range-fix.md) the planned verdicts stay. That correction is [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), merged on 25 December, and the tables in `range-fix/` can be made again with it. After the review of @DenisSergeevitch on 24 December the depth of certain pairs and the two heavy days were added.
 
 Owner @abarsegov, with a Claude Code agent. [Plan](../experiments/moves-together/company-plan.md) frozen in d80277311 before pairs were sorted by course in the test seasons. The seasons had been used before for other questions. @siriusfreak [recounted](https://github.com/DenisSergeevitch/whales2human/pull/2158#pullrequestreview-6480936316) the test from our tables.
 

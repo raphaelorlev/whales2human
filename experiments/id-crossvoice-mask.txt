@@ -1,0 +1,51 @@
+exclusive cutoff 20191030 1.8315928109530228 0.08168413569624278 0.03043199378709005
+exclusive cutoff 20191031 2.6968808242364832 0.08168413569624278 0.03043199378709005
+exclusive cutoff 20191102 1.8315928109530228 0.08168413569624278 0.06156363989321889
+exclusive cutoff 20191105 1.8315928109530228 0.24915027851983496 0.03043199378709005
+list sizes (array([2, 3, 4, 5]), array([ 3, 17, 31,  9]))
+method sample date queries correct wrong withheld maskedIssues
+spectrum mandatory 20191030 15 10 5 0 15
+spectrum mandatory 20191031 25 14 11 0 25
+spectrum mandatory 20191102 2 0 2 0 2
+spectrum mandatory 20191105 18 13 5 0 18
+spectrum mandatory all 60 37 23 0 60
+spectrum held 20191030 15 1 0 14 0
+spectrum held 20191031 25 4 4 17 4
+spectrum held 20191102 2 0 0 2 0
+spectrum held 20191105 18 0 0 18 0
+spectrum held all 60 5 4 51 4
+spectrum guard 20191030 15 1 0 14 0
+spectrum guard 20191031 23 4 3 16 3
+spectrum guard 20191102 2 0 0 2 0
+spectrum guard 20191105 18 0 0 18 0
+spectrum guard all 58 5 3 50 3
+level mandatory 20191030 15 7 8 0 15
+level mandatory 20191031 25 15 10 0 25
+level mandatory 20191102 2 1 1 0 2
+level mandatory 20191105 18 3 15 0 18
+level mandatory all 60 26 34 0 60
+level held 20191030 15 0 0 15 0
+level held 20191031 25 0 0 25 0
+level held 20191102 2 0 0 2 0
+level held 20191105 18 0 2 16 2
+level held all 60 0 2 58 2
+level guard 20191030 15 0 0 15 0
+level guard 20191031 23 0 0 23 0
+level guard 20191102 2 0 0 2 0
+level guard 20191105 18 0 2 16 2
+level guard all 58 0 2 56 2
+relative mandatory 20191030 15 7 8 0 15
+relative mandatory 20191031 25 13 12 0 25
+relative mandatory 20191102 2 1 1 0 2
+relative mandatory 20191105 18 5 13 0 18
+relative mandatory all 60 26 34 0 60
+relative held 20191030 15 0 0 15 0
+relative held 20191031 25 0 0 25 0
+relative held 20191102 2 0 1 1 1
+relative held 20191105 18 0 0 18 0
+relative held all 60 0 1 59 1
+relative guard 20191030 15 0 0 15 0
+relative guard 20191031 23 0 0 23 0
+relative guard 20191102 2 0 1 1 1
+relative guard 20191105 18 0 0 18 0
+relative guard all 58 0 1 57 1

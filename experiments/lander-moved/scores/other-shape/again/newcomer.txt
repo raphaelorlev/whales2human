@@ -1,0 +1,7 @@
+2018-2019: 2797 resident-minutes in 431 recordings on 89 station-days, 511 with an arrival on 35 station-days, 20.0% leave in the next minute
+  odds of leaving, newcomer farther than the resident  0.85 (0.65-1.13), 289 cases
+  odds of leaving, newcomer nearer                     0.90 (0.59-1.27), 222 cases
+  odds of leaving, any newcomer                        0.87 (0.69-1.11), 511 cases
+  nearer over farther 1.05 (0.63-1.54), above 1 in 56.3% of draws
+  move in depth in the next minute, any newcomer +2.2 m (-0.2 to +5.1), 425 cases
+  dealt out again, p low / high: farther 0.340 / 0.661, nearer 0.493 / 0.507, any 0.368 / 0.632, depth 0.536 / 0.464

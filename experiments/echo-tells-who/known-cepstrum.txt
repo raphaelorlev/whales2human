@@ -1,0 +1,30 @@
+1707 calls at phr_a_04, phr_b_13, 20 of them echoes in the list, 1687 counted, 3297 pairs up to 60 s apart
+
+1. IS THERE A FINGERPRINT? 53 of 100 calls are steady (asked: 50 or more), and 0.1 of 100 are alike with a call an hour or more away (asked: at most 2). HELD
+2. JUDGED BY THE SPACING of the whale's own pulses, at equal age, pairs up to 20 s apart: 167 with one spacing, 100 with two, in 29 encounters. The fingerprint tells them apart 0.60 (0.50 to 0.72; 0.51 to 0.70) (asked: 0.65 or more, both ranges above .50), evened out 0.61 (0.50 to 0.72; 0.51 to 0.71) (asked: 0.60 or more). With spacings that show a second hump at twice the time, as pulses of a head do, 47 and 22 pairs: 0.59 (0.38 to 0.77; 0.38 to 0.81) (asked: 0.60 or more). NOT HELD
+3. JUDGED BY THE ROW of pulses, at equal age, steady calls: 261 pairs alike, 330 not alike, in 30 encounters. Told apart 0.74 (0.66 to 0.80; 0.68 to 0.80) (asked: 0.65 or more, both ranges above .50), evened out 0.71 (0.62 to 0.78; 0.65 to 0.78) (asked: 0.60 or more). HELD
+4. WHO CALLS NEXT after a pause of 0.6 to 2.5 s? From the same place 64 (57 to 74; 54 to 73) of 100, 105 next calls between steady calls (asked: both lower ends above 50). With the same spacing 81 (67 to 90; 69 to 93) of 100, 42 next calls with two clear spacings (asked: both lower ends above 37). HELD
+
+Without a vote
+   rule 2 without regard to age: 0.64 (0.55 to 0.73; 0.56 to 0.73), and an ear that knows only the time, the younger the more alike: 0.64 (0.54 to 0.70; 0.58 to 0.70). At equal age that ear reaches 0.52
+   rule 2 by an ear that knows only how steady the two calls are: 0.50 (0.40 to 0.59; 0.39 to 0.60)
+   rule 3 by an ear that knows only how steady the two rows are: 0.59 (0.49 to 0.66; 0.51 to 0.66)
+   rule 2 by an ear that knows only the loudness, the nearer the more alike: 0.53 (0.44 to 0.62; 0.44 to 0.62). The fingerprint less that: 0.07 (-0.08 to 0.24; -0.07 to 0.21)
+   rule 2 by the row of pulses, which holds the spacing itself: 0.88 (0.82 to 0.93; 0.81 to 0.93)
+   pairs alike: one spacing in 61 of 83, 73 (61 to 82; 63 to 84) of 100
+   pairs between: one spacing in 40 of 57, 70 (46 to 85; 54 to 85) of 100
+   pairs not alike: one spacing in 66 of 127, 52 (37 to 62; 41 to 64) of 100
+   by chance, two calls of one encounter more than five minutes apart: one spacing in 16 of 100, 17644 pairs
+
+Next call after a pause of    steady pairs   alike   not alike  |  clear pairs   one spacing
+    0.3 to 0.6 s                     1          0%      100%     |        1            0%
+    0.6 to 1.5 s                    39         72%       13%     |       10           60%
+    1.5 to 2.5 s                    66         59%       21%     |       32           88%
+    2.5 to   5 s                    90         54%       32%     |       36           67%
+      5 to  10 s                    83         33%       54%     |       38           47%
+     10 to  20 s                    81         28%       60%     |       46           39%
+     20 to  60 s                    80         12%       78%     |       41           44%
+
+Recorder        calls  steady  clear spacing   pairs with one, two spacings   told apart
+   phr_a_04       721    67%      36%              86   39                0.66
+   phr_b_13       966    42%      41%              81   61                0.58
