@@ -1,0 +1,9 @@
+# Can absolute similarity suppress outside assignments?
+
+Freeze the [120-second triples](id-bandcopy-sound.md) at [the prior-only comparison](id-bandcopy-sound.md). All 235 readable cases remain. #3137 whose.py, clock.py and after.py compare alternatives with a represented reference. The prior fixed panel forced every measurable choice. The archived near.csv includes both vectors needed for two absolute similarities, unlike a table of differences alone. This is a retrospective test motivated by observed forced errors on this panel.
+
+For each alternative use the original shifted row correlation divided by .28 plus tone cosine divided by .08. Primary confidence is the larger similarity. Compare only with the absolute difference of the two similarities. Apply both gates to the frozen checked decisions (switch below −1.5) and report the same retained cases with pure sound decisions as a diagnostic of disagreement with the best match.
+
+For each calendar date pool outside examples on other dates only. Exclude entire training encounters sharing any listed minute file or field encounter with test encounters. Check file and field separation and identify missing field metadata. Set the threshold to order statistic ceil(.9 n) of ascending outside confidence, requiring strict exceedance. This caps empirical training acceptance at 10% even with ties. Abstain if no outside training rows. No interpolation, tuning, balancing or replacement of missing audio. Never train on unresolved labels.
+
+Require both at most 10% outside acceptance and at least 75% correct over all represented queries including holds in the denominator. Report accepted, correct, wrong, held and unresolved outputs, day folds, calibration support and sensitivity omitting each date from both testing and calibration. This cross-validation can use future dates. Shared reference calls and the small number of outside dates prevent independent trial or deployment claims.

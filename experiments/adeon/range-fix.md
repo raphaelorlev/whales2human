@@ -66,6 +66,6 @@ We ran their programs on the corrected tables, with the check of the checksum ta
 | [Weight of single days](../../discoveries/shared-course-leverage.md): opposite sides, every day alike | -0.214 (-0.344 to -0.069) | -0.296 (-0.453 to -0.136) |
 | all pairs, every day alike | +0.064 (-0.108 to 0.222) | +0.086 (-0.138 to 0.273) |
 
-[#1954](https://github.com/DenisSergeevitch/whales2human/pull/1954), still open, uses the distances directly and moves more. @AndreyBobrov ran it on the corrected tables: near neighbours -0.036 m/s (-0.133 to +0.036) as published, -0.002 (-0.103 to +0.078) now. Their reading stays, not shown.
+[#1954](https://github.com/DenisSergeevitch/whales2human/pull/1954) uses the distances directly and moves more. @AndreyBobrov ran it on the corrected tables: near neighbours -0.036 m/s (-0.133 to +0.036) as published, -0.002 (-0.103 to +0.078) now. Their reading stays, not shown.
 
 Outputs: [ours](corrected/outputs.txt), [theirs](corrected/others.txt).

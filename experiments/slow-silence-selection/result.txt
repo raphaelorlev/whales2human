@@ -1,0 +1,33 @@
+2022 3654 files, 361 with bouts, {'edge': 102, 'exact90': 0, 'with rows': 271, 'spacing': 27, 'empty': 39}
+591 cases, 556 rows, 251 files, 103 days, 30 weeks
+all 591 active before/after 1933 1832 with activity after 401 change -0.014241
+below 30 23 active before/after 13 66 with activity after 23 change 0.192029
+2024 2695 files, 254 with bouts, {'edge': 82, 'exact90': 0, 'with rows': 178, 'spacing': 14, 'empty': 24}
+456 cases, 421 rows, 166 files, 65 days, 24 weeks
+all 456 active before/after 1466 1442 with activity after 303 change -0.004386
+below 30 14 active before/after 11 67 with activity after 14 change 0.333333
+1047 cases, 977 rows, 417 files, 168 days, 54 weeks
+all 1047 active before/after 3399 3274 with activity after 704 change -0.009949
+below 30 37 active before/after 24 133 with activity after 37 change 0.245495
+p=0.00 planted/local drops/joint drops [0 0 0] unsupported [0 0 0 0]
+local 33 [2.36,4.60] -> 33 [2.36,4.60] lost/gained 0 0 loss 0.00 [0.00,0.00] pp
+joint 33 [2.36,4.60] -> 33 [2.36,4.60] lost/gained 0 0 loss 0.00 [0.00,0.00] pp
+p=0.05 planted/local drops/joint drops [52503  1874  1942] unsupported [0 0 0 0]
+local 334 [30.55,36.38] -> 329 [30.06,35.87] lost/gained 5 0 loss 0.50 [0.06,0.94] pp
+joint 333 [30.45,36.28] -> 327 [29.86,35.67] lost/gained 6 0 loss 0.60 [0.12,1.08] pp
+p=0.10 planted/local drops/joint drops [105729   3685   3847] unsupported [0 0 0 0]
+local 905 [88.52,92.17] -> 897 [87.66,91.43] lost/gained 9 1 loss 0.80 [0.18,1.42] pp
+joint 905 [88.52,92.17] -> 897 [87.66,91.43] lost/gained 9 1 loss 0.80 [0.18,1.42] pp
+Omit week 2849
+966 cases, 901 rows, 391 files, 162 days, 53 weeks
+all 966 active before/after 3164 3025 with activity after 644 change -0.011991
+below 30 36 active before/after 24 130 with activity after 36 change 0.24537
+p=0.00 planted/local drops/joint drops [0 0 0] unsupported [0 0 0 0]
+local 47 [3.55,6.19] -> 47 [3.55,6.19] lost/gained 0 0 loss 0.00 [0.00,0.00] pp
+joint 47 [3.55,6.19] -> 47 [3.55,6.19] lost/gained 0 0 loss 0.00 [0.00,0.00] pp
+p=0.05 planted/local drops/joint drops [48300  1812  1869] unsupported [0 0 0 0]
+local 314 [28.60,34.34] -> 314 [28.60,34.34] lost/gained 2 2 loss 0.00 [-0.39,0.39] pp
+joint 312 [28.40,34.14] -> 311 [28.31,34.04] lost/gained 3 2 loss 0.10 [-0.34,0.54] pp
+p=0.10 planted/local drops/joint drops [97344  3633  3780] unsupported [0 0 0 0]
+local 868 [84.56,88.76] -> 867 [84.45,88.66] lost/gained 2 1 loss 0.10 [-0.24,0.44] pp
+joint 866 [84.35,88.57] -> 863 [84.03,88.29] lost/gained 4 1 loss 0.30 [-0.14,0.74] pp

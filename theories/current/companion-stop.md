@@ -118,6 +118,7 @@ Everything here was [chosen after the score](../../experiments/companion-stop/ch
 Seven of the 12 stops in the middle row occurred on the shortest eligible dive at that age.
 The 12 stops span 11 listener dives. [Drawing once per dive](../../experiments/companion-stop/review.md#which-stops-share-a-dive)
 gives 2.69 by chance (exact p = .00610), against 2.9 (.010) when treating stops independently.
+*Added 2026-12-26:* that draw still treats two dives of one day as separate. If they may depend on each other in any way, p can be as large as .0269 ([bound](../../experiments/hunt-dependence/plan.md)).
 Across all bands it is 13 of 40 stops on 38 dives, against 10.03 (.18048).
 No single date carries the row, and borders anywhere from 1 to 5 and from 10 to 20 minutes leave 2 to 6 minutes.
 The companion's own dive was of its usual length.
@@ -144,7 +145,8 @@ is nothing to cut, and after 15 minutes the gap is too wide. Whether it goes by 
 See the [movement and hunting guide](listener-summary.md#what-would-settle-it).
 
 New paired tags on one measured clock. Score each listener against its own other dives at the same minute, not against moved clocks.
-Name dives begun 3 to 15 minutes apart in advance and keep the others as the control. The original planning estimate of 10 to 35 new dates used the unrestricted shuffle. Recalculate it for schedules that fit before collecting a new sample.
+With its starts held fixed, compare whole schedules that fit. On 2002-09-11, 8.6 of the 9.1 minutes came from dives too long for the time before its next start ([check](../../experiments/hunt-reference/README.md)).
+Name dives begun 3 to 15 minutes apart in advance and keep the others as the control. The original planning estimate of 10 to 35 new dates used the unrestricted shuffle. With [schedules that fit](../../experiments/hunt-design/README.md), the rule set before the runs recommends no count of usable dates for a 2.6-minute shift. Ten fall short and 35 do not reliably reach 80%.
 More tests on these ten dates will not help.
 
 Data: [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), Marques and colleagues, no licence stated, read for local

@@ -24,6 +24,8 @@ By the plan this is **not confirmed**. It is no proof of the opposite either: th
 
 ## What stays open
 
+*Added on 26 December 2026:* where the newcomer **swims** [is foretold by the hunters](../../discoveries/newcomer-course.md), in a planned test on 120 newcomers. The depth of its stop remains open.
+
 Whether the shared depth can be used ahead of time. It needs long recordings without a pause at a place where whales can be ranged, or tags on several whales of one group.
 
 [Commands](../../experiments/README.md#the-stop-of-a-newcomer) · Outputs: [first seasons](../../experiments/newcomer-depth/development.txt), [test](../../experiments/newcomer-depth/test.txt), [power](../../experiments/newcomer-depth/power.txt), [after the score](../../experiments/newcomer-depth/after.txt) · [Source](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive)

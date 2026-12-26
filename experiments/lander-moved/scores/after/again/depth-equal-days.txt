@@ -1,0 +1,17 @@
+Real pairs less strangers at the same range, every day alike, depths repaired
+  PRIMARY all three seasons                    6764 minutes  91 days  +0.308 (+0.151 to +0.466)
+    without 10 Sept 2018 and 15 June 2020      5682 minutes  89 days  +0.299 (+0.140 to +0.459)
+    2017-2018                                  1690 minutes  24 days  +0.431 (+0.240 to +0.643)
+    2018-2019                                  3310 minutes  41 days  +0.466 (+0.237 to +0.707)
+    2019-2020                                  1764 minutes  26 days  -0.055 (-0.365 to +0.272)
+    days with 10 pair-minutes or more          6611 minutes  46 days  +0.295 (+0.137 to +0.469)
+    Blake Escarpment alone                     6670 minutes  74 days  +0.305 (+0.145 to +0.476)
+Beside it
+    real, every day alike                      6764 minutes  91 days  +0.458 (+0.315 to +0.604)
+    strangers, every day alike                 6764 minutes  91 days  +0.150 (+0.091 to +0.218)
+    every pair-minute alike                    6764 minutes  91 days  +0.245 (+0.119 to +0.397)
+      2017-2018                                1690 minutes  24 days  +0.222 (+0.155 to +0.561)
+      2018-2019                                3310 minutes  41 days  +0.322 (+0.122 to +0.561)
+      2019-2020                                1764 minutes  26 days  +0.121 (-0.141 to +0.518)
+  days above 0: 64 of 91, middle day +0.206
+    primary, tables as published               6764 minutes  91 days  +0.332 (+0.174 to +0.491)

@@ -1,0 +1,17 @@
+THE TEST: 227 whales, 49 days
+  same time, same direction              +0.581 (+0.492 to +0.666), widened +0.477 to +0.681
+  same time, same line                   +0.235 (+0.146 to +0.324), widened +0.131 to +0.339
+  3 days apart or more, same line        +0.006 (-0.054 to +0.081), widened -0.064 to +0.094
+  3 days apart or more, same direction   -0.011 (-0.099 to +0.133), widened -0.114 to +0.157
+  whales that follow a line would share +0.36. VERDICT: A LINE OF THE PLACE IS RULED OUT
+no vote:
+2017-2018 103 whales, 18 days
+  same time, same direction              +0.556 (+0.369 to +0.677), widened +0.295 to +0.725
+  same time, same line                   +0.254 (+0.160 to +0.360), widened +0.122 to +0.402
+  3 days apart or more, same line        +0.057 (-0.093 to +0.230), widened -0.153 to +0.299
+  3 days apart or more, same direction   +0.037 (-0.139 to +0.266), widened -0.209 to +0.358
+2019-2020 95 whales, 18 days
+  same time, same direction              +0.574 (+0.449 to +0.692), widened +0.397 to +0.742
+  same time, same line                   +0.201 (+0.060 to +0.348), widened +0.000 to +0.410
+  3 days apart or more, same line        -0.018 (-0.083 to +0.059), widened -0.110 to +0.091
+  3 days apart or more, same direction   -0.029 (-0.126 to +0.154), widened -0.166 to +0.230

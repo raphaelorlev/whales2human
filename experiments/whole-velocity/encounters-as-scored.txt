@@ -1,0 +1,46 @@
+THE TEST, away from the recorder
+  days, as planned                                      43 units, heaviest 29%, worth 6.5: +0.79 (+0.30 to +1.01), widened +0.01 to +1.15
+  days, as planned       without days of other animals  37 units, heaviest 30%, worth 6.3: +0.77 (+0.27 to +1.00), widened +0.01 to +1.12
+  days, as planned       whole velocity                 43 units, heaviest 30%, worth 6.5: +0.47 (+0.28 to +0.71), widened +0.18 to +0.84
+  breaks over 3 hours                                   43 units, heaviest 39%, worth 5.5: +0.79 (+0.36 to +0.98), widened +0.14 to +1.08
+  breaks over 3 hours    without days of other animals  36 units, heaviest 39%, worth 5.4: +0.77 (+0.32 to +0.98), widened +0.10 to +1.09
+  breaks over 3 hours    whole velocity                 43 units, heaviest 38%, worth 5.5: +0.47 (+0.30 to +0.56), widened +0.22 to +0.60
+  breaks over 6 hours                                   41 units, heaviest 43%, worth 4.7: +0.79 (+0.29 to +1.00), widened +0.07 to +1.09
+  breaks over 6 hours    without days of other animals  34 units, heaviest 44%, worth 4.5: +0.77 (+0.26 to +0.98), widened -0.05 to +1.11
+  breaks over 6 hours    whole velocity                 41 units, heaviest 45%, worth 4.4: +0.47 (+0.34 to +0.56), widened +0.29 to +0.60
+  breaks over 12 hours                                  39 units, heaviest 43%, worth 4.7: +0.79 (+0.29 to +0.99), widened +0.04 to +1.10
+  breaks over 12 hours   without days of other animals  33 units, heaviest 44%, worth 4.5: +0.77 (+0.25 to +0.99), widened -0.02 to +1.10
+  breaks over 12 hours   whole velocity                 39 units, heaviest 45%, worth 4.4: +0.47 (+0.35 to +0.57), widened +0.29 to +0.62
+  breaks over 24 hours                                  37 units, heaviest 51%, worth 3.5: +0.79 (+0.20 to +1.01), widened -0.09 to +1.12
+  breaks over 24 hours   without days of other animals  32 units, heaviest 52%, worth 3.4: +0.77 (+0.14 to +1.00), widened -0.20 to +1.12
+  breaks over 24 hours   whole velocity                 37 units, heaviest 51%, worth 3.5: +0.47 (+0.32 to +0.55), widened +0.24 to +0.60
+  breaks over 48 hours                                  34 units, heaviest 51%, worth 3.4: +0.79 (+0.20 to +1.01), widened -0.12 to +1.14
+  breaks over 48 hours   without days of other animals  29 units, heaviest 52%, worth 3.3: +0.77 (+0.15 to +1.00), widened -0.25 to +1.15
+  breaks over 48 hours   whole velocity                 34 units, heaviest 51%, worth 3.5: +0.47 (+0.34 to +0.52), widened +0.26 to +0.56
+  runs of dates                                         32 units, heaviest 51%, worth 3.3: +0.79 (+0.22 to +1.02), widened -0.23 to +1.21
+                         without the heaviest run       ble20180909, ble20180910, ble20180911: +0.43 (+0.16 to +0.66), widened -0.01 to +0.81
+  runs of dates          without days of other animals  27 units, heaviest 52%, worth 3.3: +0.77 (+0.17 to +1.01), widened -0.32 to +1.21
+  runs of dates          whole velocity                 32 units, heaviest 51%, worth 3.4: +0.47 (+0.35 to +0.51), widened +0.27 to +0.55
+all seasons, no test, away from the recorder
+  days, as planned                                      71 units, heaviest 18%, worth 13.6: +0.72 (+0.40 to +0.93), widened +0.30 to +1.00
+  days, as planned       without days of other animals  56 units, heaviest 20%, worth 11.9: +0.75 (+0.41 to +0.96), widened +0.29 to +1.03
+  days, as planned       whole velocity                 71 units, heaviest 19%, worth 13.3: +0.45 (+0.30 to +0.62), widened +0.26 to +0.67
+  breaks over 3 hours                                   70 units, heaviest 24%, worth 11.7: +0.72 (+0.42 to +0.92), widened +0.34 to +0.97
+  breaks over 3 hours    without days of other animals  54 units, heaviest 26%, worth 10.2: +0.75 (+0.42 to +0.95), widened +0.32 to +1.02
+  breaks over 3 hours    whole velocity                 70 units, heaviest 25%, worth 11.4: +0.45 (+0.32 to +0.53), widened +0.29 to +0.56
+  breaks over 6 hours                                   64 units, heaviest 27%, worth 10.1: +0.72 (+0.38 to +0.93), widened +0.26 to +1.00
+  breaks over 6 hours    without days of other animals  50 units, heaviest 29%, worth 8.8: +0.75 (+0.38 to +0.96), widened +0.25 to +1.03
+  breaks over 6 hours    whole velocity                 64 units, heaviest 29%, worth 9.2: +0.45 (+0.34 to +0.53), widened +0.30 to +0.56
+  breaks over 12 hours                                  62 units, heaviest 27%, worth 10.1: +0.72 (+0.39 to +0.93), widened +0.27 to +1.00
+  breaks over 12 hours   without days of other animals  49 units, heaviest 29%, worth 8.8: +0.75 (+0.38 to +0.96), widened +0.24 to +1.03
+  breaks over 12 hours   whole velocity                 62 units, heaviest 29%, worth 9.2: +0.45 (+0.34 to +0.53), widened +0.30 to +0.56
+  breaks over 24 hours                                  58 units, heaviest 32%, worth 7.5: +0.72 (+0.38 to +0.94), widened +0.25 to +1.01
+  breaks over 24 hours   without days of other animals  47 units, heaviest 34%, worth 6.5: +0.75 (+0.37 to +0.94), widened +0.23 to +1.02
+  breaks over 24 hours   whole velocity                 58 units, heaviest 33%, worth 7.4: +0.45 (+0.35 to +0.51), widened +0.31 to +0.53
+  breaks over 48 hours                                  51 units, heaviest 32%, worth 6.4: +0.72 (+0.33 to +0.93), widened +0.17 to +1.01
+  breaks over 48 hours   without days of other animals  40 units, heaviest 34%, worth 5.5: +0.75 (+0.32 to +0.96), widened +0.10 to +1.06
+  breaks over 48 hours   whole velocity                 51 units, heaviest 33%, worth 6.5: +0.45 (+0.35 to +0.50), widened +0.31 to +0.52
+  runs of dates                                         49 units, heaviest 32%, worth 6.3: +0.72 (+0.34 to +0.93), widened +0.15 to +1.04
+                         without the heaviest run       ble20180909, ble20180910, ble20180911: +0.54 (+0.28 to +0.71), widened +0.16 to +0.78
+  runs of dates          without days of other animals  38 units, heaviest 34%, worth 5.5: +0.75 (+0.33 to +0.96), widened +0.13 to +1.06
+  runs of dates          whole velocity                 49 units, heaviest 33%, worth 6.4: +0.45 (+0.35 to +0.50), widened +0.30 to +0.52

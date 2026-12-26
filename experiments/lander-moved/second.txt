@@ -1,0 +1,12 @@
+Vertical of AMAR384 by the places that AMAR705 gives. Leans in degrees from the published vertical, as in verticals.txt
+28 October to 4 November: lean x -5.4, y +1.8 (+- 0.2, 0.2) from 178 whales, 1.1 degrees from the vertical we have used from 28 October on
+   the vertical used so far   135 whales within 4 km, half of them within   12 m, more than 100 m apart   4%
+   fitted to these whales     132 whales within 4 km, half of them within   14 m, more than 100 m apart   2%
+from 5 November: lean x -6.6, y +9.6 (+- 0.7, 0.6) from 36 whales, 7.8 degrees from the vertical we have used from 28 October on
+   the vertical used so far     7 whales within 4 km, half of them within   84 m, more than 100 m apart  43%
+   fitted to these whales      17 whales within 4 km, half of them within   13 m, more than 100 m apart   0%
+   fitted on 5 November, lean x -7.4, y +8.8, judged on the others    6 whales within 4 km, half of them within   11 m, more than 100 m apart   0%
+   fitted on the days after it, lean x -5.6, y +10.7, judged on the others   11 whales within 4 km, half of them within   22 m, more than 100 m apart   0%
+With 900 m of water over AMAR705, as listed at NOAA, in place of 868. A look, not used
+from 5 November: lean x -6.6, y +9.5 from 31 whales, 0.0 degrees from the vertical above
+   fitted to these whales      17 whales within 4 km, half of them within   30 m, more than 100 m apart   6%

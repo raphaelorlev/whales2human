@@ -1,0 +1,12 @@
+savannah-wilmington: 83 pairs 12 to 90 degrees apart, 58 recordings, 20 days, 18 encounters, middle error of a drift 0.14 degrees a minute
+  turns of 0.00: likeness +0.01 (-1.54 to +1.56), upper end of its interval in the middle +1.70
+  turns of 0.05: likeness +0.03 (-1.50 to +1.61), upper end of its interval in the middle +1.49
+  turns of 0.10: likeness +0.04 (-1.46 to +1.57), upper end of its interval in the middle +1.56
+  turns of 0.15: likeness +0.17 (-1.29 to +1.58), upper end of its interval in the middle +1.70
+  turns of 0.20: likeness +0.31 (-1.09 to +1.79), upper end of its interval in the middle +1.81
+  turns of 0.25: likeness +0.47 (-1.01 to +1.91), upper end of its interval in the middle +1.94
+  turns of 0.30: likeness +0.69 (-0.75 to +2.20), upper end of its interval in the middle +2.21
+  turns of 0.40: likeness +1.19 (-0.35 to +2.62), upper end of its interval in the middle +2.66
+  turns of 0.50: likeness +1.56 (+0.19 to +3.00), upper end of its interval in the middle +3.04
+  turns of 0.60: likeness +1.95 (+0.37 to +3.31), upper end of its interval in the middle +3.38
+  turns of 0.80: likeness +2.78 (+1.33 to +4.20), upper end of its interval in the middle +4.13

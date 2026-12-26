@@ -1,0 +1,12 @@
+THE TEST: part of the common velocity that comes by speed  +0.09 (-0.00 to +0.15), widened -0.03 to +0.16, 419 windows, 216 whales, 44 days worth 12.5
+  the water carries them: +0.23, a chosen direction: +0.03
+  VERDICT: WATER ALONE IS RULED OUT · direction alone may be enough
+no vote:
+  beside the usual speed of the day                        +0.03 (-0.02 to +0.06), widened -0.03 to +0.07, 419 windows, 216 whales, 44 days worth 12.5
+  velocities good to 0.25 m/s                              +0.06 (-0.05 to +0.14), widened -0.08 to +0.18, 232 windows, 138 whales, 35 days worth 13.1
+  velocities good to 0.45 m/s                              +0.08 (-0.02 to +0.13), widened -0.05 to +0.15, 595 windows, 310 whales, 46 days worth 12.0
+  velocities good to 0.6 m/s                               +0.08 (-0.03 to +0.15), widened -0.08 to +0.18, 799 windows, 432 whales, 53 days worth 11.9
+  without the heaviest day (20% of the weight)             +0.10 (-0.02 to +0.17), widened -0.05 to +0.19, 326 windows, 177 whales, 43 days worth 16.0
+  2017-2018                                                +0.06 (-0.04 to +0.12), widened -0.11 to +0.15, 220 windows, 100 whales, 17 days worth 4.7
+  2019-2020                                                +0.03 (-0.14 to +0.12), widened -0.23 to +0.17, 161 windows, 92 whales, 17 days worth 8.3
+  all seasons together, no test                            +0.10 (+0.04 to +0.15), widened +0.02 to +0.16, 809 windows, 450 whales, 66 days worth 24.7

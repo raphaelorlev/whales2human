@@ -1,0 +1,11 @@
+686 pair-minutes, 59 recordings, 26 station-days. Horizontal distance 25/50/75% [ 596. 1190. 1912.] m, depth difference 120 m
+  all                    -0.467  95% [-0.593, -0.196]  686 rows, 26 station-days, 15 negative, largest ble20200615 29%
+  closer than 600 m      -0.378  95% [-0.588, +0.254]  174 rows, 15 station-days, 7 negative, largest ble20200317 52%
+  600-1500 m             -0.401  95% [-0.631, -0.087]  258 rows, 22 station-days, 12 negative, largest ble20200615 43%
+  beyond 1500 m          -0.607  95% [-0.745, -0.331]  254 rows, 12 station-days, 10 negative, largest ble20200706 39%
+  ble                    -0.486  95% [-0.618, -0.240]  652 rows, 18 station-days, 14 negative, largest ble20200615 31%
+  chb                    too few days
+  sav                    -0.107  95% [-0.146, +0.996]  26 rows, 4 station-days, 1 negative, largest sav20200817 86%
+  wil                    +0.971  95% [+nan, +nan]  5 rows, 3 station-days, 0 negative, largest wil20200511 100%
+  without largest day    -0.418  95% [-0.599, -0.117]  537 rows, 25 station-days, 14 negative, largest ble20200706 27%
+  random courses -0.003 sd 0.141, one-sided p 0.0020

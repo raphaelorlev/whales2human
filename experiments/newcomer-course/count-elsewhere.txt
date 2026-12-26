@@ -1,0 +1,4 @@
+the test                     4451 recordings, 154 newcomers in 67 encounters {'aeon2': 4, 'aeon2-ecs': 11, 'aeon4': 35, 'aeon4-job': 25, 'aeon5-wib': 8, 'chb': 1, 'hat': 16, 'jax': 5, 'vac': 49}
+Gulf of Maine                2269 recordings, 83 newcomers in 30 encounters {'aeon2': 4, 'aeon2-ecs': 11, 'aeon4': 35, 'aeon4-job': 25, 'aeon5-wib': 8}
+four places further south    2182 recordings, 71 newcomers in 37 encounters {'chb': 1, 'hat': 16, 'jax': 5, 'vac': 49}
+no vote: Northeast Channel   4159 recordings, 229 newcomers in 47 encounters {'aeon1': 77, 'aeon1-nec': 148, 'aeon2-ecs': 4}

@@ -1,0 +1,2 @@
+entrance: 354 pairs, minutes heard together 10% 3.0, 25% 3.0, 50% 3.0, 75% 4.0, 90% 5.0
+inside the Gulf: 472 pairs, minutes heard together 10% 2.0, 25% 2.5, 50% 3.0, 75% 4.0, 90% 5.0

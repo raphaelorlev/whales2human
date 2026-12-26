@@ -1,0 +1,50 @@
+THE TEST: 16 of 120 newcomers left out, on ble20200315, ble20200317, ble20200503, sav20190417, sav20190611
+1. the common way, all newcomers
+  days, as planned       19 units, heaviest 30%, worth 6.0: slope +0.78 (+0.67 to +0.94), widened +0.62 to +1.02, p 0.0001 (one turn for each 1.5 hours)
+  breaks over 12 hours   18 units, heaviest 43%, worth 4.5: slope +0.78 (+0.61 to +0.95), widened +0.51 to +1.04, p 0.0001 (one turn for each unit)
+  breaks over 24 hours   17 units, heaviest 53%, worth 3.3: slope +0.78 (+0.68 to +0.99), widened +0.61 to +1.12, p 0.0001 (one turn for each unit)
+  breaks over 48 hours   16 units, heaviest 53%, worth 3.2: slope +0.78 (+0.67 to +1.02), widened +0.59 to +1.18, p 0.0001 (one turn for each unit)
+  runs of dates          15 units, heaviest 53%, worth 3.1: slope +0.78 (+0.67 to +0.96), widened +0.58 to +1.09, p 0.0001 (one turn for each unit)
+2. hunters 200 m deeper and more
+  days, as planned       13 units, heaviest 37%, worth 4.6: slope +0.83 (+0.72 to +1.09), widened +0.63 to +1.28, p 0.0001 (one turn for each 1.5 hours)
+  breaks over 12 hours   13 units, heaviest 54%, worth 3.2: slope +0.83 (+0.70 to +1.12), widened +0.61 to +1.31, p 0.0001 (one turn for each unit)
+  breaks over 24 hours   12 units, heaviest 62%, worth 2.5: slope +0.83 (+0.71 to +1.19), widened +0.62 to +1.48, p 0.0001 (one turn for each unit)
+  breaks over 48 hours   12 units, heaviest 62%, worth 2.5: slope +0.83 (+0.71 to +1.19), widened +0.62 to +1.48, p 0.0001 (one turn for each unit)
+  runs of dates          11 units, heaviest 62%, worth 2.4: slope +0.83 (+0.66 to +1.22), widened +0.49 to +1.60, p 0.0002 (one turn for each unit)
+3. towards the hunters, middle. The plan asks for a widened end below +0.30
+  days, as planned       19 units, heaviest 25%, worth 7.8: towards the hunters -0.05 m/s (-0.24 to +0.11), widened -0.32 to +0.18
+  breaks over 12 hours   18 units, heaviest 31%, worth 6.9: towards the hunters -0.05 m/s (-0.22 to +0.10), widened -0.31 to +0.17
+  breaks over 24 hours   17 units, heaviest 45%, worth 4.3: towards the hunters -0.05 m/s (-0.20 to +0.13), widened -0.28 to +0.23
+  breaks over 48 hours   16 units, heaviest 45%, worth 4.2: towards the hunters -0.05 m/s (-0.23 to +0.11), widened -0.36 to +0.23
+  runs of dates          15 units, heaviest 45%, worth 4.1: towards the hunters -0.05 m/s (-0.24 to +0.15), widened -0.36 to +0.27
+3. towards the hunters, nearest. The plan asks for a widened end below +0.30
+  days, as planned       19 units, heaviest 26%, worth 7.5: towards the hunters -0.05 m/s (-0.27 to +0.12), widened -0.37 to +0.20
+  breaks over 12 hours   18 units, heaviest 32%, worth 6.6: towards the hunters -0.05 m/s (-0.24 to +0.07), widened -0.34 to +0.13
+  breaks over 24 hours   17 units, heaviest 45%, worth 4.2: towards the hunters -0.05 m/s (-0.20 to +0.07), widened -0.29 to +0.14
+  breaks over 48 hours   16 units, heaviest 45%, worth 4.2: towards the hunters -0.05 m/s (-0.23 to +0.06), widened -0.36 to +0.14
+  runs of dates          15 units, heaviest 45%, worth 4.1: towards the hunters -0.05 m/s (-0.24 to +0.08), widened -0.36 to +0.17
+all seasons, no test: 20 of 211 newcomers left out, on ble20190406, ble20200315, ble20200317, ble20200503, sav20190417, sav20190611
+1. the common way, all newcomers
+  days, as planned       39 units, heaviest 15%, worth 13.5: slope +0.71 (+0.57 to +0.83), widened +0.53 to +0.87, p 0.0001 (one turn for each 1.5 hours)
+  breaks over 12 hours   34 units, heaviest 22%, worth 10.9: slope +0.71 (+0.56 to +0.84), widened +0.51 to +0.89, p 0.0001 (one turn for each unit)
+  breaks over 24 hours   31 units, heaviest 27%, worth 7.2: slope +0.71 (+0.56 to +0.84), widened +0.50 to +0.89, p 0.0001 (one turn for each unit)
+  breaks over 48 hours   28 units, heaviest 27%, worth 6.3: slope +0.71 (+0.53 to +0.84), widened +0.46 to +0.88, p 0.0001 (one turn for each unit)
+  runs of dates          27 units, heaviest 27%, worth 6.1: slope +0.71 (+0.52 to +0.84), widened +0.42 to +0.90, p 0.0001 (one turn for each unit)
+2. hunters 200 m deeper and more
+  days, as planned       28 units, heaviest 19%, worth 10.7: slope +0.72 (+0.57 to +0.87), widened +0.51 to +0.93, p 0.0001 (one turn for each 1.5 hours)
+  breaks over 12 hours   24 units, heaviest 28%, worth 8.3: slope +0.72 (+0.54 to +0.87), widened +0.48 to +0.92, p 0.0001 (one turn for each unit)
+  breaks over 24 hours   22 units, heaviest 32%, worth 5.8: slope +0.72 (+0.55 to +0.89), widened +0.48 to +0.97, p 0.0001 (one turn for each unit)
+  breaks over 48 hours   21 units, heaviest 32%, worth 5.4: slope +0.72 (+0.54 to +0.88), widened +0.47 to +0.95, p 0.0001 (one turn for each unit)
+  runs of dates          20 units, heaviest 32%, worth 5.3: slope +0.72 (+0.52 to +0.90), widened +0.42 to +0.99, p 0.0001 (one turn for each unit)
+3. towards the hunters, middle. The plan asks for a widened end below +0.30
+  days, as planned       39 units, heaviest 13%, worth 18.5: towards the hunters -0.04 m/s (-0.15 to +0.07), widened -0.18 to +0.10
+  breaks over 12 hours   34 units, heaviest 16%, worth 16.1: towards the hunters -0.04 m/s (-0.15 to +0.06), widened -0.18 to +0.10
+  breaks over 24 hours   31 units, heaviest 23%, worth 10.5: towards the hunters -0.04 m/s (-0.14 to +0.08), widened -0.17 to +0.12
+  breaks over 48 hours   28 units, heaviest 23%, worth 8.5: towards the hunters -0.04 m/s (-0.14 to +0.08), widened -0.17 to +0.11
+  runs of dates          27 units, heaviest 23%, worth 8.4: towards the hunters -0.04 m/s (-0.14 to +0.08), widened -0.18 to +0.12
+3. towards the hunters, nearest. The plan asks for a widened end below +0.30
+  days, as planned       39 units, heaviest 14%, worth 17.7: towards the hunters -0.03 m/s (-0.16 to +0.10), widened -0.19 to +0.13
+  breaks over 12 hours   34 units, heaviest 17%, worth 15.3: towards the hunters -0.03 m/s (-0.14 to +0.08), widened -0.18 to +0.11
+  breaks over 24 hours   31 units, heaviest 24%, worth 10.1: towards the hunters -0.03 m/s (-0.12 to +0.08), widened -0.15 to +0.11
+  breaks over 48 hours   28 units, heaviest 24%, worth 8.4: towards the hunters -0.03 m/s (-0.12 to +0.08), widened -0.15 to +0.11
+  runs of dates          27 units, heaviest 24%, worth 8.2: towards the hunters -0.03 m/s (-0.12 to +0.08), widened -0.16 to +0.12

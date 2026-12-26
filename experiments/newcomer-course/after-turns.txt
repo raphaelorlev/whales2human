@@ -1,0 +1,17 @@
+two whales heard at the same time
+  Blake Escarpment 2018-2019, a turn is excluded there   way +1.91 (+1.26 to +2.84), turn -0.06 (-0.93 to +0.43), 2399 pairs, 393 of them more than 90 degrees apart in 12 of 28 encounters. Way without any one encounter +1.77 to +2.16
+  seven places                                           way +1.55 (+0.58 to +2.46), turn +0.33 (-0.40 to +1.12), 892 pairs, 156 of them more than 90 degrees apart in 35 of 122 encounters. Way without any one encounter +1.23 to +1.84
+  Gulf of Maine                                          way +1.31 (+0.03 to +2.35), turn +0.07 (-0.80 to +1.10), 472 pairs, 114 of them more than 90 degrees apart in 19 of 50 encounters. Way without any one encounter +0.81 to +1.74
+  Virginia to Charleston Bump                            way +1.65 (+0.29 to +3.06), turn +0.69 (-0.32 to +1.66), 420 pairs, 42 of them more than 90 degrees apart in 16 of 72 encounters. Way without any one encounter +1.39 to +2.27
+  Northeast Channel                                      way +0.28 (-0.02 to +0.70), turn +0.04 (-0.16 to +0.36), 1071 pairs, 396 of them more than 90 degrees apart in 41 of 74 encounters. Way without any one encounter +0.17 to +0.39
+new whale and those heard before it
+  Blake Escarpment 2018-2019, a turn is excluded there   way +1.95 (+1.00 to +3.41), turn -0.39 (-1.58 to +0.26), 331 pairs, 60 of them more than 90 degrees apart in 8 of 21 encounters. Way without any one encounter +1.67 to +2.41
+  seven places                                           way +1.16 (-0.59 to +3.05), turn +0.47 (-0.97 to +1.78), 174 pairs, 34 of them more than 90 degrees apart in 17 of 67 encounters. Way without any one encounter +0.69 to +1.70
+  Gulf of Maine                                          way +1.84 (-0.23 to +3.90), turn -0.07 (-1.79 to +1.65), 98 pairs, 24 of them more than 90 degrees apart in 10 of 30 encounters. Way without any one encounter +1.24 to +2.72
+  Virginia to Charleston Bump                            way -0.26 (-2.56 to +3.32), turn +1.63 (-0.90 to +3.24), 76 pairs, 10 of them more than 90 degrees apart in 7 of 37 encounters. Way without any one encounter -0.99 to +1.13
+  Northeast Channel                                      way +0.57 (-0.15 to +1.11), turn -0.00 (-0.36 to +0.55), 253 pairs, 91 of them more than 90 degrees apart in 25 of 47 encounters. Way without any one encounter +0.43 to +0.71
+two whales heard at the same time, one place and season
+  Virginia canyons 2018-2019                             way +0.44 (-1.37 to +2.54), turn +1.04 (-0.21 to +1.89), 190 pairs, 26 of them more than 90 degrees apart in 7 of 22 encounters. Way without any one encounter -0.10 to +1.56
+  Hatteras 2018-2019                                     13 pairs, 0 of them more than 90 degrees apart, too few
+  Virginia canyons 2019-2020                             way +3.76 (+1.46 to +5.53), turn +0.67 (-1.09 to +3.26), 68 pairs, 12 of them more than 90 degrees apart in 7 of 19 encounters. Way without any one encounter +3.45 to +4.45
+  Hatteras 2019-2020                                     32 pairs, 0 of them more than 90 degrees apart, too few

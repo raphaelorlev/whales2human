@@ -1,0 +1,8 @@
+all of the test: 1121 cases on 43 days worth 9.7, the heaviest 255
+all of the test, without days of other animals: 1092 cases on 37 days worth 9.2, the heaviest 255
+2017-2018: 537 cases on 18 days worth 3.4, the heaviest 255
+2017-2018, without days of other animals: 535 cases on 16 days worth 3.4, the heaviest 255
+2019-2020: 547 cases on 18 days worth 6.9, the heaviest 121
+2019-2020, without days of other animals: 522 cases on 16 days worth 6.3, the heaviest 121
+Savannah Deep and Wilmington: 37 cases on 7 days worth 2.2, the heaviest 24
+Savannah Deep and Wilmington, without days of other animals: 35 cases on 5 days worth 2.0, the heaviest 24

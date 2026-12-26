@@ -1,0 +1,18 @@
+1. Rows with the spacing of a sperm whale that hunts there within two hours
+  Blake Escarpment, a sperm whale near, clear             41 of  42 =  98%, against whales of other encounters  81%; under 2.6 ms  24%
+  Blake Escarpment, a sperm whale near, not clear         17 of  23 =  74%, against whales of other encounters  60%; under 2.6 ms  39%
+  other places, a sperm whale near, clear                 15 of  23 =  65%, against whales of other encounters  21%; under 2.6 ms  17%
+  other places, a sperm whale near, not clear             14 of  75 =  19%, against whales of other encounters  16%; under 2.6 ms  24%
+2. Share of clear rows over that of the hunting sets in the same recordings
+  Blake Escarpment, a sperm whale near     65% over 27% = 2.4 times (1.6 to 3.4)
+  other places, a sperm whale near         23% over 46% = 0.5 times (0.3 to 0.8)
+3. The corrected test at Blake Escarpment, drawn again in every way
+  8 encounters, 6435 ways: 2.3% lie at or below 24%, the test asks for less than 2.5%
+4. The two groups of the corrected test against each other
+  8 encounters against 40: 57 points more clear rows, as much or more in 0.25% of shuffles
+5. The corrected test at Blake Escarpment, each encounter alike
+  44% (17% to 74%), 5 of 8 encounters have a clear row; 8.6% of the ways lie at or below 24%
+6. The list blake.csv: 111 of 186 rows have clear pulses, 3 of them with no sperm whale followed within 2 hours
+  dolphins or pilot whales alone:  11 of 66 = 17% look clear, so at most 15.0 of the 111 are false
+  no sperm whale near:             4 of 71 = 6% look clear, so at most 4.5 of the 111 are false
+7. Listeners looked at in the development run of #3090: 148 rows of the list, 101 of the 126 that are probably a sperm whale's

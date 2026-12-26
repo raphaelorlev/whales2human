@@ -1,0 +1,36 @@
+Do the fast whales lose their vote? Windows by speed over the ground, and how many of them are good to 0.35 m/s
+  0 to 0.5 m/s: 131 windows, 42% have a vote, middle error 0.42 m/s
+  0.5 to 1 m/s: 281 windows, 30% have a vote, middle error 0.46 m/s
+  1 to 1.5 m/s: 399 windows, 42% have a vote, middle error 0.40 m/s
+  1.5 to 2 m/s: 270 windows, 36% have a vote, middle error 0.47 m/s
+  2 to 3 m/s: 174 windows, 17% have a vote, middle error 0.61 m/s
+Is it chance that one half of the whales is counted? Other random numbers for the drawn days
+  widened upper end +0.167 +0.166 +0.164 +0.166 +0.163 +0.164 +0.163 +0.164 +0.168 against 0.23
+the test: share by speed +0.088 (-0.00 to +0.15), widened -0.03 to +0.16. In how many of 400 made-up worlds is it as small as that?
+  all water                                                  +0.23 (90%: +0.17 to +0.31), as small in   0.0%, as large in 100.0% | speed 1.19 spread 0.58 common 0.286, common velocity made 0.41, own speed 0.88
+  three quarters water                                       +0.21 (90%: +0.15 to +0.28), as small in   0.0%, as large in 100.0% | speed 1.20 spread 0.58 common 0.290, common velocity made 0.43, own speed 0.97
+  half water                                                 +0.17 (90%: +0.11 to +0.24), as small in   2.8%, as large in  97.2% | speed 1.21 spread 0.58 common 0.294, common velocity made 0.47, own speed 1.01
+  a third water                                              +0.14 (90%: +0.08 to +0.22), as small in   6.0%, as large in  94.0% | speed 1.20 spread 0.57 common 0.293, common velocity made 0.53, own speed 1.05
+  a quarter water                                            +0.13 (90%: +0.08 to +0.20), as small in  10.5%, as large in  89.5% | speed 1.21 spread 0.57 common 0.297, common velocity made 0.56, own speed 1.09
+  a tenth water                                              +0.09 (90%: +0.03 to +0.14), as small in  49.8%, as large in  50.2% | speed 1.19 spread 0.58 common 0.283, common velocity made 0.67, own speed 1.12
+  no water                                                   +0.03 (90%: -0.02 to +0.09), as small in  95.5%, as large in   4.5% | speed 1.20 spread 0.58 common 0.283, common velocity made 0.83, own speed 1.16
+  real whales, turned at random and carried                  +0.22 (90%: +0.16 to +0.29), as small in   0.0%, as large in 100.0% | speed 1.20 spread 0.60 common 0.285, common velocity made 0.41, own speed 0.00
+  all water, fast whales lose their vote                     +0.26 (90%: +0.18 to +0.34), as small in   0.0%, as large in 100.0% | speed 1.20 spread 0.63 common 0.290, common velocity made 0.94, own speed 1.17
+  no water, distances of a recording wrong by 15%            +0.05 (90%: -0.02 to +0.10), as small in  87.2%, as large in  12.8% | speed 1.19 spread 0.57 common 0.277, common velocity made 0.74, own speed 1.15
+  no water, those on the common way 30% faster               +0.09 (90%: +0.03 to +0.14), as small in  52.5%, as large in  47.5% | speed 1.19 spread 0.56 common 0.285, common velocity made 0.41, own speed 0.96
+  a current, and whales that choose to go with it, a little  +0.15 (90%: +0.08 to +0.21), as small in   7.2%, as large in  92.8% | speed 1.20 spread 0.58 common 0.298, common velocity made 0.25, own speed 0.81
+  a current, and whales that choose to go with it, more      +0.07 (90%: +0.02 to +0.12), as small in  76.8%, as large in  23.2% | speed 1.18 spread 0.57 common 0.307, common velocity made 0.11, own speed 0.83
+all three seasons: share by speed +0.101 (+0.04 to +0.15), widened +0.02 to +0.16. In how many of 400 made-up worlds is it as small as that?
+  all water                                                  +0.24 (90%: +0.20 to +0.29), as small in   0.0%, as large in 100.0% | speed 1.19 spread 0.58 common 0.283, common velocity made 0.40, own speed 0.89
+  three quarters water                                       +0.21 (90%: +0.17 to +0.26), as small in   0.0%, as large in 100.0% | speed 1.20 spread 0.57 common 0.287, common velocity made 0.42, own speed 0.98
+  half water                                                 +0.18 (90%: +0.13 to +0.22), as small in   0.2%, as large in  99.8% | speed 1.19 spread 0.57 common 0.284, common velocity made 0.44, own speed 1.02
+  a third water                                              +0.14 (90%: +0.10 to +0.20), as small in   4.0%, as large in  96.0% | speed 1.19 spread 0.57 common 0.275, common velocity made 0.48, own speed 1.06
+  a quarter water                                            +0.13 (90%: +0.08 to +0.18), as small in  14.2%, as large in  85.8% | speed 1.19 spread 0.56 common 0.283, common velocity made 0.52, own speed 1.08
+  a tenth water                                              +0.08 (90%: +0.05 to +0.12), as small in  78.0%, as large in  22.0% | speed 1.20 spread 0.56 common 0.279, common velocity made 0.61, own speed 1.13
+  no water                                                   +0.03 (90%: -0.00 to +0.07), as small in 100.0%, as large in   0.0% | speed 1.19 spread 0.57 common 0.277, common velocity made 0.76, own speed 1.16
+  real whales, turned at random and carried                  +0.23 (90%: +0.18 to +0.27), as small in   0.0%, as large in 100.0% | speed 1.19 spread 0.60 common 0.272, common velocity made 0.39, own speed 0.00
+  all water, fast whales lose their vote                     +0.26 (90%: +0.21 to +0.33), as small in   0.0%, as large in 100.0% | speed 1.19 spread 0.62 common 0.285, common velocity made 0.99, own speed 1.20
+  no water, distances of a recording wrong by 15%            +0.05 (90%: -0.00 to +0.09), as small in  97.5%, as large in   2.5% | speed 1.19 spread 0.56 common 0.278, common velocity made 0.70, own speed 1.15
+  no water, those on the common way 30% faster               +0.09 (90%: +0.05 to +0.13), as small in  66.2%, as large in  33.8% | speed 1.20 spread 0.57 common 0.286, common velocity made 0.38, own speed 0.97
+  a current, and whales that choose to go with it, a little  +0.15 (90%: +0.11 to +0.20), as small in   1.8%, as large in  98.2% | speed 1.20 spread 0.56 common 0.283, common velocity made 0.22, own speed 0.84
+  a current, and whales that choose to go with it, more      +0.06 (90%: +0.03 to +0.10), as small in  95.0%, as large in   5.0% | speed 1.17 spread 0.56 common 0.291, common velocity made 0.09, own speed 0.86

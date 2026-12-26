@@ -1,0 +1,44 @@
+1. The weather of other hours: how well it goes with the tail of the echo and with that of the click itself
+
+hours from the encounter   wind  height of the waves | click and wind
+                    -240  +0.29                +0.13 | -0.25
+                    -192  +0.03                +0.04 | -0.23
+                    -144  +0.27                +0.23 | -0.05
+                     -96  +0.00                -0.08 | +0.19
+                     -72  +0.06                +0.14 | -0.09
+                     -48  +0.28                +0.25 | -0.14
+                     -36  +0.46                +0.40 | -0.11
+                     -24  +0.52                +0.56 | -0.31
+                     -18  +0.55                +0.64 | -0.33
+                     -12  +0.60                +0.66 | -0.49
+                      -9  +0.67                +0.71 | -0.55
+                      -6  +0.71                +0.74 | -0.60
+                      -3  +0.69                +0.76 | -0.64
+                      +0  +0.61                +0.79 | -0.74
+                      +3  +0.54                +0.78 | -0.58
+                      +6  +0.47                +0.68 | -0.56
+                      +9  +0.30                +0.57 | -0.47
+                     +12  +0.19                +0.46 | -0.35
+                     +18  +0.14                +0.34 | -0.27
+                     +24  +0.12                +0.29 | -0.24
+                     +36  +0.15                +0.21 | -0.14
+                     +48  +0.28                +0.31 | -0.24
+                     +72  +0.15                +0.19 | -0.12
+                     +96  -0.02                +0.15 | -0.19
+                    +144  +0.03                +0.02 | -0.06
+                    +192  +0.21                +0.24 | -0.12
+                    +240  +0.11                +0.20 | -0.02
+
+2. What explains what
+
+tail and wind +0.65, on days with waves of the same height +0.22
+tail and height of the waves +0.79, on days of the same wind +0.61
+on days of the same noise: wind +0.37, height +0.67
+on days when the clicks stand out equally: wind +0.64, height +0.78
+less a steady change over the months of a recorder: wind +0.63, height +0.77
+tail and the delay of the echoes heard that day +0.12, delay and height of the waves +0.11
+
+3. How wide an echo is, 120 to 300 ms after its click (shapes.csv, energy from 1 ms before its beginning to 20 ms after)
+
+calm sea, waves of 0.45 m, 26 encounters: half of the energy in the first 3.0 ms, nine tenths in 10.6 ms
+rough sea, waves of 1.14 m, 26 encounters: half of the energy in the first 4.3 ms, nine tenths in 13.3 ms

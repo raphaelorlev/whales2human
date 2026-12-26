@@ -1,0 +1,33 @@
+ble705
+  57 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.4 degrees from the published one
+  best step between 20191111 and 20191126: 1.9 degrees, gain 11. Days in random order, the best of nine steps: largest of 40 is 14
+ble508
+  22 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.3 degrees from the published one
+  best step between 20180711 and 20180712: 3.9 degrees, gain 10. Days in random order, the best of nine steps: largest of 40 is 10
+ble501
+  29 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.6 degrees from the published one
+  best step between 20180429 and 20180430: 2.1 degrees, gain 5. Days in random order, the best of nine steps: largest of 40 is 21
+sav505
+  5 days with 20 windows or more, 60 of each day at most. One vertical for all: 2.9 degrees from the published one
+  too few days for a step
+sav509
+  17 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.3 degrees from the published one
+  best step between 20190206 and 20190330: 9.3 degrees, gain 16. Days in random order, the best of nine steps: largest of 40 is 51
+sav510
+  2 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.4 degrees from the published one
+  too few days for a step
+sav679
+  9 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.5 degrees from the published one
+  best step between 20200428 and 20200503: 2.7 degrees, gain 3. Days in random order, the best of nine steps: largest of 40 is 10
+wil379
+  20 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.5 degrees from the published one
+  best step between 20181014 and 20181023: 9.8 degrees, gain 64. Days in random order, the best of nine steps: largest of 40 is 79
+wil504
+  20 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.6 degrees from the published one
+  best step between 20190519 and 20190522: 4.6 degrees, gain 21. Days in random order, the best of nine steps: largest of 40 is 50
+wil511
+  7 days with 20 windows or more, 60 of each day at most. One vertical for all: 2.1 degrees from the published one
+  best step between 20180502 and 20180607: 6.1 degrees, gain 16. Days in random order, the best of nine steps: largest of 40 is 23
+wil532
+  15 days with 20 windows or more, 60 of each day at most. One vertical for all: 0.6 degrees from the published one
+  best step between 20200107 and 20200422: 8.8 degrees, gain 43. Days in random order, the best of nine steps: largest of 40 is 45

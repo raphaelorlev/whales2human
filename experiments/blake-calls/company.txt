@@ -1,0 +1,29 @@
+1275 rows that stand alone, 336 with clear pulses, in 59 encounters. 26 encounters have 3 or more and count
+Every encounter counts the same, and every day off Dominica
+Blake Escarpment: 298 calls of five clicks and more, 26 encounters
+  the last gap is the longest: 56% (46 to 66), of all calls together 59%
+  the first one is: 11% (5 to 18), of all calls together 10%
+  by chance: 16% (15 to 17), of all calls together 16%
+  five clicks, 1+1+3: 0% (0 to 0), of all calls together 0%
+  five clicks, even: 8% (3 to 14), of all calls together 7%
+Dominica, clan EC1: 6893 calls of five clicks and more, 92 days
+  the last gap is the longest: 15% (11 to 19), of all calls together 10%
+  the first one is: 49% (44 to 54), of all calls together 58%
+  by chance: 23% (23 to 24), of all calls together 23%
+  five clicks, 1+1+3: 34% (28 to 40), of all calls together 48%
+  five clicks, even: 10% (7 to 13), of all calls together 10%
+Dominica, clan EC2: 887 calls of five clicks and more, 6 days
+  the last gap is the longest: 52% (44 to 60), of all calls together 52%
+  the first one is: 24% (19 to 29), of all calls together 23%
+  by chance: 23% (22 to 24), of all calls together 23%
+  five clicks, 1+1+3: 2% (-3 to 7), of all calls together 2%
+  five clicks, even: 69% (59 to 79), of all calls together 72%
+QUESTION 1. Last gap longest, more often than by chance: +40 points (+30 to +50); more often than the first: +45 points (+30 to +59)
+READING 1: calls end late, also if nobody asks for it
+  against Dominica, clan EC1: +48 points (+37 to +59) -> more often
+  against Dominica, clan EC2: +11 points (-1 to +23) -> cannot tell
+QUESTION 2. Rows of the two kinds, clear or not: 66, beside 278 other calls with clear pulses. Of the two kinds at most: 23%, upper end 43%
+  in the clans: clan EC1 45% (39 to 50), clan EC2 71% (61 to 81)
+READING 2: cannot tell
+No vote, without the largest encounter: 243 calls, last gap longest 56% (46 to 67), first 11% (5 to 18), by chance 16%
+No vote, mean gap 60 to 250 ms only: 222 calls, last gap longest 59% (45 to 73), first 14% (2 to 26), by chance 16%

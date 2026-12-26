@@ -1,0 +1,40 @@
+delay of the echo; 100 ms or more means at least 75 m deep
+21 to 50 ms
+  callers: 28 of 79 go up or down (35%, 22% to 56%): 15 up, 13 down, 51 level, in 23 encounters
+  hunting whales: 35 of 94 go up or down (37%, 25% to 49%): 15 up, 20 down, 59 level, in 35 days
+  callers that would go up or down if they did as hunting whales whose delay is within a fifth of theirs: 31.9 of 79
+  callers by the second program: {'level': 45, 'up': 14, 'down': 8}
+  fast callers: {'level': 40, 'up': 8, 'down': 6}
+  slower callers: {'level': 11, 'up': 7, 'down': 7}
+50 to 100 ms
+  callers: 10 of 26 go up or down (38%, 11% to 65%): 7 up, 3 down, 16 level, in 12 encounters
+  hunting whales: 51 of 146 go up or down (35%, 25% to 45%): 19 up, 32 down, 95 level, in 48 days
+  callers that would go up or down if they did as hunting whales whose delay is within a fifth of theirs: 8.7 of 26
+  callers by the second program: {'level': 12, 'down': 2, 'up': 8}
+  fast callers: {'level': 7, 'down': 2, 'up': 5}
+  slower callers: {'level': 9, 'up': 2, 'down': 1}
+100 to 900 ms
+  callers: 19 of 20 go up or down (95%, 81% to 100%): 14 up, 5 down, 1 level, in 13 encounters
+  hunting whales: 217 of 579 go up or down (37%, 32% to 43%): 109 up, 108 down, 362 level, in 86 days
+  callers that would go up or down if they did as hunting whales whose delay is within a fifth of theirs: 7.8 of 20
+  callers by the second program: {'down': 4, 'up': 11, 'level': 2}
+  fast callers: {'down': 4, 'up': 9, 'level': 1}
+  slower callers: {'down': 1, 'up': 5}
+
+beyond doubt (sure.py): the best line scores 6 or more and 2 more than the best one of the other kind, moving or level
+  21 to 50 ms, callers: 23 of 66 go up or down (35%, 20% to 61%): 13 up, 10 down, 43 level, in 20 encounters
+  21 to 50 ms, hunting whales: 16 of 56 go up or down (29%, 12% to 46%): 6 up, 10 down, 40 level, in 22 days
+  50 to 100 ms, callers: 10 of 21 go up or down (48%, 12% to 84%): 7 up, 3 down, 11 level, in 11 encounters
+  50 to 100 ms, hunting whales: 29 of 86 go up or down (34%, 22% to 47%): 13 up, 16 down, 57 level, in 36 days
+  100 to 900 ms, callers: 15 of 16 go up or down (94%, 77% to 100%): 11 up, 4 down, 1 level, in 10 encounters
+  100 to 900 ms, hunting whales: 140 of 403 go up or down (35%, 28% to 42%): 75 up, 65 down, 263 level, in 80 days
+  callers at 100 ms or more whose line scores 8 or more: 8 up, 1 down, 1 level
+  with time turned round, where no echo can be: 24 calls with an echo at 100 ms or more, 0 of them with a way
+
+encounters with a caller at 100 ms or more: 13 ; in most of them the callers go {'down': 4, 'up': 8, 'level': 1}
+
+do we hear whales that come up better? hunting whales: echo less straight click, dB, median (number); and how many have an echo as loud as the click, which is the easiest to hear
+  21 to 50 ms: down -20.8 (12), as loud 8 of 20, level -19.0 (49), as loud 10 of 59, up -20.5 (13), as loud 2 of 15
+  50 to 100 ms: down -18.5 (19), as loud 13 of 32, level -19.9 (77), as loud 18 of 95, up -19.9 (18), as loud 1 of 19
+  100 to 200 ms: down -19.1 (37), as loud 25 of 62, level -19.5 (214), as loud 33 of 247, up -18.6 (45), as loud 7 of 52
+  200 to 900 ms: down -20.4 (44), as loud 2 of 46, level -19.9 (108), as loud 7 of 115, up -19.9 (52), as loud 5 of 57

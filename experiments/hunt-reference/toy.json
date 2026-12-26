@@ -1,0 +1,38 @@
+{
+  "day_scores_seconds": {
+    "F": {
+      "-330": 2,
+      "-240": 2
+    },
+    "R": {
+      "-330": 2,
+      "-240": 2,
+      "570": 2
+    },
+    "same_age": {
+      "-330": 1,
+      "-240": 1,
+      "570": 1
+    }
+  },
+  "panels": {
+    "F_tested_by_same_age": {
+      "rejected": 65536,
+      "panels": 65536,
+      "rate": "1",
+      "max_p": "256/6561"
+    },
+    "R_tested_by_same_age": {
+      "rejected": 81920,
+      "panels": 1679616,
+      "rate": "320/6561",
+      "max_p": "1"
+    },
+    "F_tested_by_F": {
+      "rejected": 2304,
+      "panels": 65536,
+      "rate": "9/256",
+      "max_p": "1"
+    }
+  }
+}

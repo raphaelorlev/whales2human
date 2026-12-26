@@ -1,0 +1,26 @@
+quartet (2092, 2377) linked 34 both medians 33
+ limit ms, retained, missing, triangles 0.1000000 31 3 0
+  both edges 146 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+ limit ms, retained, missing, triangles 0.0500000 25 9 0
+  both edges 102 minimum 2 clique [(2091, 2376), (2097, 2382)]
+    quartet can extend ['ABAB']
+ first limit defeating two, ms -
+quartet (2173, 2460) linked 42 both medians 31
+ limit ms, retained, missing, triangles 0.1000000 28 14 2
+  both edges 153 minimum 3 clique [(2171, 2458), (2184, 2471), (2201, 2488)]
+    delete to reach two [(2171, 2458), (2184, 2471)]
+   triangle ((2171, 2458), (2184, 2471), (2199, 2486))
+   triangle ((2171, 2458), (2184, 2471), (2201, 2488))
+   lines, seconds from quartet on first tag, medians ms (2171, 2458) -3.2146 3.1583333 3.2583333
+   lines, seconds from quartet on first tag, medians ms (2184, 2471) 25.7971 3.3083333 3.3916667
+   lines, seconds from quartet on first tag, medians ms (2199, 2486) 70.2742 3.4833333 3.5000000
+   lines, seconds from quartet on first tag, medians ms (2201, 2488) 74.7189 3.4666667 3.5083333
+ limit ms, retained, missing, triangles 0.0500000 25 17 0
+  both edges 122 minimum 2 clique [(2197, 2484), (2206, 2493)]
+    quartet can extend ['ABAB', 'ABBB']
+ first limit defeating two, ms 0.1000000
+ special relative starts s 25.7971 25.7979
+ five measurements each, ranges ms 3.2833333 3.3250000 3.3833333 3.4083333
+ second larger for 5 pairs
+ largest between-recorder difference ms 4.6250000 at (2187, 2474)

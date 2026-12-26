@@ -1,0 +1,4 @@
+2018-2019, 1. all newcomers                          +0.63 (+0.36 to +0.81), widened +0.24 to +0.90, p 0.0001, 91 newcomers, 31 times, 21 days worth 8.5, heaviest 22%
+2018-2019, 2. hunters 200 m deeper than the newcomer +0.55 (+0.23 to +0.79), widened +0.05 to +0.93, p 0.0010, 60 newcomers, 24 times, 16 days worth 6.9, heaviest 25%
+  heard together for 2 minutes and more              +0.63 (+0.29 to +0.87), widened +0.10 to +0.99, p 0.0008, 72 newcomers, 25 times, 19 days worth 7.0, heaviest 25%
+  30 degrees apart and more                          +0.45 (+0.10 to +0.68), widened -0.06 to +0.79, p 0.0114, 65 newcomers, 25 times, 19 days worth 8.4, heaviest 22%

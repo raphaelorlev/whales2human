@@ -1,0 +1,11 @@
+new whales: 83, likeness +0.411. Two whales of one recording: 472 pairs, likeness +0.295
+READING 1, new whales and those heard before them
+    180 s, 125 pairs in 68 passages                      +0.11 (-0.15 to +0.37), as high as the whales in 0.9%
+        passages drawn again: 95% below 3.0%
+    360 s, 59 pairs in 40 passages                       +0.09 (-0.19 to +0.35), as high as the whales in 0.7%
+        passages drawn again: 95% below 2.8%
+    BY THE RULE: A TURN ALONE DOES NOT MAKE IT
+READING 2, two whales heard at the same time
+    300 stretches in 172 passages, 0.75 degrees a minute +0.35 (+0.25 to +0.45), as high as the whales in 84.9%
+        passages drawn again: 95% below 93.5%
+    BY THE RULE: A TURN STAYS POSSIBLE

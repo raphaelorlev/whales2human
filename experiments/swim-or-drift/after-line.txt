@@ -1,0 +1,22 @@
+Real groups turned as a whole onto a line, 200 times: what strangers share then (the real value is +0.006, the rule asks for less than half of +0.36)
+  groups stray from it by  0 degrees: +0.35 (90%: +0.34 to +0.35)
+  groups stray from it by 20 degrees: +0.21 (90%: +0.16 to +0.26)
+  groups stray from it by 30 degrees: +0.12 (90%: +0.06 to +0.19)
+  groups stray from it by 40 degrees: +0.05 (90%: +0.00 to +0.11)
+Did a recorder turn on the sea floor? Then strangers of a few days would still share the line
+  12 hours to 3 days   the test           +0.007 (-0.249 to +0.274)
+  12 hours to 3 days   all three seasons  -0.005 (-0.151 to +0.154)
+  3 to 10 days         the test           -0.048 (-0.217 to +0.252)
+  3 to 10 days         all three seasons  -0.022 (-0.109 to +0.078)
+  10 to 50 days        the test           -0.010 (-0.109 to +0.090)
+  10 to 50 days        all three seasons  -0.007 (-0.071 to +0.052)
+  more than 50 days    the test           +0.029 (-0.053 to +0.137)
+  more than 50 days    all three seasons  +0.018 (-0.017 to +0.058)
+Other limits for the error of a velocity, whales 3 days apart or more
+  0.25 m/s: -0.017 (-0.087 to +0.078)
+  0.45 m/s: -0.002 (-0.046 to +0.057)
+  0.6 m/s: +0.008 (-0.024 to +0.046)
+All three seasons together, no test: 471 whales, 72 days, +0.008 (-0.021 to +0.043), widened -0.026 to +0.049
+Is it a line for part of the whales? Shares of groups on one line that would give the widened upper end:
+  the test: 51%, since two strangers must both be on it
+  all three seasons: 37%, since two strangers must both be on it

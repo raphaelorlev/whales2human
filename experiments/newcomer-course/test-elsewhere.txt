@@ -1,0 +1,36 @@
+  THE TEST: seven other places                 +0.33 (+0.12 to +0.53), p 0.0020, 154 newcomers, 67 encounters worth 27.6
+  VERDICT: HOLDS
+no vote:
+  hunters of other encounters in their place   +0.01, 95% below +0.19
+  a new encounter after 6 hours                +0.33 (+0.13 to +0.52), p 0.0022, 154 newcomers, 84 encounters worth 33.2
+  a new encounter after 48 hours               +0.33 (+0.12 to +0.58), p 0.0016, 154 newcomers, 52 encounters worth 13.6
+  a new encounter after 72 hours               +0.33 (+0.12 to +0.58), p 0.0013, 154 newcomers, 46 encounters worth 12.9
+  hunters 18 degrees away or more              +0.29 (+0.02 to +0.53), p 0.0191, 125 newcomers, 55 encounters worth 22.0
+  hunters 25 degrees away or more              +0.25 (-0.07 to +0.56), p 0.0694, 103 newcomers, 49 encounters worth 20.1
+  hunters 40 degrees away or more              +0.04 (-0.36 to +0.46), p 0.4255, 71 newcomers, 35 encounters worth 14.5
+  no lost track nearer than 60 degrees         +0.29 (+0.07 to +0.51), p 0.0073, 141 newcomers, 65 encounters worth 27.0
+  only the newcomer's first 150 s              +0.38 (+0.20 to +0.56), p 0.0001, 154 newcomers, 67 encounters worth 27.0
+  without the encounter that counts most       +0.31 (+0.09 to +0.53), p 0.0036, 144 newcomers, 66 encounters worth 28.0
+  Gulf of Maine                                +0.41 (+0.13 to +0.63), p 0.0072, 83 newcomers, 30 encounters worth 12.1
+  four places further south                    +0.25 (-0.05 to +0.58), p 0.0554, 71 newcomers, 37 encounters worth 15.7
+  Northeast Channel, a strong tide             +0.19 (+0.01 to +0.34), p 0.0299, 229 newcomers, 47 encounters worth 9.1
+  only aeon2                                   4 newcomers, too few
+  only aeon2-ecs                               +0.17 (-0.59 to +0.95), p 0.2528, 11 newcomers, 6 encounters worth 1.7
+  only aeon4                                   +0.18 (-0.37 to +0.58), p 0.2544, 35 newcomers, 11 encounters worth 5.6
+  only aeon4-job                               +0.70 (+0.53 to +0.96), p 0.0119, 25 newcomers, 8 encounters worth 3.9
+  only aeon5-wib                               +0.53 (-1.00 to +1.00), p 0.2487, 8 newcomers, 3 encounters worth 1.1
+  only chb                                     1 newcomers, too few
+  only hat                                     +0.26 (-0.45 to +0.64), p 0.2119, 16 newcomers, 10 encounters worth 2.5
+  only jax                                     -1.00 (-1.00 to -1.00), p 1.0000, 5 newcomers, 4 encounters worth 3.2
+  only vac                                     +0.35 (+0.00 to +0.77), p 0.0300, 49 newcomers, 22 encounters worth 11.0
+Northeast Channel in the same looks:
+  hunters of other encounters in their place   -0.01, 95% below +0.18
+  a new encounter after 6 hours                +0.19 (-0.00 to +0.38), p 0.0229, 229 newcomers, 101 encounters worth 38.4
+  a new encounter after 48 hours               +0.19 (-0.05 to +0.36), p 0.0853, 229 newcomers, 32 encounters worth 5.5
+  a new encounter after 72 hours               +0.19 (-0.03 to +0.41), p 0.0899, 229 newcomers, 22 encounters worth 4.2
+  hunters 18 degrees away or more              +0.22 (+0.06 to +0.41), p 0.0128, 196 newcomers, 43 encounters worth 8.9
+  hunters 25 degrees away or more              +0.17 (-0.08 to +0.34), p 0.0945, 162 newcomers, 37 encounters worth 7.7
+  hunters 40 degrees away or more              +0.09 (-0.19 to +0.30), p 0.2416, 134 newcomers, 31 encounters worth 6.5
+  no lost track nearer than 60 degrees         +0.20 (+0.01 to +0.34), p 0.0328, 223 newcomers, 47 encounters worth 9.8
+  only the newcomer's first 150 s              +0.13 (-0.04 to +0.27), p 0.0727, 227 newcomers, 47 encounters worth 10.1
+  without the encounter that counts most       +0.19 (-0.04 to +0.37), p 0.0563, 170 newcomers, 46 encounters worth 13.6

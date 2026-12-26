@@ -1,0 +1,9 @@
+  older seasons, September to December       30 days  +0.349 (+0.166 to +0.539), 22 above 0
+  older seasons, January to August           35 days  +0.542 (+0.291 to +0.811), 29 above 0
+  2019-2020, January to August               25 days  -0.067 (-0.385 to +0.262), 12 above 0
+1. OLDER SEASONS, LATE LESS EARLY MONTHS      -0.192 (-0.515 to +0.121)
+2. EARLY MONTHS, OLDER SEASONS LESS 2019-2020 +0.608 (+0.193 to +1.027)
+   for comparison, all months                 +0.508 (+0.147 to +0.859)
+   2017-2018 alone, late less early, 9 and 15 days -0.268 (-0.639 to +0.091)
+   2018-2019 alone, late less early, 21 and 20 days -0.164 (-0.649 to +0.297)
+Beside it, the neighbours' slope in the forecast, older seasons: late +0.551 (15 days), early +0.835 (11 days), difference -0.284 (-0.928 to +0.355)

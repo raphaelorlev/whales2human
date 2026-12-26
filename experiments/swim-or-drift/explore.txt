@@ -1,0 +1,6 @@
+2018-2019                                                  +0.11 (+0.02 to +0.19), widened -0.02 to +0.22, 390 windows, 234 whales, 22 days worth 12.2
+  beside the usual speed of the day                        +0.07 (+0.03 to +0.13), widened +0.01 to +0.15, 390 windows, 234 whales, 22 days worth 12.2
+  velocities good to 0.25 m/s                              +0.10 (-0.02 to +0.19), widened -0.07 to +0.23, 213 windows, 134 whales, 20 days worth 10.6
+  velocities good to 0.45 m/s                              +0.15 (+0.06 to +0.23), widened +0.03 to +0.26, 560 windows, 327 whales, 27 days worth 12.8
+  velocities good to 0.6 m/s                               +0.13 (+0.06 to +0.19), widened +0.03 to +0.22, 744 windows, 420 whales, 30 days worth 13.3
+  without the heaviest day (15% of the weight)             +0.12 (+0.01 to +0.21), widened -0.03 to +0.25, 342 windows, 207 whales, 21 days worth 12.3

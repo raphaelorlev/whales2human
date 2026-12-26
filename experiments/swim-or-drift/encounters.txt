@@ -1,0 +1,10 @@
+THE TEST
+  share by speed, days as planned                          +0.09 (-0.00 to +0.15), widened -0.03 to +0.16, 419 windows, 216 whales, 44 days worth 12.5
+  share by speed, runs of dates                            +0.09 (-0.05 to +0.15), widened -0.11 to +0.17, 419 windows, 216 whales, 32 days worth 7.1
+  same line, 3 days apart or more, days as planned    +0.006 (-0.054 to +0.081), widened -0.064 to +0.094, 49 units
+  same line, 3 days apart or more, runs of dates      +0.012 (-0.057 to +0.110), widened -0.072 to +0.130, 36 units
+all seasons, no test
+  share by speed, days as planned                          +0.10 (+0.04 to +0.15), widened +0.02 to +0.16, 809 windows, 450 whales, 66 days worth 24.7
+  share by speed, runs of dates                            +0.10 (+0.02 to +0.15), widened -0.01 to +0.16, 809 windows, 450 whales, 47 days worth 11.9
+  same line, 3 days apart or more, days as planned    +0.008 (-0.021 to +0.043), widened -0.026 to +0.049, 72 units
+  same line, 3 days apart or more, runs of dates      +0.016 (-0.018 to +0.063), widened -0.024 to +0.072, 52 units

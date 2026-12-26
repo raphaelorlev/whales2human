@@ -1,0 +1,13 @@
+panel,flag,internal,between_pairs,involved
+original,repeat,0,427,223
+original,equal,0,0,0
+original,close,0,0,0
+original,distinct_window,5,31,26
+original,window,5,437,224
+original,file,204,664,230
+fixed,repeat,0,132,103
+fixed,equal,0,0,0
+fixed,close,0,0,0
+fixed,distinct_window,3,20,16
+fixed,window,3,139,103
+fixed,file,115,185,109

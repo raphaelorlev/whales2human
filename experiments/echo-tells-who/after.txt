@@ -1,0 +1,82 @@
+A. ONE VOICE OR TWO, ONE PLACE OR TWO. Pairs up to 20 s apart, both spacings clear
+   known  one spacing (190): 123 alike, 30 between, 37 not alike. Two spacings (68): 16 alike, 8 between, 44 not alike
+   test   one spacing (51): 33 alike, 7 between, 11 not alike. Two spacings (17): 9 alike, 2 between, 6 not alike
+   two spacings by recorder: phr_a_04 5 alike, 4 between, 13 not alike; phr_b_13 11 alike, 4 between, 31 not alike; phr_a_01 0 alike, 0 between, 1 not alike; phr_b_15 4 alike, 1 between, 1 not alike; phr_b_16 5 alike, 1 between, 4 not alike
+
+B. TWO CALLS AT THE SAME MOMENT are two whales for sure, unless the second is an echo of the first (its gaps are those of the first)
+   known phr_a_04 18 Jun 2011 13:45:03, the second 0.19 s later: likeness 0.16
+   known phr_a_04 18 Jun 2011 14:56:00, the second 0.61 s later: likeness 0.03
+   known phr_a_04 06 Jul 2011 19:49:01, the second 0.26 s later: likeness 0.05
+   known phr_a_04 06 Jul 2011 20:48:27, the second 0.58 s later: likeness 0.10
+   known phr_b_13 10 May 2020 05:12:42, the second 0.24 s later: likeness 0.09
+   known phr_b_13 03 Jun 2020 04:16:29, the second 0.35 s later: likeness 0.04
+   known phr_b_13 03 Jun 2020 04:25:22, the second 0.48 s later: likeness 0.10
+   known phr_b_13 03 Jun 2020 05:59:52, the second 0.12 s later: likeness 0.17
+   known phr_b_13 03 Jun 2020 06:38:03, the second 0.23 s later: likeness 0.19
+   known phr_b_13 03 Jun 2020 07:24:40, the second 0.23 s later: an echo of the first
+   known phr_b_13 12 Jun 2020 03:03:44, the second 0.37 s later: likeness 0.23
+   known phr_b_13 12 Jun 2020 03:24:10, the second 0.36 s later: likeness 0.02
+   known phr_b_13 12 Jun 2020 03:24:46, the second 1.72 s later: likeness 0.32
+   test  phr_b_15 06 Mar 2023 09:58:41, the second 0.85 s later: likeness 0.04
+   test  phr_b_15 06 Mar 2023 11:07:08, the second 0.18 s later: an echo of the first
+   test  phr_b_15 06 Mar 2023 13:46:32, the second 0.49 s later: likeness 0.06
+   test  phr_b_15 06 May 2023 14:05:43, the second 0.15 s later: an echo of the first
+   test  phr_b_15 03 Jun 2023 03:43:05, the second 0.12 s later: likeness 0.32
+   test  phr_b_16 15 Mar 2024 10:34:14, the second 0.28 s later: likeness 0.26
+   test  phr_b_16 26 Jun 2024 21:46:31, the second 0.15 s later: likeness 0.24
+   known: 12 pairs, 1 alike, 4 between, 7 not alike
+   test: 5 pairs, 2 alike, 1 between, 2 not alike
+   all: 17 pairs, 3 alike, 5 between, 9 not alike
+   for comparison, calls an hour or more apart: 9 alike, 61 between, 2442 not alike of 2512
+
+C. A FAULT OF THE PLAN. The pulses of a head repeat at twice and three times the spacing. If that is later than 6.6 ms, the third pulse stands in the fingerprint and brings some of the voice with it. plant.py could not see that, because its made calls end their voice at 6.6 ms. The same rules with a fingerprint from 10.4 ms on
+   known  rule 1: 80 of 100 steady, 0.4 of 100 by chance, HELD. Rule 2: 0.73 (0.62 to 0.83; 0.63 to 0.82), HELD. Rule 3: 0.70 (0.65 to 0.75; 0.65 to 0.75), evened out 0.66, HELD. Rule 4: place 70 (61 to 85; 61 to 78), spacing 86 (71 to 93; 76 to 94), HELD
+   test   rule 1: 79 of 100 steady, 0.3 of 100 by chance, HELD. Rule 2: 0.48 (0.26 to 0.74; 0.27 to 0.72), NOT HELD. Rule 3: 0.66 (0.58 to 0.72; 0.59 to 0.73), evened out 0.68, HELD. Rule 4: place 69 (48 to 88; 53 to 84), spacing 100 (100 to 100; 100 to 100), NOT HELD
+
+D. HOW MUCH OF A FINGERPRINT IS ONE SINGLE COPY? Share of its energy within .5 ms of its highest place, steady calls; and how long it lives: of the pairs of calls that far apart, how many are alike
+   phr_a_04: one copy holds 17 of 100 in the middle, 672 calls. Alike: 60 of 100 (205) at .5 to 5 s, 34 of 100 (216) at 5 to 10 s, 19 of 100 (336) at 10 to 20 s, 7 of 100 (1025) at 20 to 60 s
+   phr_b_13: one copy holds 38 of 100 in the middle, 767 calls. Alike: 71 of 100 (138) at .5 to 5 s, 58 of 100 (135) at 5 to 10 s, 57 of 100 (171) at 10 to 20 s, 35 of 100 (395) at 20 to 60 s
+   phr_b_08: one copy holds 31 of 100 in the middle, 22 calls. Alike: - (3) at .5 to 5 s, - (2) at 5 to 10 s, - (1) at 10 to 20 s, 20 of 100 (10) at 20 to 60 s
+   phr_b_09: one copy holds 33 of 100 in the middle, 36 calls. Alike: 85 of 100 (13) at .5 to 5 s, 94 of 100 (17) at 5 to 10 s, 62 of 100 (32) at 10 to 20 s, 33 of 100 (120) at 20 to 60 s
+   phr_b_15: one copy holds 42 of 100 in the middle, 231 calls. Alike: 89 of 100 (38) at .5 to 5 s, 75 of 100 (32) at 5 to 10 s, 56 of 100 (45) at 10 to 20 s, 49 of 100 (99) at 20 to 60 s
+   phr_b_16: one copy holds 38 of 100 in the middle, 385 calls. Alike: 65 of 100 (69) at .5 to 5 s, 53 of 100 (59) at 5 to 10 s, 43 of 100 (75) at 10 to 20 s, 26 of 100 (227) at 20 to 60 s
+
+E. IS THE ECHO BLIND, SO THAT EVERY PLACE SOUNDS THE SAME? Share of pairs that are alike
+   known  two calls of one encounter, 3 to 10 minutes apart: 225 of 7780, 3 of 100. Two voices up to 20 s apart: 16 of 68. Two voices 20 to 60 s apart: 9 of 112
+   test   two calls of one encounter, 3 to 10 minutes apart: 127 of 2034, 6 of 100. Two voices up to 20 s apart: 9 of 17. Two voices 20 to 60 s apart: 5 of 40
+
+F. IS THE TEST WORSE THAN THE KNOWN SOUND, OR ONLY SMALLER? Rule 2, whole encounters drawn by lot, 4000 draws
+   known 0.78, test 0.47, known less test 0.31 (0.07 to 0.54)
+
+G. TWO VOICES, ONE PLACE. All clear spacings within 90 s around, in ms, with the seconds from the first call of the pair
+   known phr_a_04 18 Jun 2011 09:37:43  2.14 then 2.30, likeness of the echoes 0.32, of the rows 0.09 | -11 s 2.24, +0 s 2.14, +5 s 2.30, +68 s 2.18
+   known phr_a_04 06 Jul 2011 18:58:11  2.88 then 3.20, likeness of the echoes 0.30, of the rows 0.13 | -75 s 2.90, -15 s 3.00, -12 s 3.04, +0 s 2.88, +3 s 2.94, +6 s 3.20, +9 s 2.92, +13 s 2.92, +16 s 2.92, +27 s 2.58, +42 s 2.56
+   known phr_a_04 06 Jul 2011 18:58:17  3.20 then 2.92, likeness of the echoes 0.36, of the rows 0.18 | -80 s 2.90, -20 s 3.00, -17 s 3.04, -6 s 2.88, -2 s 2.94, +0 s 3.20, +4 s 2.92, +7 s 2.92, +10 s 2.92, +21 s 2.58, +37 s 2.56
+   known phr_a_04 06 Jul 2011 18:58:17  3.20 then 2.92, likeness of the echoes 0.32, of the rows 0.16 | -80 s 2.90, -20 s 3.00, -17 s 3.04, -6 s 2.88, -2 s 2.94, +0 s 3.20, +4 s 2.92, +7 s 2.92, +10 s 2.92, +21 s 2.58, +37 s 2.56
+   known phr_a_04 06 Jul 2011 18:58:17  3.20 then 2.92, likeness of the echoes 0.32, of the rows 0.15 | -80 s 2.90, -20 s 3.00, -17 s 3.04, -6 s 2.88, -2 s 2.94, +0 s 3.20, +4 s 2.92, +7 s 2.92, +10 s 2.92, +21 s 2.58, +37 s 2.56
+   known phr_b_13 10 May 2020 05:10:54  3.02 then 2.82, likeness of the echoes 0.38, of the rows 0.12 | -9 s 3.04, +0 s 3.02, +14 s 3.38, +19 s 2.82, +20 s 3.34, +45 s 2.82, +46 s 2.72
+   known phr_b_13 10 May 2020 05:10:54  3.02 then 3.34, likeness of the echoes 0.28, of the rows 0.08 | -9 s 3.04, +0 s 3.02, +14 s 3.38, +19 s 2.82, +20 s 3.34, +45 s 2.82, +46 s 2.72
+   known phr_b_13 10 May 2020 05:11:13  2.82 then 3.34, likeness of the echoes 0.41, of the rows 0.03 | -28 s 3.04, -19 s 3.02, -5 s 3.38, +0 s 2.82, +1 s 3.34, +26 s 2.82, +27 s 2.72, +81 s 3.20, +85 s 3.22, +90 s 3.20
+   known phr_b_13 03 Jun 2020 02:29:12  3.12 then 4.58, likeness of the echoes 0.41, of the rows 0.61 | +0 s 3.12, +3 s 3.12, +10 s 4.58
+   known phr_b_13 03 Jun 2020 02:29:15  3.12 then 4.58, likeness of the echoes 0.37, of the rows 0.69 | -3 s 3.12, +0 s 3.12, +7 s 4.58
+   known phr_b_13 03 Jun 2020 04:28:25  2.96 then 3.98, likeness of the echoes 0.42, of the rows 0.10 | -40 s 3.02, +0 s 2.96, +16 s 3.98
+   known phr_b_13 03 Jun 2020 07:42:47  2.02 then 3.58, likeness of the echoes 0.32, of the rows 0.08 | +0 s 2.02, +15 s 3.58
+   known phr_b_13 12 Jun 2020 00:09:08  2.94 then 2.66, likeness of the echoes 0.62, of the rows 0.43 | +0 s 2.94, +9 s 2.66, +38 s 2.96, +84 s 3.68
+   known phr_b_13 12 Jun 2020 00:38:05  1.96 then 2.20, likeness of the echoes 0.39, of the rows 0.17 | +0 s 1.96, +4 s 2.20, +10 s 2.02, +22 s 2.06, +39 s 2.04, +43 s 2.02, +46 s 2.04
+   known phr_b_13 12 Jun 2020 00:38:09  2.20 then 2.02, likeness of the echoes 0.45, of the rows 0.20 | -4 s 1.96, +0 s 2.20, +6 s 2.02, +18 s 2.06, +35 s 2.04, +38 s 2.02, +42 s 2.04
+   known phr_b_13 12 Jun 2020 03:05:21  3.78 then 2.06, likeness of the echoes 0.39, of the rows 0.01 | +0 s 3.78, +20 s 2.06, +51 s 2.98
+   known: 16 pairs in 6 encounters
+   test  phr_b_15 06 May 2023 14:05:59  4.08 then 2.30, likeness of the echoes 0.64, of the rows 0.15 | -82 s 3.40, -16 s 2.40, +0 s 4.08, +6 s 4.02, +14 s 2.30
+   test  phr_b_15 06 May 2023 14:06:05  4.02 then 2.30, likeness of the echoes 0.42, of the rows 0.09 | -88 s 3.40, -22 s 2.40, -6 s 4.08, +0 s 4.02, +8 s 2.30
+   test  phr_b_15 03 Jun 2023 03:42:31  2.44 then 2.26, likeness of the echoes 0.70, of the rows 0.19 | +0 s 2.44, +11 s 2.40, +13 s 2.40, +16 s 2.26, +34 s 2.52
+   test  phr_b_15 03 Jun 2023 03:42:48  2.26 then 2.52, likeness of the echoes 0.59, of the rows 0.07 | -16 s 2.44, -5 s 2.40, -4 s 2.40, +0 s 2.26, +18 s 2.52
+   test  phr_b_16 28 Feb 2024 22:36:24  4.12 then 4.32, likeness of the echoes 0.27, of the rows 0.37 | +0 s 4.12, +11 s 4.32
+   test  phr_b_16 26 May 2024 09:29:31  4.10 then 3.16, likeness of the echoes 0.36, of the rows 0.05 | -22 s 4.10, +0 s 4.10, +18 s 3.16, +22 s 4.04
+   test  phr_b_16 26 May 2024 09:29:49  3.16 then 4.04, likeness of the echoes 0.69, of the rows 0.01 | -39 s 4.10, -18 s 4.10, +0 s 3.16, +5 s 4.04
+   test  phr_b_16 26 Jun 2024 21:25:56  3.34 then 2.82, likeness of the echoes 0.39, of the rows 0.18 | +0 s 3.34, +9 s 2.82
+   test  phr_b_16 26 Jun 2024 22:47:16  3.92 then 4.46, likeness of the echoes 0.26, of the rows 0.19 | +0 s 3.92, +15 s 4.46, +47 s 3.92
+   test: 9 pairs in 6 encounters
+
+H. A FAULT OF THE LIST. The finder behind calls.csv added up energy in too few digits, found by @GusevV1987 in #2975. With the fault mended 29 of the calls behind #3086 are not found again (fell-out.csv), 25 of them on the known recorders, 2 in the test and 2 at other places. The same rules without them
+   known  25 calls and 79 pairs less. Rule 1: 85 of 100 steady, HELD. Rule 2: 0.78 (0.71 to 0.88; 0.70 to 0.87), 189 and 67 pairs, HELD. Rule 3: 0.72 (0.66 to 0.76; 0.67 to 0.76), evened out 0.67, HELD. Rule 4: place 68 (61 to 83; 60 to 77), spacing 86 (71 to 93; 76 to 94), HELD
+   test   2 calls and 14 pairs less. Rule 1: 84 of 100 steady, HELD. Rule 2: 0.47 (0.26 to 0.72; 0.27 to 0.71), 51 and 17 pairs, NOT HELD. Rule 3: 0.70 (0.64 to 0.75; 0.62 to 0.77), evened out 0.70, HELD. Rule 4: place 77 (64 to 88; 64 to 89), spacing 100 (100 to 100; 100 to 100), HELD

@@ -6,6 +6,8 @@
 
 *Name corrected on 22 December 2026: this page first called station BLE by the wrong name, "Blake Spur". ADEON calls it Blake Escarpment. Nothing else changed.*
 
+*26 December 2026: [T-3213](blake-calls.md) searched the same place without asking for any rhythm, for the calls that a search for slow ends misses.*
+
 ![Click times of 26 runs, one row each. Most have 7 to 12 evenly spaced clicks and a longer last gap. Four rows are hollow.](../../experiments/adeon-codas.png)
 
 The 26 runs that stood out by eye. The four hollow rows come from encounters shared with development dates and are not scored. 384 and 705 are the two recorders.

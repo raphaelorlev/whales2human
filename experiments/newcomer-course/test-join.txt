@@ -1,0 +1,14 @@
+THE TEST, to the middle of the hunters         towards the hunters -0.06 m/s (-0.23 to +0.08), widened -0.30 to +0.14, common way +0.95; 120 newcomers, 24 days worth 10.1
+THE TEST, to the nearest hunter                towards the hunters -0.07 m/s (-0.25 to +0.08), widened -0.33 to +0.15, common way +0.96; 120 newcomers, 24 days worth 9.7
+  VERDICT: GOING TO THE HUNTERS AT 0.30 m/s OR MORE IS RULED OUT
+no vote:
+  middle, within 1.5 km                        towards the hunters -0.18 m/s (-0.34 to -0.05), widened -0.41 to -0.00, common way +1.11; 57 newcomers, 20 days worth 10.8
+  middle, beyond 1.5 km                        towards the hunters +0.05 m/s (-0.29 to +0.31), widened -0.50 to +0.47, common way +0.79; 63 newcomers, 14 days worth 7.0
+  middle, all seasons together, no test        towards the hunters -0.03 m/s (-0.15 to +0.08), widened -0.18 to +0.11, common way +0.80; 211 newcomers, 45 days worth 21.7
+  nearest, within 1.5 km                       towards the hunters -0.16 m/s (-0.34 to -0.04), widened -0.41 to +0.01, common way +1.00; 66 newcomers, 22 days worth 9.7
+  nearest, beyond 1.5 km                       towards the hunters +0.08 m/s (-0.27 to +0.31), widened -0.50 to +0.47, common way +0.87; 54 newcomers, 13 days worth 7.0
+  nearest, all seasons together, no test       towards the hunters -0.02 m/s (-0.15 to +0.09), widened -0.18 to +0.13, common way +0.79; 211 newcomers, 45 days worth 20.7
+  middle, hunters 200 m deeper                 towards the hunters +0.04 m/s (-0.15 to +0.19), widened -0.25 to +0.28, common way +0.85; 79 newcomers, 14 days worth 5.8
+  middle, hunters 30 degrees away and more     towards the hunters -0.07 m/s (-0.36 to +0.14), widened -0.51 to +0.25, common way +0.86; 92 newcomers, 18 days worth 8.1
+  middle, and a common drift from the recorder towards the hunters -0.04 m/s (-0.18 to +0.10), widened -0.24 to +0.15, common way +0.95; 120 newcomers, 24 days worth 10.1
+  nearest, one hunter only                     towards the hunters -0.08 m/s (-0.25 to +0.06), widened -0.30 to +0.11, common way +1.02; 55 newcomers, 22 days worth 14.1

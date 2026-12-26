@@ -1,0 +1,9 @@
+# Can unresolved bearings reverse the held-field sound gain?
+
+@alitsvin with Codex for [#3144](https://github.com/DenisSergeevitch/whales2human/pull/3144). Previous [acceptance bounds](id-centre-agree3137.md) left 70 bearings unresolved. Here freeze the shared [outside models](id-bandcopy-out3137-plan.md) on the 235 prior-only triples. I know the counts (121 represented, 44 outside, 70 unresolved). No resolved performance or sensitivity results have been examined for this test.
+
+Use the same held-field predictions, outside = 1, for context alone and context plus sound. Each row contributes natural-log loss of context minus that of the augmented model, so positive favors adding sound. Verify one prediction per row, train/test field and file separation and no unresolved training rows. Report resolved-only support and mean losses by field and pooled, including fields without any known outside cases.
+
+For each possible number k of additional outside labels, from zero to all unresolved, assign k rows to outside and the rest to represented. Keep predictions fixed. Start from all unresolved represented and sum the k smallest or largest changes in gain to obtain the exact minimum or maximum over all binary completions. Divide by the full scope size. Verify via a separate cardinality recurrence. Report every k per field and pooled, including all-represented and all-outside extremes. The pooled allocation is unrestricted across fields.
+
+If there is a positive resolved-only gain, test whether it stays strictly positive under every completion. A nonpositive lower bound anywhere defeats that robustness prediction. Otherwise report whether a positive gain is possible. These hypothetical labels need not respect a physical source model. No refitting, threshold search, caller, recipient, behavior or deployment claims. Independent resolution of ambiguous directions would be necessary next.

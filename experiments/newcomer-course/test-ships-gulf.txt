@@ -1,0 +1,26 @@
+new whales: 83, likeness +0.411. Two whales of one recording: 472 pairs, likeness +0.295
+READING 1, new whales and those heard before them
+    180 s, 21 pairs in 13 passages                       +0.03 (-0.23 to +0.30), as high as the whales in 0.1%
+        passages drawn again: 95% below 5.5%
+        no vote, every passage alike                     +0.07 (-0.21 to +0.33), as high as the whales in 0.7%
+        no vote, without AEON2ECS-507, 6 pairs           -0.07 (-0.35 to +0.19), as high as the whales in 0.0%
+        no vote, without AEON4-504, 3 pairs              +0.07 (-0.22 to +0.34), as high as the whales in 1.0%
+        no vote, without AEON4JOB-929, 6 pairs           +0.01 (-0.26 to +0.27), as high as the whales in 0.1%
+        no vote, without AEON5WIB-696, 6 pairs           +0.12 (-0.15 to +0.38), as high as the whales in 1.4%
+    360 s, 10 pairs in 10 passages                       +0.23 (-0.02 to +0.48), as high as the whales in 8.2%
+        passages drawn again: 95% below 33.8%
+        no vote, every passage alike                     +0.24 (-0.02 to +0.48), as high as the whales in 9.6%
+        no vote, without AEON2ECS-507, 2 pairs           +0.19 (-0.08 to +0.44), as high as the whales in 4.4%
+        no vote, without AEON4-504, 2 pairs              +0.26 (-0.00 to +0.51), as high as the whales in 11.3%
+        no vote, without AEON4JOB-929, 2 pairs           +0.32 (+0.08 to +0.55), as high as the whales in 23.7%
+        no vote, without AEON5WIB-696, 4 pairs           +0.15 (-0.13 to +0.41), as high as the whales in 2.4%
+    BY THE RULE: NO VERDICT, TOO FEW SHIPS
+READING 2, two whales heard at the same time
+        no vote, every passage alike                     +0.42 (+0.33 to +0.51), as high as the whales in 99.7%
+        no vote, without AEON2ECS-507, 11 stretches      +0.37 (+0.27 to +0.47), as high as the whales in 93.0%
+        no vote, without AEON4-504, 13 stretches         +0.37 (+0.27 to +0.46), as high as the whales in 91.1%
+        no vote, without AEON4JOB-929, 15 stretches      +0.42 (+0.32 to +0.50), as high as the whales in 99.5%
+        no vote, without AEON5WIB-696, 14 stretches      +0.36 (+0.26 to +0.47), as high as the whales in 90.6%
+    53 stretches in 30 passages, 0.87 degrees a minute   +0.38 (+0.27 to +0.47), as high as the whales in 94.5%
+        passages drawn again: 95% below 100.0%
+    BY THE RULE: A TURN STAYS POSSIBLE

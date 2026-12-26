@@ -1,0 +1,26 @@
+B line, recent A lines, preceding A line, gap ms, local label
+332 [331] 330 50.493 different
+346 [345] 344 886.016 different
+387 [386] 385 67.062 different
+401 [400] 399 197.894 different
+499 [498] 497 249.100 different
+744 [743] 742 162.747 different
+961 [960] 959 52.033 different
+978 [977] 976 160.480 different
+982 [981] 980 97.030 different
+Unique P-only A lines 60
+A preceded within second 362
+A starts 2353
+P-only members 1555
+above one second 0
+event C alone 55
+event first on tag 2
+first on tag 21
+unique A different 59
+unique A same 1
+within gaps 10908
+events members 959 100565
+P only, R only, both 1555 0 14589
+P only, R only, both 9 0 249
+959 P 0.05313799 R 0.05426573 R/P 1.021223
+581 P 0.04177576 R 0.04199339 R/P 1.005209

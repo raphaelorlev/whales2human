@@ -1,0 +1,24 @@
+1. How safe is the lower end?
+  the planned score: slope +0.73, lower end drawn +0.256, widened with nine sets of random numbers -0.011 to +0.020, middle +0.011, above 0 in 8 of 9. Days turned round at random reach as much in 1.23%
+  without days of other animals: slope +0.72, lower end drawn +0.225, widened with nine sets of random numbers -0.079 to -0.014, middle -0.043, above 0 in 0 of 9. Days turned round at random reach as much in 1.75%
+  whole velocity: slope +0.43, lower end drawn +0.239, widened with nine sets of random numbers +0.128 to +0.151, middle +0.139, above 0 in 9 of 9. Days turned round at random reach as much in 0.02%
+  the five days that count most: ble20180910 29% of the weight, slope +1.05, ble20180911 24% of the weight, slope +1.01, ble20181004 7% of the weight, slope +0.48, ble20181006 7% of the weight, slope +0.66, ble20200615 6% of the weight, slope -0.07
+  without the 2 heaviest                                           +0.39 (+0.05 to +0.72), widened -0.12 to +0.90, 22 of 31 days above 0, worth 10.3
+  without the 3 heaviest                                           +0.37 (-0.03 to +0.79), widened -0.24 to +1.02, 21 of 30 days above 0, worth 9.8
+2. Whales of other days did not give 0. Is it the usual velocity of that season?
+  the usual velocity itself, beside base and instrument            +0.87 (+0.21 to +1.13), widened -0.28 to +1.32, 23 of 33 days above 0, worth 2.9
+  neighbours, with the usual velocity in the base                  +1.93 (+1.07 to +2.19), widened +0.59 to +2.34, 29 of 33 days above 0, worth 3.9
+  the same, whole velocity                                         +1.00 (+0.71 to +1.08), widened +0.54 to +1.12, 30 of 33 days above 0, worth 4.1
+   weights of base and usual velocity from the other days of the test itself, since the usual velocity of one season need not count as much in another
+  neighbours, without the usual velocity                           +0.55 (+0.25 to +0.76), widened +0.10 to +0.87, 26 of 33 days above 0, worth 5.9
+  neighbours, with the usual velocity in the base                  +0.53 (+0.23 to +0.76), widened +0.08 to +0.87, 26 of 33 days above 0, worth 6.0
+  the usual velocity, with the neighbours in the base              +0.69 (+0.09 to +1.01), widened -0.19 to +1.16, 18 of 33 days above 0, worth 6.1
+  strangers, 20 draws together                                     +0.28 (+0.15 to +0.36), widened +0.09 to +0.39, 21 of 33 days above 0, worth 6.6
+  neighbours less strangers +0.45 (-0.02 to +0.68)
+3. All three seasons and four places together, every day foretold with weights from all other days. The first season chose the method, so this is a summary and no test
+  away from the recorder                                           +0.62 (+0.35 to +0.81), widened +0.27 to +0.87, 41 of 56 days above 0, worth 12.9
+  the same: slope +0.62, lower end drawn +0.356, widened with nine sets of random numbers +0.263 to +0.278, middle +0.272, above 0 in 9 of 9. Days turned round at random reach as much in 0.01%
+  without days of other animals: slope +0.64, lower end drawn +0.378, widened with nine sets of random numbers +0.281 to +0.300, middle +0.290, above 0 in 9 of 9. Days turned round at random reach as much in 0.01%
+  without the 2 heaviest                                           +0.50 (+0.24 to +0.79), widened +0.17 to +0.87, 39 of 54 days above 0, worth 19.9
+  no day heavier than the tenth heaviest                           +0.51 (+0.28 to +0.75), widened +0.23 to +0.80, 41 of 56 days above 0, worth 25.2
+  squared error that goes away                                     +2.6% (+1.0% to +4.1%), widened +0.6% to +4.5%, 36 of 56 days above 0, worth 17.6

@@ -1,0 +1,50 @@
+S19A
+independent decisions and probabilities within 1e-10 1468
+oracle short, rest, common shifts -0.001228828 -0.002035665 -0.001228828
+oracle separate gain, common gain, difference +0.000007947 +0.000006965 +0.000000981
+1 as entrant, incumbent or neither [('entrant', 8), ('incumbent', 6), ('neither', 5)]
+entry and other: line tag number previous numbers (last same line, lag) first-third
+  (1481, 'sw078c', 4, [2, 3], None, True) to (1354, 'sw078a', 3, [1, 2, 3], (1351, '3.4676'), False) usual, together, other (issue, outcome) 0 4 None
+    prior line, number, lag on each recorder 1478 2 3.7386 1350 1 3.7272 usual, together 1 5
+    prior line, number, lag on each recorder 1479 2 0.6889 1352 2 0.6783 usual, together 1 5
+    prior line, number, lag on each recorder 1480 3 0.2680 1353 1 0.2581 usual, together 1 6
+  (2095, 'sw090a', 3, [4, 5], None, True) to (2380, 'sw090b', 4, [2, 3, 4], (2378, '4.4084'), False) usual, together, other (issue, outcome) 1 5 None
+    prior line, number, lag on each recorder 2092 5 4.8203 2377 3 4.8210 usual, together 0 5
+    prior line, number, lag on each recorder 2093 4 4.4082 2378 4 4.4084 usual, together 0 5
+    prior line, number, lag on each recorder 2094 5 0.3043 2379 3 0.3047 usual, together 0 4
+  (2176, 'sw090a', 1, [2, 3], None, True) to (2463, 'sw090b', 2, [2, 3], (2461, '4.1021'), False) usual, together, other (issue, outcome) 1 5 (2462, 0)
+    prior line, number, lag on each recorder 2173 3 4.3006 2460 3 4.3013 usual, together 0 4
+    prior line, number, lag on each recorder 2174 2 4.1023 2461 2 4.1021 usual, together 0 17
+    prior line, number, lag on each recorder 2175 2 1.2005 2462 3 1.2011 usual, together 1 5
+changed outcome, line, slot, delay, same block [(1238, 1, '0.0000', True), (1239, 2, '3.3541', True), (1240, 1, '4.0299', True)]
+  through click 2 1257 short vs rest 7/725 6/532 hits [635, 744, 823, 861, 905, 917, 1116, 1239, 1481, 1500, 1779, 2176, 3173]
+  through click 3 1127 short vs rest 4/719 6/408 hits [635, 823, 905, 917, 1116, 1239, 1500, 1779, 2176, 3173]
+  through click -1 1033 short vs rest 4/712 4/321 hits [635, 823, 905, 917, 1116, 1239, 2176, 3173]
+omit March 2 3/524 6/535
+FORK tags 1/203 2/199
+S01
+independent decisions and probabilities within 1e-10 1207
+oracle short, rest, common shifts +0.000669967 -0.001329019 -0.001299633
+oracle separate gain, common gain, difference +0.000007568 +0.000005530 +0.000002038
+1 as entrant, incumbent or neither [('entrant', 6), ('incumbent', 4), ('neither', 2)]
+entry and other: line tag number previous numbers (last same line, lag) first-third
+  (1505, 'sw078c', 4, [2, 3], None, True) to (1370, 'sw078a', 3, [1, 2, 3], (1367, '3.4676'), False) usual, together, other (issue, outcome) 0 4 None
+    prior line, number, lag on each recorder 1502 2 3.7386 1366 1 3.7272 usual, together 1 5
+    prior line, number, lag on each recorder 1503 2 0.6889 1368 2 0.6783 usual, together 1 5
+    prior line, number, lag on each recorder 1504 3 0.2680 1369 1 0.2581 usual, together 1 6
+  (2129, 'sw090a', 3, [4, 5], None, True) to (2414, 'sw090b', 4, [2, 3, 4], (2412, '4.4084'), False) usual, together, other (issue, outcome) 1 5 None
+    prior line, number, lag on each recorder 2126 5 4.8203 2411 3 4.8210 usual, together 0 5
+    prior line, number, lag on each recorder 2127 4 4.4082 2412 4 4.4084 usual, together 0 5
+    prior line, number, lag on each recorder 2128 5 0.3043 2413 3 0.3047 usual, together 0 4
+  (2210, 'sw090a', 1, [2, 3], None, True) to (2498, 'sw090b', 2, [2, 3], (2496, '4.1021'), False) usual, together, other (issue, outcome) 1 5 (2497, 0)
+    prior line, number, lag on each recorder 2207 3 4.3006 2495 3 4.3013 usual, together 0 4
+    prior line, number, lag on each recorder 2208 2 4.1023 2496 2 4.1021 usual, together 0 17
+    prior line, number, lag on each recorder 2209 2 1.2005 2497 3 1.2011 usual, together 1 5
+changed outcome, line, slot, delay, same block [(1251, 1, '0.0000', True), (1252, 1, '1.2274', True), (1253, 2, '3.3541', True)]
+  through click 2 1038 short vs rest 3/588 3/450 hits [1253, 1505, 1524, 1809, 2210, 2813]
+  through click 3 939 short vs rest 2/584 3/355 hits [1253, 1524, 1809, 2210, 2813]
+  through click -1 861 short vs rest 2/578 1/283 hits [1253, 2210, 2813]
+omit March 2 4/485 5/501
+FORK tags 1/205 2/203
+offset, matches, labels 0 1193 [((0, 0), 1182), ((1, 0), 1), ((1, 1), 10)]
+offset, matches, labels 7446.3 1193 [((0, 0), 1182), ((1, 0), 1), ((1, 1), 10)]

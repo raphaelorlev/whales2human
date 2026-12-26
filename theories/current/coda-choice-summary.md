@@ -10,6 +10,8 @@ A *coda* is a short sequence of clicks. Some studies group codas by count alone.
 
 ## Which prediction are you testing?
 
+At a later decision point, [T-3148](sixth-after-six.md) asks whether B continues after click five. Adding whether A reached six to B’s prefix and history reduced mean squared error by .000165 on seven reused dates, below the .005 target.
+
 | Prediction | What the comparison showed | What limits the answer |
 | --- | --- | --- |
 | B copies the opening | In [T-15](../failed/count-copy.md), B repeated its own count in 28 of 38 disagreements and matched A in six. | Only the first half-second counted. Whole calls could match even when their openings differed. |

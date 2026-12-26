@@ -1,0 +1,249 @@
+table,recorder,start,minutes,height_deg,bearing_deg,signed_height_deg,upside_down,height_bad,bearing_bad,doubtful,reference_height,reference_bearing,method,matched_minutes,matched_days,depth_m_n,depth_m_days,depth_m_q25,depth_m_median,depth_m_q75,depth_m_status,range_ratio_n,range_ratio_days,range_ratio_q25,range_ratio_median,range_ratio_q75,range_ratio_status,bearing_deg_n,bearing_deg_days,mirror,turn,bearing_deg_q25,bearing_deg_median,bearing_deg_q75,bearing_deg_status
+start-stop/array.json,2022,00000000,9354,2.0799,0.848,2.0799,0,0,0,no,2,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/array.json,2023,00000000,8886,1.1743,0.7959,1.1743,0,0,0,no,1,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/array.json,2024,00000000,5860,0.4204,1.13,0.4204,0,0,0,no,0,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,WIL2020-371,00000000,318,5.6487,1.2984,5.6487,0,0,0,no,5,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,WIL2020-371,00000000,318,8.7721,1.6889,8.7721,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,AE22023-705,00000000,962,0.7582,0.2075,0.7582,0,0,0,no,1,0,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,BLE2018-384,00000000,6385,7.031,0.9627,7.031,0,0,0,no,7,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,BLE2018-384,00000000,6385,7.031,0.9627,7.031,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,BLE2018-384,00000000,6385,1.8118,0.3203,1.8118,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,BLE2018-384,20191003,2192,7.2433,0.7997,7.2433,0,0,0,no,7,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,BLE2018-384,20191003,2192,7.2433,0.7997,7.2433,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,BLE2018-384,20191003,2192,5.9129,0.9233,5.9129,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,BLE2018-384,20191028,3184,10.6223,1.1831,10.6223,0,1,0,yes,11,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,BLE2018-384,20191028,3184,10.6223,1.1831,10.6223,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,BLE2018-384,20191028,3184,13.7087,1.5267,13.7087,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,BLE2018-384,20191105,1039,18.5479,0.6636,18.5479,0,1,0,yes,19,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,BLE2018-384,20191105,1039,18.5479,0.6636,18.5479,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,BLE2018-384,20191105,1039,22.5361,0.4526,22.5361,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,BLE2019-705,00000000,10549,7.6169,0.7721,7.6169,0,0,0,no,7,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,BLE2019-705,00000000,10549,7.6169,0.7721,7.6169,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,BLE2019-705,00000000,10549,1.0773,0.2017,1.0773,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,CHB2019-706,00000000,101,2.7175,0.5449,2.7175,0,0,0,no,3,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,CHB2019-706,00000000,101,2.7175,0.5449,2.7175,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,CHB2019-706,00000000,101,1.3917,0.4802,1.3917,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,HAT2019-378,00000000,1221,15.8666,6.8012,15.8666,0,1,1,yes,16,7,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,HAT2019-378,00000000,1221,15.8666,6.8012,15.8666,0,1,1,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,HAT2019-378,00000000,1221,26.3529,16.1035,26.3529,0,1,1,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,JAX2020-495,00000000,891,0.7972,0.6591,0.7972,0,0,0,no,1,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,JAX2020-495,00000000,891,0.7972,0.6591,0.7972,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,JAX2020-495,00000000,891,0.0451,0.3471,0.0451,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,SAV2018-509,00000000,1529,5.4751,0.5215,5.4751,0,0,0,no,5,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,SAV2018-509,00000000,1529,5.4751,0.5215,5.4751,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,SAV2018-509,00000000,1529,1.4979,0.2832,1.4979,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,SAV2019-679,00000000,604,9.1096,2.1746,9.1096,0,0,0,no,9,2,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,SAV2019-679,00000000,604,9.1096,2.1746,9.1096,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,SAV2019-679,00000000,604,3.645,0.604,3.645,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,VAC2019-510,00000000,1738,4.376,1.5905,8.1369,1,0,0,no,4,2,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,VAC2019-510,00000000,1738,4.376,1.5905,8.1369,1,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,VAC2019-510,00000000,1738,0.0522,1.0332,0.0522,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,WIL2018-504,00000000,745,5.1593,0.7308,5.1593,0,0,0,no,5,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,WIL2018-504,00000000,745,5.1593,0.7308,5.1593,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,WIL2018-504,00000000,745,12.6743,1.3117,12.6743,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,WIL2019-532,00000000,120,12.6289,1.3666,12.6289,0,1,0,yes,12,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,WIL2019-532,00000000,120,12.6289,1.3666,12.6289,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,WIL2019-532,00000000,120,13.5194,2.1176,13.5194,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,WIL2019-532,20200406,153,5.3643,1.2078,5.3643,0,0,0,no,6,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,WIL2019-532,20200406,153,5.3643,1.2078,5.3643,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,WIL2019-532,20200406,153,7.1762,1.776,7.1762,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,CHB2018-507,00000000,52,8.5177,1.1494,8.5177,0,0,0,no,8,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,CHB2018-507,00000000,52,3.0821,0.2353,3.0821,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,HAT2018-501,00000000,648,24.3135,9.3545,20.201,1,1,1,yes,24,10,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,HAT2018-501,00000000,648,0.0176,0.4561,0.0176,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,JAX2018-511,00000000,373,36.6434,19.5259,36.6434,0,1,1,yes,34,19,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,JAX2018-511,00000000,373,0.0189,0.0754,0.0189,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,VAC2018-510,00000000,965,3.0468,0.6087,5.1117,1,0,0,no,3,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,VAC2018-510,00000000,965,0.0101,0.4822,0.0101,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,VAC2018-510,20190317,2400,3.3901,1.3719,8.1284,1,0,0,no,3,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,VAC2018-510,20190317,2400,0.9134,0.2488,0.9134,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,BLE2017-501,00000000,1310,8.2345,0.9162,17.4635,1,0,0,no,8,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,BLE2017-501,00000000,1310,8.2345,0.9162,17.4635,1,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,BLE2017-501,00000000,1310,1.359,0.1435,1.359,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,BLE2018-508,00000000,11342,7.6693,0.586,7.6693,0,0,0,no,8,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,BLE2018-508,00000000,11342,7.6693,0.586,7.6693,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,BLE2018-508,00000000,11342,1.1999,0.9213,1.1999,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,SAV2018-505,00000000,404,1.5775,1.2025,1.5775,0,0,0,no,1,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,SAV2018-505,00000000,404,1.5775,1.2025,1.5775,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,SAV2018-505,00000000,404,3.121,0.5346,3.121,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,SAV2017-510,00000000,136,4.601,0.6737,4.601,0,0,0,no,5,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,SAV2017-510,00000000,136,4.601,0.6737,4.601,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,SAV2017-510,00000000,136,3.0192,0.1972,3.0192,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,WIL2018-379,00000000,1187,6.837,0.8071,6.837,0,0,0,no,7,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,WIL2018-379,00000000,1187,6.837,0.8071,6.837,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,WIL2018-379,00000000,1187,12.0878,1.8965,12.0878,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,WIL2017-511,00000000,211,1.7674,0.6915,1.7674,0,0,0,no,2,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,WIL2017-511,00000000,211,1.7674,0.6915,1.7674,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,WIL2017-511,00000000,211,20.7122,1.2976,20.7122,0,1,0,yes,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,WIL2017-511,20180524,160,3.7753,0.9802,3.7753,0,0,0,no,4,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,WIL2017-511,20180524,160,3.7753,0.9802,3.7753,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,WIL2017-511,20180524,160,7.6671,0.6704,7.6671,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,CHB2018-493,00000000,42,0.9798,1.0022,0.9798,0,0,0,no,5,2,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,CHB2018-493,00000000,42,0.9798,1.0022,0.9798,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,CHB2018-493,00000000,42,0.059,0.5725,0.059,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,CHB2017-507,00000000,21,0.6437,0.9258,0.6437,0,0,0,no,1,2,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,CHB2017-507,00000000,21,0.6438,0.9258,0.6438,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,CHB2017-507,00000000,21,0.02,1.1519,0.02,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,HAT2018-381,00000000,1214,5.2489,1.081,5.2489,0,0,0,no,5,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,HAT2018-381,00000000,1214,5.2489,1.081,5.2489,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,HAT2018-381,00000000,1214,0.2041,0.135,0.2041,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,HAT2017-509,00000000,162,2.0663,0.9067,2.0663,0,0,0,no,2,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,HAT2017-509,00000000,162,2.0663,0.9067,2.0663,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,HAT2017-509,00000000,162,0.1901,0.3788,0.1901,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,JAX2018-494,00000000,151,1.6754,0.6797,1.6754,0,0,0,no,2,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,JAX2018-494,00000000,151,1.6754,0.6797,1.6754,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,JAX2018-494,00000000,151,0.0348,0.5681,0.0348,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,JAX2017-504,00000000,132,1.9907,1.0556,2.366,1,0,0,no,2,1,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/calibration.json,JAX2017-504,00000000,132,1.9907,1.0556,2.366,1,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,JAX2017-504,00000000,132,0.0464,0.8436,0.0464,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+start-stop/others-array.json,VAC2018-506,00000000,28,5.6524,2.3638,5.6524,0,0,0,no,6,3,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+native-mast,VAC2018-506,00000000,28,0.0263,0.5541,0.0263,0,0,0,no,,,"unit rays from active minutes; physical turn and mirror, check.py:279–295",,,,,,,,,,,,,,,,,,,,,,
+adeon/heading-windows.csv,BLE2019-705,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",547,32,463,28,-48.525,-14.0,26.2,agrees,463,28,0.79622,0.86981,1.01126,agrees,547,32,-1,56,1.00045,1.42135,11.08626,agrees
+adeon/heading-windows.csv,CHB2019-706,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/heading-windows.csv,SAV2019-679,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/heading-windows.csv,WIL2019-532,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/heading-windows.csv,WIL2019-532,20200406,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/season-windows.csv,BLE2017-501,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",106,16,82,13,-7.15,15.2,42.35,agrees,82,13,0.95103,1.02064,1.08327,agrees,106,16,-1,74,1.35466,2.49431,3.67543,agrees
+adeon/season-windows.csv,BLE2018-508,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",327,13,249,12,5.8,37.2,120.6,agrees,249,12,0.89387,1.01112,1.09159,agrees,327,13,-1,134,1.50067,2.49055,28.40624,agrees
+adeon/season-windows.csv,WIL2017-511,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/season-windows.csv,WIL2017-511,20180524,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/season-windows.csv,WIL2018-379,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/season-minutes.csv,BLE2017-501,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",102,14,78,11,-19.0,1.25,41.825,agrees,78,11,0.97094,1.02652,1.10426,agrees,0,0,,,,,,unknown
+adeon/season-minutes.csv,BLE2018-508,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",332,12,260,11,-5.15,30.25,87.075,agrees,260,11,0.92028,1.03508,1.12077,agrees,0,0,,,,,,unknown
+adeon/season-minutes.csv,WIL2017-511,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/season-minutes.csv,WIL2017-511,20180524,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/season-minutes.csv,WIL2018-379,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/first-minutes.csv,BLE2018-384,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",269,25,211,22,-68.55,-16.6,40.25,agrees,211,22,0.82483,0.94195,1.10814,agrees,0,0,,,,,,unknown
+adeon/first-minutes.csv,BLE2018-384,20191003,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",120,4,94,4,-9.45,12.95,83.975,unknown,94,4,0.67543,0.97301,1.06375,unknown,0,0,,,,,,unknown
+adeon/first-minutes.csv,BLE2018-384,20191028,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",146,6,119,6,-132.1,-60.5,117.85,wrong,119,6,0.726,0.87042,1.24932,agrees,0,0,,,,,,unknown
+adeon/first-minutes.csv,BLE2018-384,20191105,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",1,1,1,1,243.7,243.7,243.7,unknown,1,1,1.46395,1.46395,1.46395,unknown,0,0,,,,,,unknown
+adeon/first-minutes.csv,SAV2018-509,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/first-minutes.csv,WIL2018-504,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/vertical-minutes.csv,BLE2019-705,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",535,30,460,28,-58.95,-24.35,17.175,agrees,460,28,0.82052,0.90651,1.03547,agrees,0,0,,,,,,unknown
+adeon/vertical-minutes.csv,CHB2019-706,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/vertical-minutes.csv,SAV2019-679,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/vertical-minutes.csv,WIL2019-532,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/vertical-minutes.csv,WIL2019-532,20200406,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/vertical-forecasts.csv,BLE2019-705,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute; fitted midpoint t−36 s, not a minute mean",163,11,132,11,-71.2,-18.05,19.475,agrees,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/vertical-forecasts.csv,CHB2019-706,00000000,,,,,,,,,,,"unknown: no published scan-track intervals; fitted midpoint t−36 s, not a minute mean",0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/vertical-forecasts.csv,SAV2019-679,00000000,,,,,,,,,,,"unknown: no published scan-track intervals; fitted midpoint t−36 s, not a minute mean",0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/heading-windows.csv,BLE2019-705,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",529,32,448,29,-48.8625,-13.025,26.575,agrees,448,29,0.8176,0.90223,1.03463,agrees,529,32,-1,56,0.95601,1.41329,11.24896,agrees
+adeon/corrected/heading-windows.csv,CHB2019-706,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/heading-windows.csv,SAV2019-679,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/heading-windows.csv,WIL2019-532,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/heading-windows.csv,WIL2019-532,20200406,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/season-windows.csv,BLE2017-501,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",105,16,81,13,-5.2,15.3,42.5,agrees,81,13,0.96796,1.03981,1.10028,agrees,105,16,-1,74,1.33632,2.40986,3.77668,agrees
+adeon/corrected/season-windows.csv,BLE2018-508,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",328,13,250,12,4.275,36.95,120.525,agrees,250,12,0.91009,1.03028,1.10747,agrees,328,13,-1,134,1.50209,2.51103,30.78635,agrees
+adeon/corrected/season-windows.csv,WIL2017-511,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/season-windows.csv,WIL2017-511,20180524,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/season-windows.csv,WIL2018-379,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/season-minutes.csv,BLE2017-501,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",102,14,78,11,-7.725,8.05,43.625,agrees,78,11,0.97094,1.02652,1.10426,agrees,0,0,,,,,,unknown
+adeon/corrected/season-minutes.csv,BLE2018-508,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",332,12,260,11,-0.525,31.7,94.1,agrees,260,11,0.92028,1.03508,1.12077,agrees,0,0,,,,,,unknown
+adeon/corrected/season-minutes.csv,WIL2017-511,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/season-minutes.csv,WIL2017-511,20180524,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/season-minutes.csv,WIL2018-379,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/first-minutes.csv,BLE2018-384,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",269,25,211,22,-57.65,-9.1,44.2,agrees,211,22,0.82483,0.94195,1.10814,agrees,0,0,,,,,,unknown
+adeon/corrected/first-minutes.csv,BLE2018-384,20191003,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",120,4,94,4,-3.225,18.85,92.0,unknown,94,4,0.67543,0.97301,1.06375,unknown,0,0,,,,,,unknown
+adeon/corrected/first-minutes.csv,BLE2018-384,20191028,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",146,6,119,6,-117.7,-49.2,127.4,agrees,119,6,0.726,0.87042,1.24932,agrees,0,0,,,,,,unknown
+adeon/corrected/first-minutes.csv,BLE2018-384,20191105,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",1,1,1,1,243.8,243.8,243.8,unknown,1,1,1.46395,1.46395,1.46395,unknown,0,0,,,,,,unknown
+adeon/corrected/first-minutes.csv,SAV2018-509,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/first-minutes.csv,WIL2018-504,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/vertical-minutes.csv,BLE2019-705,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",535,30,460,28,-51.475,-17.3,23.225,agrees,460,28,0.82052,0.90651,1.03547,agrees,0,0,,,,,,unknown
+adeon/corrected/vertical-minutes.csv,CHB2019-706,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/vertical-minutes.csv,SAV2019-679,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/vertical-minutes.csv,WIL2019-532,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/vertical-minutes.csv,WIL2019-532,20200406,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/vertical-forecasts.csv,BLE2019-705,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute; fitted midpoint t−36 s, not a minute mean",163,11,132,11,-63.775,-10.6,25.225,agrees,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/vertical-forecasts.csv,CHB2019-706,00000000,,,,,,,,,,,"unknown: no published scan-track intervals; fitted midpoint t−36 s, not a minute mean",0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/corrected/vertical-forecasts.csv,SAV2019-679,00000000,,,,,,,,,,,"unknown: no published scan-track intervals; fitted midpoint t−36 s, not a minute mean",0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2017-2018.csv.gz,BLE2017-501,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",112,16,78,11,-7.725,8.05,43.625,agrees,86,13,0.96661,1.03436,1.09482,agrees,112,16,-1,74,1.235,2.325,3.4725,agrees
+rawpins/2017-2018.csv.gz,BLE2018-508,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",368,13,254,11,2.1,34.35,96.725,agrees,278,12,0.93425,1.04622,1.12927,agrees,368,13,-1,134,1.52,2.445,24.87,agrees
+rawpins/2017-2018.csv.gz,SAV2017-510,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2017-2018.csv.gz,SAV2018-505,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2017-2018.csv.gz,WIL2017-511,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2017-2018.csv.gz,WIL2017-511,20180524,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2017-2018.csv.gz,WIL2018-379,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2018-2019.csv.gz,BLE2018-384,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",259,25,192,22,-60.525,-10.7,39.2,agrees,204,22,0.82685,0.93517,1.07167,agrees,259,25,-1,128,1.08,4.58,34.05,agrees
+rawpins/2018-2019.csv.gz,BLE2018-384,20191003,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",120,4,87,4,-4.8,16.1,78.95,unknown,93,4,0.6876,0.97324,1.06694,unknown,120,4,-1,126,1.275,3.675,16.57,unknown
+rawpins/2018-2019.csv.gz,BLE2018-384,20191028,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",152,6,116,6,-118.725,-51.95,118.7,wrong,123,6,0.73262,0.87937,1.22425,agrees,152,6,-1,126,1.41,10.94,61.915,wrong
+rawpins/2018-2019.csv.gz,BLE2018-384,20191105,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",1,1,1,1,243.8,243.8,243.8,unknown,1,1,1.44807,1.44807,1.44807,unknown,1,1,1,-88,3.38,3.38,3.38,unknown
+rawpins/2018-2019.csv.gz,SAV2018-509,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2018-2019.csv.gz,WIL2018-504,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2019-2020.csv.gz,BLE2019-705,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",514,31,415,28,-50.25,-15.2,23.2,agrees,435,28,0.81938,0.90683,1.04095,agrees,514,31,-1,58,0.76,1.33,13.5825,agrees
+rawpins/2019-2020.csv.gz,CHB2019-706,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2019-2020.csv.gz,SAV2019-679,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2019-2020.csv.gz,WIL2019-532,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+rawpins/2019-2020.csv.gz,WIL2019-532,20200406,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+third/third-minutes.csv.gz,BLE2018-384,00000000,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",269,25,211,22,-57.65,-9.1,44.2,agrees,211,22,0.82483,0.94195,1.10814,agrees,0,0,,,,,,unknown
+third/third-minutes.csv.gz,BLE2018-384,20191003,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",120,4,94,4,-3.225,18.85,92.0,unknown,94,4,0.67543,0.97301,1.06375,unknown,0,0,,,,,,unknown
+third/third-minutes.csv.gz,BLE2018-384,20191028,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",146,6,119,6,-117.7,-49.2,127.4,agrees,119,6,0.726,0.87042,1.24932,agrees,0,0,,,,,,unknown
+third/third-minutes.csv.gz,BLE2018-384,20191105,,,,,,,,,,,"unique reciprocal track interval within 2%, shared active minute",1,1,1,1,243.8,243.8,243.8,unknown,1,1,1.46395,1.46395,1.46395,unknown,0,0,,,,,,unknown
+third/third-minutes.csv.gz,SAV2018-509,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+third/third-minutes.csv.gz,WIL2018-504,00000000,,,,,,,,,,,unknown: no published scan-track intervals,0,0,0,0,,,,unknown,0,0,,,,unknown,0,0,,,,,,unknown
+adeon/neighbours-days.csv,BLE2019-705,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/neighbours-days.csv,CHB2019-706,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/neighbours-days.csv,SAV2019-679,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/neighbours-days.csv,WIL2019-532,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/neighbours-days.csv,WIL2019-532,20200406,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/later-forecasts.csv,BLE2018-384,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/later-forecasts.csv,BLE2018-384,20191003,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/later-forecasts.csv,BLE2018-384,20191028,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/later-forecasts.csv,BLE2019-705,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/later-forecasts.csv,SAV2018-509,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/later-forecasts.csv,SAV2019-679,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/season-dives.csv,BLE2017-501,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/season-dives.csv,BLE2018-508,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/tide-depth-development.csv,BLE2018-384,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/tide-depth-development.csv,BLE2018-384,20191003,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/tide-depth-development.csv,BLE2018-384,20191028,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/tide-depth-development.csv,BLE2018-384,20191105,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/tide-depth-test.csv,BLE2017-501,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/tide-depth-test.csv,BLE2018-508,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+adeon/tide-depth-test.csv,BLE2019-705,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,BLE2017-501,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,BLE2018-384,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,BLE2018-384,20191003,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,BLE2018-384,20191028,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,BLE2018-384,20191105,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,BLE2018-508,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,BLE2019-705,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,CHB2019-706,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,SAV2017-510,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,SAV2018-505,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,SAV2018-509,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,SAV2019-679,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,WIL2017-511,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,WIL2017-511,20180524,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,WIL2018-379,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,WIL2018-504,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,WIL2019-532,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+dive-starts/events.csv,WIL2019-532,20200406,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,BLE2017-501,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,BLE2018-384,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,BLE2018-384,20191003,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,BLE2018-384,20191028,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,BLE2018-508,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,BLE2019-705,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,CHB2019-706,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,SAV2018-509,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,SAV2019-679,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,WIL2017-511,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,WIL2018-379,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+unseen-turns/fine-windows.csv,WIL2018-504,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/escarpment-halves.csv,BLE2017-501,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/escarpment-halves.csv,BLE2018-384,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/escarpment-halves.csv,BLE2018-384,20191003,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/escarpment-halves.csv,BLE2018-384,20191028,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/escarpment-halves.csv,BLE2018-384,20191105,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/escarpment-halves.csv,BLE2018-508,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/escarpment-halves.csv,BLE2019-705,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,SAV2017-510,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,SAV2018-505,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,SAV2018-509,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,SAV2019-679,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,WIL2017-511,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,WIL2017-511,20180524,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,WIL2018-379,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,WIL2018-504,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,WIL2019-532,00000000,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown
+depth-elsewhere/elsewhere-halves.csv,WIL2019-532,20200406,,,,,,,,,,,no common track identifier + interval + active minute; days only,0,0,,,,,,unknown,,,,,,unknown,,,,,,,,unknown

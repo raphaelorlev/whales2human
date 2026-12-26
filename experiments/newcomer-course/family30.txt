@@ -1,0 +1,114 @@
+entrance, 180 pairs 12 to 30 degrees apart
+    mean product +0.60 (+0.18 to +1.28, widened to +1.48)
+    both strong, same way less opposite ways +0.050 (+0.007 to +0.119, widened to +0.139)
+inside the Gulf, likeness +0.295. For each turn: mean product and strong pairs at the entrance, how often strangers inside are as much alike
+      5% of recordings, 0.100 degrees a minute: +0.02, +0.001,   0.0%  hidden at the entrance
+      5% of recordings, 0.150 degrees a minute: +0.06, +0.004,   0.0%  hidden at the entrance
+      5% of recordings, 0.200 degrees a minute: +0.07, +0.003,   0.0%  hidden at the entrance
+      5% of recordings, 0.225 degrees a minute: +0.09, +0.007,   0.0%  hidden at the entrance
+      5% of recordings, 0.250 degrees a minute: +0.09, +0.009,   0.0%  hidden at the entrance
+      5% of recordings, 0.300 degrees a minute: +0.12, +0.008,   0.0%  hidden at the entrance
+      5% of recordings, 0.350 degrees a minute: +0.13, +0.010,   0.0%  hidden at the entrance
+      5% of recordings, 0.400 degrees a minute: +0.17, +0.014,   0.0%  hidden at the entrance
+      5% of recordings, 0.600 degrees a minute: +0.29, +0.029,   0.0%  hidden at the entrance
+      5% of recordings, 1.000 degrees a minute: +0.40, +0.043,   0.0%  hidden at the entrance
+      5% of recordings, 1.500 degrees a minute: +0.41, +0.043,   0.0%  hidden at the entrance
+      5% of recordings, 2.500 degrees a minute: +0.43, +0.049,   0.0%  hidden at the entrance
+     10% of recordings, 0.100 degrees a minute: +0.03, +0.003,   0.0%  hidden at the entrance
+     10% of recordings, 0.150 degrees a minute: +0.06, +0.004,   0.0%  hidden at the entrance
+     10% of recordings, 0.200 degrees a minute: +0.14, +0.008,   0.0%  hidden at the entrance
+     10% of recordings, 0.225 degrees a minute: +0.17, +0.013,   0.0%  hidden at the entrance
+     10% of recordings, 0.250 degrees a minute: +0.19, +0.016,   0.0%  hidden at the entrance
+     10% of recordings, 0.300 degrees a minute: +0.20, +0.015,   0.0%  hidden at the entrance
+     10% of recordings, 0.350 degrees a minute: +0.30, +0.023,   0.1%  hidden at the entrance
+     10% of recordings, 0.400 degrees a minute: +0.31, +0.024,   0.1%  hidden at the entrance
+     10% of recordings, 0.600 degrees a minute: +0.55, +0.053,   0.1%  hidden at the entrance
+     10% of recordings, 1.000 degrees a minute: +0.74, +0.079,   0.3%  hidden at the entrance
+     10% of recordings, 1.500 degrees a minute: +0.83, +0.090,   0.6%  hidden at the entrance
+     10% of recordings, 2.500 degrees a minute: +0.91, +0.100,   0.8%  hidden at the entrance
+     12% of recordings, 0.100 degrees a minute: +0.04, +0.004,   0.0%  hidden at the entrance
+     12% of recordings, 0.150 degrees a minute: +0.09, +0.006,   0.0%  hidden at the entrance
+     12% of recordings, 0.200 degrees a minute: +0.16, +0.011,   0.0%  hidden at the entrance
+     12% of recordings, 0.225 degrees a minute: +0.19, +0.014,   0.0%  hidden at the entrance
+     12% of recordings, 0.250 degrees a minute: +0.21, +0.017,   0.0%  hidden at the entrance
+     12% of recordings, 0.300 degrees a minute: +0.28, +0.021,   0.0%  hidden at the entrance
+     12% of recordings, 0.350 degrees a minute: +0.34, +0.026,   0.1%  hidden at the entrance
+     12% of recordings, 0.400 degrees a minute: +0.43, +0.036,   0.1%  hidden at the entrance
+     12% of recordings, 0.600 degrees a minute: +0.67, +0.064,   0.2%  hidden at the entrance
+     12% of recordings, 1.000 degrees a minute: +0.90, +0.097,   0.8%  hidden at the entrance
+     12% of recordings, 1.500 degrees a minute: +1.03, +0.113,   1.1%  hidden at the entrance
+     12% of recordings, 2.500 degrees a minute: +1.11, +0.124,   1.4%  hidden at the entrance
+     15% of recordings, 0.100 degrees a minute: +0.04, +0.003,   0.0%  hidden at the entrance
+     15% of recordings, 0.150 degrees a minute: +0.09, +0.006,   0.0%  hidden at the entrance
+     15% of recordings, 0.200 degrees a minute: +0.18, +0.012,   0.0%  hidden at the entrance
+     15% of recordings, 0.225 degrees a minute: +0.22, +0.016,   0.0%  hidden at the entrance
+     15% of recordings, 0.250 degrees a minute: +0.23, +0.017,   0.0%  hidden at the entrance
+     15% of recordings, 0.300 degrees a minute: +0.34, +0.028,   0.1%  hidden at the entrance
+     15% of recordings, 0.350 degrees a minute: +0.44, +0.035,   0.1%  hidden at the entrance
+     15% of recordings, 0.400 degrees a minute: +0.51, +0.039,   0.1%  hidden at the entrance
+     15% of recordings, 0.600 degrees a minute: +0.78, +0.076,   0.3%  hidden at the entrance
+     15% of recordings, 1.000 degrees a minute: +1.10, +0.117,   1.7%  hidden at the entrance
+     15% of recordings, 1.500 degrees a minute: +1.27, +0.138,   3.0%  hidden at the entrance
+     15% of recordings, 2.500 degrees a minute: +1.34, +0.149,   3.6%  hidden from the mean alone
+     20% of recordings, 0.100 degrees a minute: +0.07, +0.006,   0.0%  hidden at the entrance
+     20% of recordings, 0.150 degrees a minute: +0.15, +0.010,   0.0%  hidden at the entrance
+     20% of recordings, 0.200 degrees a minute: +0.24, +0.017,   0.0%  hidden at the entrance
+     20% of recordings, 0.225 degrees a minute: +0.29, +0.021,   0.0%  hidden at the entrance
+     20% of recordings, 0.250 degrees a minute: +0.36, +0.030,   0.0%  hidden at the entrance
+     20% of recordings, 0.300 degrees a minute: +0.44, +0.034,   0.0%  hidden at the entrance
+     20% of recordings, 0.350 degrees a minute: +0.58, +0.043,   0.1%  hidden at the entrance
+     20% of recordings, 0.400 degrees a minute: +0.69, +0.055,   0.3%  hidden at the entrance
+     20% of recordings, 0.600 degrees a minute: +1.05, +0.104,   0.9%  hidden at the entrance
+     20% of recordings, 1.000 degrees a minute: +1.47, +0.156,   6.4%  hidden from the mean alone
+     20% of recordings, 1.500 degrees a minute: +1.62, +0.176,  12.0%  
+     20% of recordings, 2.500 degrees a minute: +1.77, +0.196,  14.0%  
+     30% of recordings, 0.100 degrees a minute: +0.11, +0.008,   0.0%  hidden at the entrance
+     30% of recordings, 0.150 degrees a minute: +0.22, +0.015,   0.0%  hidden at the entrance
+     30% of recordings, 0.200 degrees a minute: +0.36, +0.024,   0.0%  hidden at the entrance
+     30% of recordings, 0.225 degrees a minute: +0.42, +0.030,   0.0%  hidden at the entrance
+     30% of recordings, 0.250 degrees a minute: +0.52, +0.042,   0.1%  hidden at the entrance
+     30% of recordings, 0.300 degrees a minute: +0.69, +0.054,   0.3%  hidden at the entrance
+     30% of recordings, 0.350 degrees a minute: +0.87, +0.067,   0.7%  hidden at the entrance
+     30% of recordings, 0.400 degrees a minute: +1.04, +0.081,   1.1%  hidden at the entrance
+     30% of recordings, 0.600 degrees a minute: +1.57, +0.157,   7.8%  
+     30% of recordings, 1.000 degrees a minute: +2.18, +0.232,  33.5%  
+     30% of recordings, 1.500 degrees a minute: +2.48, +0.269,  52.5%  
+     30% of recordings, 2.500 degrees a minute: +2.67, +0.297,  59.4%  
+     50% of recordings, 0.100 degrees a minute: +0.18, +0.014,   0.0%  hidden at the entrance
+     50% of recordings, 0.150 degrees a minute: +0.37, +0.026,   0.0%  hidden at the entrance
+     50% of recordings, 0.200 degrees a minute: +0.63, +0.042,   0.0%  hidden at the entrance
+     50% of recordings, 0.225 degrees a minute: +0.75, +0.054,   0.0%  hidden at the entrance
+     50% of recordings, 0.250 degrees a minute: +0.88, +0.071,   0.0%  hidden at the entrance
+     50% of recordings, 0.300 degrees a minute: +1.18, +0.092,   1.6%  hidden at the entrance
+     50% of recordings, 0.350 degrees a minute: +1.43, +0.109,   4.1%  hidden at the entrance
+     50% of recordings, 0.400 degrees a minute: +1.70, +0.135,  10.6%  hidden from the strong pairs alone
+     50% of recordings, 0.600 degrees a minute: +2.62, +0.259,  60.5%  
+     50% of recordings, 1.000 degrees a minute: +3.59, +0.383,  94.8%  
+     50% of recordings, 1.500 degrees a minute: +4.15, +0.450,  98.5%  
+     50% of recordings, 2.500 degrees a minute: +4.44, +0.493,  99.8%  
+     75% of recordings, 0.100 degrees a minute: +0.25, +0.020,   0.0%  hidden at the entrance
+     75% of recordings, 0.150 degrees a minute: +0.55, +0.039,   0.1%  hidden at the entrance
+     75% of recordings, 0.200 degrees a minute: +0.91, +0.063,   0.3%  hidden at the entrance
+     75% of recordings, 0.225 degrees a minute: +1.10, +0.080,   0.7%  hidden at the entrance
+     75% of recordings, 0.250 degrees a minute: +1.32, +0.104,   2.1%  hidden at the entrance
+     75% of recordings, 0.300 degrees a minute: +1.72, +0.134,  11.3%  hidden from the strong pairs alone
+     75% of recordings, 0.350 degrees a minute: +2.15, +0.164,  29.5%  
+     75% of recordings, 0.400 degrees a minute: +2.54, +0.199,  56.3%  
+     75% of recordings, 0.600 degrees a minute: +3.94, +0.387,  98.8%  
+     75% of recordings, 1.000 degrees a minute: +5.43, +0.579, 100.0%  
+     75% of recordings, 1.500 degrees a minute: +6.23, +0.675, 100.0%  
+     75% of recordings, 2.500 degrees a minute: +6.68, +0.742, 100.0%  
+    100% of recordings, 0.100 degrees a minute: +0.33, +0.027,   0.0%  hidden at the entrance
+    100% of recordings, 0.150 degrees a minute: +0.74, +0.054,   0.1%  hidden at the entrance
+    100% of recordings, 0.200 degrees a minute: +1.23, +0.082,   1.2%  hidden at the entrance
+    100% of recordings, 0.225 degrees a minute: +1.49, +0.109,   3.9%  hidden from the strong pairs alone
+    100% of recordings, 0.250 degrees a minute: +1.75, +0.141,   9.8%  
+    100% of recordings, 0.300 degrees a minute: +2.29, +0.176,  35.8%  
+    100% of recordings, 0.350 degrees a minute: +2.84, +0.218,  72.8%  
+    100% of recordings, 0.400 degrees a minute: +3.41, +0.267,  93.8%  
+    100% of recordings, 0.600 degrees a minute: +5.28, +0.518, 100.0%  
+    100% of recordings, 1.000 degrees a minute: +7.26, +0.774, 100.0%  
+    100% of recordings, 1.500 degrees a minute: +8.31, +0.902, 100.0%  
+    100% of recordings, 2.500 degrees a minute: +8.89, +0.989, 100.0%  
+  Hidden from the mean, whatever the strong pairs show: at worst 6.4% (20% of recordings at 1 degrees a minute)
+  THE WORST TURN THAT THE ENTRANCE HIDES: 50% of recordings at 0.35 degrees a minute, as much alike as our whales in 4.1%

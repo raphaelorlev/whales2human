@@ -42,7 +42,7 @@ Each pair of whales is compared with pairs 2 to 10 minutes apart. Those keep the
 
 - **The 3.0 ms is too tight.** It comes from the plan's formula. Planted pushes come out slightly too small and scatter more than chance. A push of 3 ms would give a beat as small as ours in 20% of data sets, 3.75 ms in 6% and 4 ms in 2.5%. So the limit is just under 4 ms, for a push from every whale heard at once and almost no extra travel time ([correction](#for-which-pushes-does-the-4-ms-limit-hold)).
 - **Following is less certain than it looks.** With the ends of the tracks left out, it is +0.027 ± 0.013 (p = 0.031) and could be up to 0.051. The frozen rule calls that undetermined.
-- **Knowing A does not help to forecast B.** With slopes fitted on the other two encounters, A's change and pace save −0.02% of the error.
+- **Knowing A does not help to forecast B.** With slopes fitted on the other two encounters, A's change and pace save −0.02% of the error. This used later clicks to measure earlier pace in 6,269 of 7,492 rows. [Rebuilding pace at the cutoff](../failed/pace-cutoff.md) also gave no overall gain ([#3363](https://github.com/DenisSergeevitch/whales2human/pull/3363), @ormeilu).
 - **They do not change pace at the same moment either.** Slope −0.002 ± 0.016 over the same 10 s.
 
 ## How solid is the 2 ms?

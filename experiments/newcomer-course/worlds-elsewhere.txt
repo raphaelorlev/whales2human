@@ -1,0 +1,6 @@
+common velocity 0.00 of 0.65 m2/s2 | Blake 2018-2019 +0.00, p < .025 in 2.5% | the test +0.00, p < .025 in 2.5%
+common velocity 0.10 of 0.65 m2/s2 | Blake 2018-2019 +0.11, p < .025 in 23.8% | the test +0.11, p < .025 in 20.0%
+common velocity 0.15 of 0.65 m2/s2 | Blake 2018-2019 +0.16, p < .025 in 35.2% | the test +0.17, p < .025 in 37.2%
+common velocity 0.20 of 0.65 m2/s2 | Blake 2018-2019 +0.22, p < .025 in 56.5% | the test +0.22, p < .025 in 57.5%
+common velocity 0.25 of 0.65 m2/s2 | Blake 2018-2019 +0.28, p < .025 in 74.5% | the test +0.28, p < .025 in 79.2%
+common velocity 0.30 of 0.65 m2/s2 | Blake 2018-2019 +0.33, p < .025 in 88.2% | the test +0.34, p < .025 in 92.2%

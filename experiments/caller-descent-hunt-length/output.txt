@@ -1,0 +1,63 @@
+tag | median |S06 - S429C z| m | kept hunts | own-cued | heard-cued
+sw14_106a | 1.4 | 5 | 1 | 1
+sw14_106b | 0.4 | 7 | 1 | 1
+sw14_114a | 0.8 | 6 | 0 | 0
+sw14_114b | 0.3 | 6 | 1 | 1
+sw14_119a | 0.8 | 8 | 1 | 0
+sw14_119b | 0.8 | 5 | 1 | 0
+sw15_061b | 0.5 | 6 | 5 | 6
+sw15_078a | 0.9 | 7 | 1 | 0
+sw15_078b | 0.4 | 2 | 1 | 0
+sw15_078c | 0.3 | 2 | 0 | 0
+sw15_085a | 0.3 | 6 | 3 | 2
+sw15_090a | 0.3 | 7 | 4 | 4
+sw15_090b | 0.3 | 6 | 3 | 2
+sw15_091a | 0.3 | 0 | 0 | 0
+sw15_091b | 0.3 | 6 | 2 | 2
+sw15_097a | 0.3 | 6 | 1 | 1
+sw15_100a | 0.2 | 3 | 1 | 1
+sw15_100b | 0.3 | 7 | 2 | 2
+sw16_103a | 0.7 | 6 | 2 | 3
+sw16_115b | 8.2 | 0 | 0 | 0
+sw16_133a | 0.3 | 6 | 1 | 0
+sw16_134a | 8.5 | 3 | 1 | 1
+
+Development: 73 hunts, 22 own-cued, 7 dates
+Later:       37 hunts, 10 own-cued, 6 dates
+  dev sw14_106: 12 hunts, own 2, heard 2, mean y cued 7.759 uncued 7.714
+  dev sw14_114: 12 hunts, own 1, heard 1, mean y cued 7.888 uncued 7.795
+  dev sw14_119: 13 hunts, own 2, heard 0, mean y cued 7.688 uncued 7.692
+  dev sw15_061: 6 hunts, own 5, heard 6, mean y cued 7.741 uncued 7.579
+  dev sw15_078: 11 hunts, own 2, heard 0, mean y cued 7.714 uncued 7.740
+  dev sw15_085: 6 hunts, own 3, heard 2, mean y cued 7.485 uncued 7.618
+  dev sw15_090: 13 hunts, own 7, heard 6, mean y cued 7.814 uncued 7.828
+  later sw15_091: 6 hunts, own 2, heard 2, mean y cued 7.820 uncued 7.790
+  later sw15_097: 6 hunts, own 1, heard 1, mean y cued 7.760 uncued 7.678
+  later sw15_100: 10 hunts, own 3, heard 3, mean y cued 7.438 uncued 7.626
+  later sw16_103: 6 hunts, own 2, heard 3, mean y cued 7.732 uncued 7.829
+  later sw16_133: 6 hunts, own 1, heard 0, mean y cued 7.780 uncued 7.683
+  later sw16_134: 3 hunts, own 1, heard 1, mean y cued 7.870 uncued 7.740
+
+Development fit C (1, zF, vF, E, P, m, G, own): [ 4.1099e+00 -1.3000e-03 -1.7800e-02  1.9640e-01  4.5170e-01  7.8200e-02
+ -7.0200e-02 -2.4900e-02]
+own coefficient b = -0.0249 (ln seconds), 95% date bootstrap -0.1236 to +0.0269 (2000 resamples)
+
+Later dates, frozen: MSE R 0.0219, MSE C 0.0225, dMSE -0.00061 (-2.77%)
+  95% date bootstrap of dMSE -0.00276 to +0.00111
+  within-tag shuffle p = 0.1020
+  without sw15_091: dMSE -0.00065
+  without sw15_097: dMSE -0.00063
+  without sw15_100: dMSE -0.00163
+  without sw16_103: dMSE +0.00022
+  without sw16_133: dMSE -0.00051
+  without sw16_134: dMSE -0.00056
+  cued later hunts 10 on 6 dates
+
+Verdict: NOTHING TO HOLD
+
+Secondary (not deciding):
+  R + heard vs R: later dMSE -0.00012
+  R + own + heard vs R: later dMSE -0.00192
+  R + own + heard vs R + heard: later dMSE -0.00180
+  coverage control (dives with any annotated coda): dev 31 / later 16 hunts, later dMSE +0.00142
+  own coefficient refitted on later dates alone: -0.0853

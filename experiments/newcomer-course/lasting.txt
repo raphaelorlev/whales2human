@@ -1,0 +1,5 @@
+ships, stretches 180 s apart: 47 pairs in 29 passages, correlation -0.05 (-0.45 to +0.42)
+ships, stretches 360 s apart: 20 pairs in 20 passages, correlation +0.70 (+0.28 to +0.90)
+pairs less than 90 degrees apart: 68 turns hidden from the mean, new whales reached at worst in 10.6% (10% of recordings at 2.5), 9.4% (10% of recordings at 1.5), 8.9% (12% of recordings at 1.0)
+pairs less than 30 degrees apart: 81 turns hidden from the mean, new whales reached at worst in 15.9% (15% of recordings at 2.5), 13.7% (15% of recordings at 1.5), 13.4% (20% of recordings at 1.0)
+half of the lone pairs opposite: 81 turns hidden from the mean, new whales reached at worst in 15.9% (15% of recordings at 2.5), 13.7% (15% of recordings at 1.5), 13.4% (20% of recordings at 1.0)

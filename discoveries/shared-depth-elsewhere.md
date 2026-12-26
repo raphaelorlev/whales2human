@@ -6,6 +6,10 @@ Owner @abarsegov, with a Claude Code agent. [Plan](../experiments/depth-elsewher
 
 > **Checked on 2026-12-25 with another person's vertical, stands.** With the shape and vertical of the recorders by @lemonleks ([#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986)) the two places give +0.38 (0.22 to 0.55), and +0.37 (0.19 to 0.54) less strangers, also clear of 0 when widened for heavy days. With all masts at Wilmington taken as upright the second is +0.27 (-0.07 to 0.59), but the echoes [speak for the lean](../experiments/upright/README.md#two-people-nearly-one-vertical). [Four tests on depth again](../experiments/upright/README.md).
 
+> **One lander tilted, noted on 2026-12-25.** One of the landers at Blake Escarpment [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right verticals the comparison there is +0.47 (0.40 to 0.56) and not +0.44 (0.38 to 0.52). Savannah Deep and Wilmington had other landers and do not change. The depths off Wilmington are less sure than we thought, since the sound there gives too shallow a sea floor. With three other ways to place the whales the planned score is [+0.33 to +0.41 and holds each time](../experiments/adeon/lander-moved.md#what-it-does-not-mend). Wilmington by itself reaches 0 in one of them.
+
+> **Strangers from another recorder, corrected on 2026-12-26, stands.** Strangers "at the same place" came from other recorders of the site too, whose bearings have another zero. With strangers of the own recorder it is +0.41 (0.27 to 0.56), and less strangers +0.38 (0.20 to 0.57), 259 pairs ([both ways](../experiments/own-recorder/README.md)). The numbers below are as first scored.
+
 ![Each whale against the mean depth of the others in its recording. The dots rise together at Blake Escarpment, Savannah Deep and Wilmington.](../experiments/depth-elsewhere/depth-elsewhere.png)
 
 ## Result

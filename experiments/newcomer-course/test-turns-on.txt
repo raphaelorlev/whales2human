@@ -1,0 +1,15 @@
+ships, 180 s from one stretch to the next: 110 pairs, root mean square 0.54, mean product +0.041, correlation +0.15
+    THE TEST: +0.06 (-0.15 to +0.25), as high as the whales (+0.328) in 0.25%. Passages drawn again: 95% below 1.5%
+ships, 360 s from one stretch to the next: 53 pairs, root mean square 0.69, mean product +0.112, correlation +0.26
+    THE TEST: +0.09 (-0.11 to +0.28), as high as the whales (+0.328) in 0.70%. Passages drawn again: 95% below 3.3%
+BY THE RULE: A TURN ALONE DOES NOT MAKE IT
+no vote, 180 s:
+    Gulf of Maine                    +0.08 (-0.20 to +0.35), as high as the whales (+0.411) in 0.90%
+    Virginia to Charleston Bump      +0.02 (-0.27 to +0.31), as high as the whales (+0.250) in 6.33%
+no vote, made-up rates of 0.66 degrees a minute with a correlation between hunters and new whale:
+    -0.50: -0.13, as high as the whales in 0.0%
+    +0.00: +0.02, as high as the whales in 0.1%
+    +0.25: +0.09, as high as the whales in 0.4%
+    +0.50: +0.16, as high as the whales in 4.4%
+    +0.75: +0.24, as high as the whales in 16.0%
+    +1.00: +0.32, as high as the whales in 46.6%

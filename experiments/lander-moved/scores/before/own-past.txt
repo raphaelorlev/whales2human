@@ -1,0 +1,17 @@
+ble384
+  the others now: +0.15 (+0.05 to +0.21), takes off 7% (-2% to 15%) of the error left, 217 moments, 125 whales, 21 days
+ble705
+  the others now: +0.14 (+0.07 to +0.21), takes off 7% (-1% to 14%) of the error left, 432 moments, 239 whales, 22 days
+ble508
+  the others now: +0.14 (+0.06 to +0.18), takes off 5% (-1% to 13%) of the error left, 1047 moments, 181 whales, 9 days
+together
+  the others now: +0.15 (+0.11 to +0.19), takes off 7% (3% to 12%) of the error left, 1696 moments, 545 whales, 52 days
+    whales on their way up or down: +0.19 (+0.13 to +0.25), takes off 9% (3% to 16%) of the error left, 773 moments, 344 whales, 46 days
+    whales that keep their depth: +0.09 (+0.04 to +0.13), takes off 3% (-1% to 6%) of the error left, 923 moments, 377 whales, 43 days
+    others nearer than 2 km: +0.15 (+0.12 to +0.19), takes off 9% (5% to 14%) of the error left, 1236 moments, 432 whales, 46 days
+    others farther than 2 km: +0.11 (+0.06 to +0.15), takes off 4% (-0% to 8%) of the error left, 1273 moments, 417 whales, 42 days
+    others of recordings 15 to 45 min away: +0.18 (+0.10 to +0.25), takes off 6% (1% to 11%) of the error left, 1554 moments, 478 whales, 31 days
+    others of recordings 45 to 130 min away: +0.05 (-0.01 to +0.09), takes off 0% (-1% to 2%) of the error left, 1625 moments, 510 whales, 34 days
+    others of recordings 1400 to 1500 min away: -0.05 (-0.25 to +0.03), takes off 2% (-0% to 3%) of the error left, 860 moments, 165 whales, 8 days
+    the others now less those 15 to 45 min away: +0.04 (+0.00 to +0.09), takes off 0% (-1% to 1%) of the error left, 1554 moments, 478 whales, 31 days
+    without 10 and 11 September 2018: +0.15 (+0.11 to +0.19), takes off 8% (3% to 14%) of the error left, 836 moments, 405 whales, 50 days

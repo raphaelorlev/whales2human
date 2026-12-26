@@ -1,0 +1,15 @@
+python3 calls.py find, 1,189 recordings of November and December 2018, and the same with time running backwards
+1189 recordings, 222 rows in 67 of them, 63 are echoes of others
+1189 recordings, 227 rows in 70 of them, 63 are echoes of others
+219 rows are the same
+python3 calls.py pulses
+56 recordings heard again, 159 rows, 51 with clear pulses
+
+26 December 2026, 05:57 UTC: python3 calls.py find, January 2019 to December 2020
+11886 recordings, 1200 rows in 542 of them, 222 are echoes of others
+06:14 UTC: python3 calls.py pulses
+485 recordings heard again, 978 rows, 231 with clear pulses
+
+06:30 UTC, after the score: python3 calls.py company, November 2018 to December 2020, and pulses
+13075 recordings, 1895 rows in 713 of them, 403 are echoes of others
+638 recordings heard again, 1492 rows, 402 with clear pulses, 336 of them from January 2019 on

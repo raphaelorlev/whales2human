@@ -1,0 +1,7 @@
+sets measured twice: 728. Share in which the sound repeats itself after the same time, within 0.15 ms
+                                                     clear row of pulses   not clear
+Blake Escarpment, a sperm whale near, run             35 of  42 =  83%    11 of  23 =  48%
+Blake Escarpment, a sperm whale near, hunting         33 of  48 =  69%    38 of 129 =  29%
+other places, a sperm whale near, run                 20 of  23 =  87%    20 of  75 =  27%
+other places, a sperm whale near, hunting             32 of  43 =  74%    17 of  50 =  34%
+no sperm whale near, run                               3 of   6 =  50%    17 of  70 =  24%

@@ -1,0 +1,7 @@
+2018-2019, to the middle of the hunters        towards the hunters -0.01 m/s (-0.16 to +0.16), widened -0.21 to +0.21, common way +0.63; 91 newcomers, 21 days worth 12.5
+  within 1.5 km                                towards the hunters -0.03 m/s (-0.20 to +0.11), widened -0.26 to +0.16, common way +0.80; 46 newcomers, 19 days worth 10.4
+  beyond 1.5 km                                towards the hunters +0.02 m/s (-0.28 to +0.30), widened -0.42 to +0.43, common way +0.39; 45 newcomers, 15 days worth 10.8
+2018-2019, to the nearest hunter               towards the hunters +0.02 m/s (-0.14 to +0.19), widened -0.20 to +0.25, common way +0.63; 91 newcomers, 21 days worth 12.3
+  within 1.5 km                                towards the hunters +0.02 m/s (-0.13 to +0.14), widened -0.19 to +0.19, common way +0.79; 51 newcomers, 19 days worth 10.2
+  beyond 1.5 km                                towards the hunters +0.00 m/s (-0.32 to +0.34), widened -0.47 to +0.51, common way +0.40; 40 newcomers, 15 days worth 11.3
+  hunters 200 m deeper, middle                 towards the hunters +0.04 m/s (-0.10 to +0.19), widened -0.18 to +0.27, common way +0.55; 60 newcomers, 16 days worth 9.9

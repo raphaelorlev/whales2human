@@ -1,0 +1,11 @@
+real whales of the test: mean speed 1.20, spread 0.58 m/s, common velocity 0.290 m2/s2 per axis. Intervals are widened by 1.29
+the water carries them, courses at random        share +0.23 (90%: +0.17 to +0.30), water ruled out in  0.5%, more than direction in 91.5% | speed 1.19 spread 0.58 common 0.284, made with 0.41 0.88 0.30
+  a current that lasts for 6 hours               share +0.23 (90%: +0.18 to +0.31), water ruled out in  0.0%, more than direction in 89.5% | speed 1.19 spread 0.58 common 0.280, made with 0.40 0.89 0.29
+  whales turn against the current                share +0.27 (90%: +0.20 to +0.37), water ruled out in  0.0%, more than direction in 90.5% | speed 1.20 spread 0.65 common 0.299, made with 0.69 0.99 0.15
+  whales turn with the current                   share +0.15 (90%: +0.08 to +0.21), water ruled out in 35.5%, more than direction in 34.5% | speed 1.21 spread 0.58 common 0.304, made with 0.25 0.81 0.51
+  a third of the current differs between whales  share +0.21 (90%: +0.15 to +0.28), water ruled out in  4.0%, more than direction in 77.0% | speed 1.20 spread 0.61 common 0.285, made with 0.62 0.68 0.21
+  whales of a recording swim equally fast        share +0.23 (90%: +0.17 to +0.31), water ruled out in  0.0%, more than direction in 90.0% | speed 1.19 spread 0.58 common 0.284, made with 0.41 0.89 0.29
+half water, half chosen                          share +0.17 (90%: +0.11 to +0.25), water ruled out in 11.5%, more than direction in 47.5% | speed 1.20 spread 0.58 common 0.291, made with 0.47 1.01 0.47
+a quarter water                                  share +0.13 (90%: +0.07 to +0.21), water ruled out in 41.5%, more than direction in 21.5% | speed 1.21 spread 0.57 common 0.300, made with 0.56 1.09 0.50
+a common direction is chosen, no current         share +0.03 (90%: -0.02 to +0.09), water ruled out in 98.0%, more than direction in  0.0% | speed 1.19 spread 0.57 common 0.283, made with 0.83 1.16 0.59
+  those that go the common way swim 30% faster   share +0.09 (90%: +0.03 to +0.14), water ruled out in 90.0%, more than direction in 10.0% | speed 1.18 spread 0.56 common 0.285, made with 0.41 0.96 0.45

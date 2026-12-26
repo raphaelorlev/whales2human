@@ -9,7 +9,7 @@ T-1570 · [#1570](https://github.com/DenisSergeevitch/whales2human/pull/1570) ·
 
 Does spectrum improve a two-track choice at an unseen site with correct prior histories?
 
-Balanced accuracy rose from 85.05% to 91.80% on 16 supported dates. A separate gate assigned 141 of 9,482 neither cases. **With self updates only 394 of 2,719 five-mark blocks were entirely correct.** Check independent source tracks with new arrivals on another array.
+Balanced accuracy rose from 85.05% to 91.80% on 16 supported dates. A separate gate assigned 141 of 9,482 neither cases. The later direct rule missed its 2% cap on the original BLE dates with 152 of 7,456 neither cases assigned (2.04%). **With self updates only 394 of 2,719 five-mark blocks were entirely correct.** Check independent source tracks with new arrivals on another array.
 
 Exploratory analysis of reused recordings. Related work [#1060](https://github.com/DenisSergeevitch/whales2human/pull/1060) · [#1127](https://github.com/DenisSergeevitch/whales2human/pull/1127) · [#1435](https://github.com/DenisSergeevitch/whales2human/pull/1435).
 

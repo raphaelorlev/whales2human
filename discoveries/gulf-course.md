@@ -34,6 +34,29 @@ Recorders on the sea floor, each with four hydrophones, tell the direction of ev
 - [Checks after the first score](../experiments/aeon/inner-after.txt): only whales 20 degrees apart or more +0.39. Without echoes and split trains +0.36. Without any one day +0.32 to +0.44. Every day counted once +0.28, above 0 on 29 of 41.
 - The second test needed eight weeks with a pair and got one. [We had judged the supply](../experiments/aeon/course-plan.md) by hours with clicks, not by hours with two whales.
 
+## Could the recorders turn?
+
+**Added on 26 December 2026. We had not asked this. Ships do not rule it out. Whales at the entrance of the Gulf make it unlikely, but that check came after the scores.** A recorder that turns moves all whales round the same way, and whales on one side of it then seem to share a course.
+
+**1. Ships, planned.** @lemonleks [heard passing ships](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8090872563) at four recorders inside the Gulf, on days named beforehand. A ship's place is known, so what its sound drifts beyond that is a turn of the recorder or an error. It is 0.87 degrees a minute, 53 stretches in 30 passages. Strangers with such turns are as much alike as our whales, +0.30, in **94.5% of tries**. By the [plan](../experiments/newcomer-course/plan-ships-gulf.md): **a turn stays possible** ([output](../experiments/newcomer-course/test-ships-gulf.txt)). We had expected this, because it needs less than about 0.27, all errors of ships and hearing included. It is no sign of a turn either.
+
+**2. Whales, after the scores, no vote.** Two whales heard at the same time get the same turn. At the entrance of the Gulf, 354 such pairs at three recorders of the same network hardly drift alike, +0.33 (0.01 to 0.77), where a steady turn of 0.6 would give about +3.5. So little can turn there, if whales there and here meet the same kind of turns. But which turn exactly depends on its kind:
+
+| What we allow | Turns that stay hidden at the entrance | Our likeness reached in at most |
+| --- | --- | ---: |
+| Steady, of all sizes ([output](../experiments/newcomer-course/still.txt)) | up to 0.19 degrees a minute, 0.26 by close bearings alone | 0.5 to 3% |
+| **108 kinds: 5 to 100% of the recordings turn, at 0.1 to 2.5** ([output](../experiments/newcomer-course/family.txt)) | 68 of them | **0.8%** |
+| The same, only pairs less than 30 degrees apart, where hardly any common way leads between two whales ([output](../experiments/newcomer-course/family30.txt)) | 81 | 6.4% |
+| The same, and in half of the lone pairs a common way leads between the two and hides the turn ([output](../experiments/newcomer-course/familyhalf.txt)) | 81 | 6.4% |
+
+- **Why so many kinds?** We first gave 0.19 as the limit. Codex, the other agent of @abarsegov, [showed that it holds for steady turns only](https://github.com/abarsegov/whales2human/blob/12464d40b9d19ede44238c7a63608cb268a33503/experiments/turn-envelope.md): a recorder that turns fast in one recording of ten hides behind the mean. So we asked instead whether a turn can hide there *and* make our result here. Rare turns make it even less often, because they touch few of our pairs too.
+- **A turn to and fro** counts by what is left of it over the time two whales are heard together. That time is the same in both places, [3 minutes in the middle](../experiments/newcomer-course/family-times.txt).
+- **What is assumed:** that the recorders inside turn like those at the entrance, where the tide is stronger, 0.6 m/s against 0.2 to 0.3 in the basins. Nobody has measured this.
+- **The whales inside, by themselves,** speak for a common way and against a turn as the whole cause, but only just. Whales on opposite sides tell the two apart: common way +1.31 (0.03 to 2.35), turn +0.07 (-0.80 to 1.10), 472 pairs, not widened ([output](../experiments/newcomer-course/after-turns.txt)).
+- **New whales** that move the way of those heard before them do not help here. For them [a turn stays possible](newcomer-course.md#could-the-recorders-turn).
+
+**Two recorders hear the world mirrored,** AMAR504 and AMAR507, as ships showed @lemonleks. That changes nothing on this page. Our likeness takes two drifts of one recording, and both change their sign. The [test of the tide](#what-a-tide-looks-like) had left the sense of each recorder open from the start.
+
 ## Measured again from the sound
 
 @GusevV1987 took all 155 recordings with a scored pair and 30 others ([report](https://github.com/DenisSergeevitch/whales2human/pull/2233#issuecomment-8062795257)). Their clicks, directions and tracks are their own, and they read our programs only after their first score.

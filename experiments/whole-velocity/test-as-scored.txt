@@ -1,0 +1,39 @@
+THE TEST: 1121 cases
+  away from the recorder, slope beside base and instrument         +0.79 (+0.30 to +1.01), widened +0.01 to +1.15, 30 of 43 days above 0, worth 6.5
+     squared error that goes away                                  +3.9% (+1.2% to +6.2%), widened -0.1% to +7.2%, 28 of 43 days above 0, worth 8.6
+  whole velocity, slope beside base and instrument                 +0.47 (+0.28 to +0.71), widened +0.18 to +0.84, 30 of 43 days above 0, worth 6.5
+     squared error that goes away                                  +2.4% (+1.0% to +4.5%), widened +0.3% to +5.6%, 31 of 43 days above 0, worth 7.9
+without days of other animals: 1092 cases
+  away from the recorder, slope beside base and instrument         +0.77 (+0.27 to +1.00), widened +0.01 to +1.12, 25 of 37 days above 0, worth 6.3
+     squared error that goes away                                  +3.7% (+0.9% to +6.0%), widened -0.5% to +7.2%, 22 of 37 days above 0, worth 8.2
+  whole velocity, slope beside base and instrument                 +0.47 (+0.28 to +0.72), widened +0.17 to +0.86, 25 of 37 days above 0, worth 6.3
+     squared error that goes away                                  +2.4% (+1.0% to +4.5%), widened +0.4% to +5.5%, 26 of 37 days above 0, worth 7.5
+-> HOLDS
+no vote:
+2017-2018: 537 cases
+  away from the recorder, slope beside base and instrument         +1.00 (+0.48 to +1.18), widened +0.03 to +1.34, 13 of 18 days above 0, worth 3.3
+     squared error that goes away                                  +6.3% (+3.7% to +10.0%), widened +1.6% to +12.9%, 12 of 18 days above 0, worth 3.5
+  whole velocity, slope beside base and instrument                 +0.51 (+0.26 to +0.88), widened +0.05 to +1.20, 13 of 18 days above 0, worth 3.0
+     squared error that goes away                                  +2.9% (+0.9% to +6.6%), widened -0.6% to +9.3%, 15 of 18 days above 0, worth 3.2
+2019-2020: 547 cases
+  away from the recorder, slope beside base and instrument         +0.31 (-0.14 to +0.81), widened -0.47 to +1.18, 14 of 18 days above 0, worth 6.9
+     squared error that goes away                                  +0.9% (-2.4% to +3.5%), widened -4.5% to +5.1%, 12 of 18 days above 0, worth 6.4
+  whole velocity, slope beside base and instrument                 +0.40 (+0.19 to +0.62), widened +0.06 to +0.77, 13 of 18 days above 0, worth 6.9
+     squared error that goes away                                  +1.6% (-0.1% to +3.6%), widened -1.3% to +4.9%, 12 of 18 days above 0, worth 6.6
+Savannah Deep and Wilmington: 37 cases
+  away from the recorder, slope beside base and instrument         +0.39 (-2.33 to +1.67), widened -7.03 to +3.87, 3 of 7 days above 0, worth 2.9
+     squared error that goes away                                  +1.7% (-27.4% to +10.5%), widened -87.2% to +28.6%, 4 of 7 days above 0, worth 2.2
+  whole velocity, slope beside base and instrument                 +0.25 (-0.88 to +0.45), widened -2.60 to +0.76, 4 of 7 days above 0, worth 2.0
+     squared error that goes away                                  +2.7% (-7.2% to +6.3%), widened -22.7% to +11.8%, 4 of 7 days above 0, worth 2.4
+  speed across the line of sight alone                             +0.28 (+0.07 to +0.56), widened -0.04 to +0.71, 31 of 43 days above 0, worth 6.4
+  all that follows: speed away from the recorder
+  the instrument, beside base and neighbours                       -0.15 (-0.32 to +0.38), widened -0.43 to +0.70, 24 of 43 days above 0, worth 5.5
+  with the hour before and after in the base                       +0.56 (+0.18 to +0.78), widened -0.04 to +0.91, 28 of 43 days above 0, worth 6.6
+  with one velocity of older whales and neighbours in the base     +0.46 (-0.21 to +0.77), widened -0.67 to +0.98, 24 of 43 days above 0, worth 5.5
+  from the bearings of the neighbours alone, no echo of theirs     +0.59 (+0.16 to +0.82), widened -0.12 to +0.97, 27 of 43 days above 0, worth 6.0
+  neighbours at least 30 degrees away                              +0.63 (+0.13 to +0.81), widened -0.15 to +0.93, 20 of 30 days above 0, worth 5.6
+  neighbours at least 60 degrees away                              +0.67 (+0.18 to +0.86), widened -0.14 to +0.99, 21 of 24 days above 0, worth 5.2
+  the two minutes after the next two, 584 cases                    +0.58 (-0.08 to +0.89), widened -0.47 to +1.07, 14 of 23 days above 0, worth 5.7
+  with what the neighbours did before in the base                  +0.66 (+0.04 to +0.89), widened -0.35 to +1.05, 18 of 24 days above 0, worth 4.9
+  without the heaviest day                                         +0.67 (+0.24 to +0.96), widened +0.03 to +1.10, 31 of 42 days above 0, worth 7.3
+  whales of other days in the place of the neighbours, 20 draws: slope +0.20, +0.08 to +0.33

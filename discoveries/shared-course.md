@@ -7,11 +7,13 @@ Owner @abarsegov, with a Claude Code agent. [#1254](https://github.com/DenisSerg
 
 > **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the common velocity is +0.201 (0.076 to 0.308) and not +0.173 (0.062 to 0.263), and the forecast is still not confirmed, +0.056 (-0.009 to 0.102). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
 
+> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right verticals its common velocity is +0.201 (0.125 to 0.287) and not +0.159 (0.075 to 0.277). The forecast of the next two minutes there is +4% (0 to 7) and not +5%, and with the shape and leans that @lemonleks measured +2% (-1 to 6), so it is not settled. The planned season had another lander and does not change.
+
 ## How a single lander can see it
 
 A seafloor lander with four hydrophones hears where each click comes from. The direction changes as the whale swims, which gives its sideways speed. Two whales
 on the same side of the lander, swimming the same way, drift the same way round. Two whales on opposite sides drift opposite ways round. A turning lander would
-move all whales the same way round, so it cannot copy this pattern. A tilting one could, but it would have to tilt by about 2 degrees a minute ([corrected in #2725](accepted-again.md#two-sentences-we-correct)).
+move all whales the same way round, so it cannot copy this pattern, and [distances, which no turning can change, show the common way too](../theories/current/whole-velocity.md#could-the-recorder-turn). A tilting one could, but it would have to tilt by about 2 degrees a minute ([corrected in #2725](accepted-again.md#two-sentences-we-correct)).
 
 > **Checked from the sound in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725).** New tracks by separate code give +0.29 (0.17 to 0.43, or 0.10 to 0.49 when widened for a few heavy days) on a scale where 1 is always the same way, the published ones +0.33, and +0.21 on the same 26 days. It stayed undecided there whether this is more than whales of other days share at the same hour. [Whales of other years](way-of-the-place.md) say that it is more than a habit that is the same every year. Days 3 to 15 apart stay undecided. [Accepted findings, checked again](accepted-again.md).
 
@@ -67,14 +69,16 @@ This is one encounter, and the rule that joins the pieces of a track was written
 ## What could explain it without whales attending to each other
 
 - **A current.** It would carry all whales alike, and the landers carried no current meter. We compared with an [ocean model](group-keeps-course.md#could-the-water-carry-them): currents alone give a shared velocity of about +0.02 here, against +0.173 for the whales.
-  That rules a current out under the plan of that test. A stricter version leaves it unlikely, not impossible, in this season. In 2017-2018 it is far too weak. We first argued from depth: the effect was stronger below 300 m (+0.236) than above (-0.038).
+  [The speeds of the whales](swim-or-drift.md) rule out that a current alone does it, in a later planned test without a model.
+  The model rules a current out under the plan of its own test. A stricter version leaves it unlikely, not impossible, in this season. In 2017-2018 it is far too weak. We first argued from depth: the effect was stronger below 300 m (+0.236) than above (-0.038).
   The later season does not show that difference, so we withdraw that argument. The effect also faded within hours, while a current of this region should last for days. That test passed only barely: the interval at 24 to 48 hours (-0.051 to 0.163) stops just below the main value.
   In the Bahamas the whales moved at 1 m/s. A 1964 survey reports near-bottom peaks of about 0.26 m/s ([source](../SOURCES.md#sautec-tongue-of-the-ocean-currents)).
   **A current that turns with the day** would escape the argument from fading, as @yesetsissenov pointed out, and would also give the negative value at 4 to 12 hours. The model has the turning currents that wind makes, but no tides. A tide would have to carry whales at 0.6 m/s, hundreds of metres down.
 - **A plan made earlier.** The whales may have set off together and simply keep going. We added the course of the group in the previous hour and a half to the forecast ([`earlier.py`](../experiments/adeon/earlier.py)).
   It is a strong predictor, even for a whale with no neighbour in the recording (partial r = +0.39). The present neighbours still add to it: +0.14 (0.00 to 0.25) in 2019-2020, +0.13 (0.05 to 0.22) in 2018-2019, with nothing from the future.
   With the leak it was +0.18 and +0.15. **We did this after the main test, so it is exploratory.** We froze the same comparison for the four deployments that had no tracks yet. They gave no forecast at all. A third season [repeated it as a planned test](group-keeps-course.md#why-passing-was-not-enough), and it passed there: +0.11 (0.04 to 0.29). But we detect nothing beyond a course pooled from those earlier whales and the neighbours themselves.
-- **Something they all meet now**, such as prey, a slope or a sound. The data cannot separate this from attention to neighbours. It is the rival that remains. The whales also [hunt at similar depths](shared-depth.md), as one food layer would suggest.
+- **Something they all meet now**, such as prey, a slope or a sound. The data cannot separate this from attention to neighbours. It is the rival that remains.
+  It is not something they first meet at the depth of the hunt: a whale that has just begun its dive [goes the way of the others already](newcomer-course.md). The whales also [hunt at similar depths](shared-depth.md), as one food layer would suggest.
 - **A tide.** The main tide of 12.42 hours [is ruled out](../theories/failed/tide-carries-whales.md) as the main cause: at most about a quarter of the shared velocity, or half of the common speed. Daily tides were left open in 2017-2018. With [three years on one compass](way-of-the-place.md) they too make at most a fifth, and a habit of the place at that hour at most 16%. Tides that lose their phase within days stay open.
 
 So this is a fact about what whales share, and **not evidence that they listen**. It does set a trap for listener studies. A neighbour's sounds carry its position, its position carries the group's

@@ -1,0 +1,22 @@
+Blake Escarpment, all seasons, 3045 pairs of whales in the same two minutes, 15 degrees apart or more
+  speed away x speed away                      40 encounters, worth  8.8: +0.353 (+0.199 to +0.491), widened +0.123 to +0.559
+  speed away x speed across                    40 encounters, worth  7.9: +0.279 (+0.171 to +0.352), widened +0.122 to +0.386
+  speed across x speed across                  40 encounters, worth  8.9: +0.270 (+0.164 to +0.365), widened +0.115 to +0.409
+  all three                                    40 encounters, worth  8.5: +0.286 (+0.186 to +0.347), widened +0.141 to +0.375
+  speed away x speed away, no largest encounter 39 encounters, worth  9.0: +0.293 (+0.153 to +0.442), widened +0.092 to +0.507
+  turning, (mrad/s)2, beside the velocity      40 encounters, worth  8.2: -0.010 (-0.019 to -0.002), widened -0.023 to +0.001
+  turning alone, no velocity, one side (< 90)  38 encounters, worth  8.6: +0.016 (+0.007 to +0.024), widened +0.002 to +0.028
+  ble384: speed away x speed away              16 encounters, worth  4.4: +0.488 (+0.239 to +0.598), widened +0.017 to +0.697
+  ble384: turning beside the velocity          16 encounters, worth  5.0: -0.014 (-0.019 to -0.002), widened -0.024 to +0.007
+  ble705: speed away x speed away              14 encounters, worth  3.4: +0.095 (-0.126 to +0.297), widened -0.330 to +0.485
+  ble705: turning beside the velocity          14 encounters, worth  3.2: -0.003 (-0.042 to +0.010), widened -0.098 to +0.028
+mean product of the two speeds, m2/s2: away, across
+   15 to  60 degrees apart, 1790 pairs: +0.36, +0.17
+   60 to  90 degrees apart,  580 pairs: -0.06, +0.05
+   90 to 180 degrees apart,  675 pairs: -0.11, -0.30
+made worlds, 200 each: how often is speed away x speed away above 0 (95%, not widened), mean and spread of the turning found
+  common velocity 0.55 m/s           100%   -0.000 +- 0.005
+  recorder turns by 0.13 mrad/s        3%   +0.016 +- 0.005
+  recorder turns by 0.3 mrad/s         4%   +0.090 +- 0.015
+  both, 0.55 m/s and 0.13 mrad/s     100%   +0.017 +- 0.008
+  neither                              3%   -0.000 +- 0.002

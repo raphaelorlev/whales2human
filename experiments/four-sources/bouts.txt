@@ -1,0 +1,99 @@
+('sw090a', 'sw090a002_12388', '10') rows, linked, outside, numbers, duration s, peak 34 34 0 3 138.2962417 2
+('sw090b', 'sw090b002_10922', '8') rows, linked, outside, numbers, duration s, peak 34 34 0 3 138.3070146 2
+raw missing one or more medians 0 of 34
+  overlap edges 7 minimum 2 clique [(2100, 2385), (2101, 2386)]
+    quartet can extend ['ABAB', 'ABBA']
+  IPI edges 168 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+  both edges 171 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+   witness (2091, 2376) 3.2250000 3.2416667
+   witness (2100, 2385) 3.2666667 3.2916667
+   witness (2101, 2386) 3.3916667 3.4333333
+   witness (2117, 2402) 3.5291667 3.4416667
+clean1 missing one or more medians 1 of 34
+  overlap edges 7 minimum 2 clique [(2100, 2385), (2101, 2386)]
+    quartet can extend ['ABAB', 'ABBA']
+  IPI edges 158 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+  both edges 161 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+   witness (2091, 2376) 3.2250000 3.2416667
+   witness (2100, 2385) 3.2583333 3.2916667
+   witness (2101, 2386) 3.3833333 3.4333333
+   witness (2117, 2402) 3.5250000 3.4416667
+low missing one or more medians 1 of 34
+  overlap edges 7 minimum 2 clique [(2100, 2385), (2101, 2386)]
+    quartet can extend ['ABAB', 'ABBA']
+  IPI edges 158 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+  both edges 161 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+   witness (2091, 2376) 3.2250000 3.2416667
+   witness (2100, 2385) 3.2583333 3.2916667
+   witness (2101, 2386) 3.3833333 3.4333333
+   witness (2117, 2402) 3.5250000 3.4416667
+clean10 missing one or more medians 1 of 34
+  overlap edges 7 minimum 2 clique [(2100, 2385), (2101, 2386)]
+    quartet can extend ['ABAB', 'ABBA']
+  IPI edges 158 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+  both edges 161 minimum 2 clique [(2091, 2376), (2117, 2402)]
+    quartet can extend ['ABAB']
+   witness (2091, 2376) 3.2250000 3.2416667
+   witness (2100, 2385) 3.2583333 3.2916667
+   witness (2101, 2386) 3.3833333 3.4333333
+   witness (2117, 2402) 3.5250000 3.4416667
+('sw090a', 'sw090a004_29065', '17') rows, linked, outside, numbers, duration s, peak 45 42 3 3 114.4288238 2
+('sw090b', 'sw090b004_27614', '15') rows, linked, outside, numbers, duration s, peak 44 42 2 2 114.4408714 2
+raw missing one or more medians 0 of 42
+  overlap edges 15 minimum 2 clique [(2205, 2492), (2206, 2493)]
+    quartet can extend ['ABAA', 'ABAB', 'ABBA', 'ABBB']
+  IPI edges 341 minimum 4 clique [(2168, 2455), (2173, 2460), (2190, 2477), (2201, 2488)]
+    delete to reach two at least two
+  both edges 343 minimum 4 clique [(2168, 2455), (2173, 2460), (2190, 2477), (2201, 2488)]
+    delete to reach two at least two
+   witness (2168, 2455) 1.4666667 2.2750000
+   witness (2173, 2460) 2.9166667 3.2166667
+   witness (2190, 2477) 3.1750000 3.3333333
+   witness (2201, 2488) 3.4666667 3.5083333
+   witness (2205, 2492) 3.4583333 3.4916667
+   witness (2206, 2493) 3.2500000 3.2416667
+clean1 missing one or more medians 6 of 42
+  overlap edges 11 minimum 2 clique [(2205, 2492), (2206, 2493)]
+    quartet can extend ['ABAA', 'ABAB', 'ABBA', 'ABBB']
+  IPI edges 263 minimum 4 clique [(2168, 2455), (2173, 2460), (2184, 2471), (2201, 2488)]
+    delete to reach two at least two
+  both edges 266 minimum 4 clique [(2168, 2455), (2173, 2460), (2184, 2471), (2201, 2488)]
+    delete to reach two at least two
+   witness (2168, 2455) 1.4666667 2.2666667
+   witness (2173, 2460) 2.9916667 3.2250000
+   witness (2184, 2471) 3.3083333 3.3916667
+   witness (2201, 2488) 3.4666667 3.5083333
+   witness (2205, 2492) 3.4583333 3.4916667
+   witness (2206, 2493) 3.2500000 3.2416667
+low missing one or more medians 11 of 42
+  overlap edges 11 minimum 2 clique [(2205, 2492), (2206, 2493)]
+    quartet can extend ['ABAA', 'ABAB', 'ABBA', 'ABBB']
+  IPI edges 187 minimum 3 clique [(2175, 2462), (2184, 2471), (2201, 2488)]
+    delete to reach two [(2184, 2471)]
+  both edges 192 minimum 3 clique [(2175, 2462), (2184, 2471), (2201, 2488)]
+    delete to reach two [(2184, 2471)]
+   witness (2175, 2462) 3.1333333 3.2583333
+   witness (2184, 2471) 3.3083333 3.3916667
+   witness (2201, 2488) 3.4666667 3.5083333
+   witness (2205, 2492) 3.4583333 3.4916667
+   witness (2206, 2493) 3.2500000 3.2416667
+clean10 missing one or more medians 6 of 42
+  overlap edges 11 minimum 2 clique [(2205, 2492), (2206, 2493)]
+    quartet can extend ['ABAA', 'ABAB', 'ABBA', 'ABBB']
+  IPI edges 263 minimum 4 clique [(2168, 2455), (2173, 2460), (2184, 2471), (2201, 2488)]
+    delete to reach two at least two
+  both edges 266 minimum 4 clique [(2168, 2455), (2173, 2460), (2184, 2471), (2201, 2488)]
+    delete to reach two at least two
+   witness (2168, 2455) 1.4666667 2.2750000
+   witness (2173, 2460) 2.9916667 3.2250000
+   witness (2184, 2471) 3.3083333 3.3916667
+   witness (2201, 2488) 3.4666667 3.5083333
+   witness (2205, 2492) 3.4583333 3.4916667
+   witness (2206, 2493) 3.2500000 3.2416667

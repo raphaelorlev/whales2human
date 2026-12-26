@@ -1,0 +1,5 @@
+2018-2019: 244 whales, 23 days
+  same time, same direction              +0.439 (+0.290 to +0.569), widened +0.247 to +0.607
+  same time, same line                   +0.103 (+0.003 to +0.207), widened -0.025 to +0.237
+  3 days apart or more, same line        +0.008 (-0.019 to +0.049), widened -0.027 to +0.061
+  3 days apart or more, same direction   +0.002 (-0.045 to +0.078), widened -0.059 to +0.100

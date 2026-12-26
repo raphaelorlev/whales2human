@@ -1,0 +1,12 @@
+134 recordings, 1017 codas added, 65% found again
+  no hunting whale before it: 554 of 821, 67%
+  one: 65 of 114, 57%
+  two: 23 of 49, 47%
+  three or more: 21 of 33, 64%
+found with a hunting whale less without: -11.9% (95% -19.5% to -4.0%, by drawing recordings)
+pairs of a coda and a hunting whale that a finder like this keeps, for each 100 it would keep if whales did not matter: 86
+323 hunting whales before an added coda, 182 of them where it was found
+  pause: 18.1% where the coda was found, 16.3% where it was missed, difference +1.8% (95% -5.7% to +8.6%, by drawing recordings)
+    found less all: +0.8% (95% -2.6% to +3.7%, by drawing recordings)
+  lost: 7.1% where the coda was found, 5.7% where it was missed, difference +1.5% (95% -4.9% to +8.0%, by drawing recordings)
+    found less all: +0.6% (95% -2.1% to +3.5%, by drawing recordings)

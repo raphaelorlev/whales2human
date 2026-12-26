@@ -1,0 +1,32 @@
+THE TEST
+  every day, as planned: nothing left out
+    share by speed, days          +0.088 (-0.003 to +0.147), widened -0.030 to +0.164, 216 tracks, 44 units. Below +0.23: yes
+    share by speed, runs of dates +0.088 (-0.054 to +0.149), widened -0.111 to +0.173, 216 tracks, 32 units. Below +0.23: yes
+    line of the place, days          +0.006 (-0.054 to +0.081), widened -0.064 to +0.094, 227 tracks, 49 units. Below +0.18: yes
+    line of the place, runs of dates +0.012 (-0.057 to +0.110), widened -0.072 to +0.130, 227 tracks, 36 units. Below +0.18: yes
+  without days marked "other": left out of the first score 6 days with 36 tracks, of the second 7 days with 40 tracks: ble705 20200315, ble705 20200317, ble705 20200503, ble705 20200520, sav509 20190417, sav509 20190521, sav509 20190611
+    share by speed, days          +0.091 (-0.030 to +0.149), widened -0.078 to +0.173, 180 tracks, 38 units. Below +0.23: yes
+    share by speed, runs of dates +0.091 (-0.101 to +0.152), widened -0.195 to +0.183, 180 tracks, 28 units. Below +0.23: yes
+    line of the place, days          +0.025 (-0.052 to +0.120), widened -0.068 to +0.140, 187 tracks, 42 units. Below +0.18: yes
+    line of the place, runs of dates +0.029 (-0.055 to +0.142), widened -0.075 to +0.169, 187 tracks, 31 units. Below +0.18: yes
+  without days marked "other" or with pilot whales: left out of the first score 11 days with 45 tracks, of the second 15 days with 52 tracks: ble501 20171207, ble501 20180214, ble501 20180310, ble501 20180427, ble501 20180428, ble705 20200315, ble705 20200317, ble705 20200503, ble705 20200520, sav509 20190417, sav509 20190521, sav509 20190611, sav679 20200622, wil379 20180811, wil379 20181014
+    share by speed, days          +0.086 (-0.026 to +0.143), widened -0.076 to +0.168, 171 tracks, 33 units. Below +0.23: yes
+    share by speed, runs of dates +0.086 (-0.108 to +0.144), widened -0.207 to +0.174, 171 tracks, 24 units. Below +0.23: yes
+    line of the place, days          +0.009 (-0.070 to +0.102), widened -0.091 to +0.126, 175 tracks, 34 units. Below +0.18: yes
+    line of the place, runs of dates +0.010 (-0.078 to +0.124), widened -0.106 to +0.160, 175 tracks, 25 units. Below +0.18: yes
+all seasons, no test
+  every day, as planned: nothing left out
+    share by speed, days          +0.101 (+0.038 to +0.150), widened +0.022 to +0.162, 450 tracks, 66 units. Below +0.23: yes
+    share by speed, runs of dates +0.101 (+0.020 to +0.147), widened -0.007 to +0.162, 450 tracks, 47 units. Below +0.23: yes
+    line of the place, days          +0.008 (-0.021 to +0.043), widened -0.026 to +0.049, 471 tracks, 72 units. Below +0.18: yes
+    line of the place, runs of dates +0.016 (-0.018 to +0.063), widened -0.024 to +0.072, 471 tracks, 52 units. Below +0.18: yes
+  without days marked "other": left out of the first score 8 days with 56 tracks, of the second 10 days with 64 tracks: ble384 20181120, ble384 20190406, ble384 20190728, ble705 20200315, ble705 20200317, ble705 20200503, ble705 20200520, sav509 20190417, sav509 20190521, sav509 20190611
+    share by speed, days          +0.099 (+0.027 to +0.150), widened +0.004 to +0.166, 394 tracks, 58 units. Below +0.23: yes
+    share by speed, runs of dates +0.099 (+0.010 to +0.144), widened -0.028 to +0.163, 394 tracks, 41 units. Below +0.23: yes
+    line of the place, days          +0.010 (-0.019 to +0.049), widened -0.024 to +0.055, 407 tracks, 62 units. Below +0.18: yes
+    line of the place, runs of dates +0.017 (-0.017 to +0.067), widened -0.026 to +0.079, 407 tracks, 44 units. Below +0.18: yes
+  without days marked "other" or with pilot whales: left out of the first score 18 days with 102 tracks, of the second 23 days with 114 tracks: ble384 20181120, ble384 20181125, ble384 20181218, ble384 20190208, ble384 20190323, ble384 20190406, ble384 20190728, ble384 20191023, ble501 20171207, ble501 20180214, ble501 20180310, ble501 20180427, ble501 20180428, ble705 20200315, ble705 20200317, ble705 20200503, ble705 20200520, sav509 20190417, sav509 20190521, sav509 20190611, sav679 20200622, wil379 20180811, wil379 20181014
+    share by speed, days          +0.098 (+0.027 to +0.147), widened +0.003 to +0.164, 348 tracks, 48 units. Below +0.23: yes
+    share by speed, runs of dates +0.098 (+0.007 to +0.138), widened -0.042 to +0.160, 348 tracks, 33 units. Below +0.23: yes
+    line of the place, days          -0.002 (-0.036 to +0.040), widened -0.043 to +0.049, 357 tracks, 49 units. Below +0.18: yes
+    line of the place, runs of dates +0.000 (-0.039 to +0.053), widened -0.048 to +0.065, 357 tracks, 34 units. Below +0.18: yes

@@ -1,0 +1,19 @@
+2022 3654 files, 361 with bouts, {'edge': 102, 'exact90': 0, 'with rows': 271, 'spacing': 27, 'empty': 39}
+591 cases, 556 rows, 251 files, 103 days, 30 weeks
+all 591 active before/after 1933 1832 with activity after 401 change -0.014241
+below 30 23 active before/after 13 66 with activity after 23 change 0.192029
+2024 2695 files, 254 with bouts, {'edge': 82, 'exact90': 0, 'with rows': 178, 'spacing': 14, 'empty': 24}
+456 cases, 421 rows, 166 files, 65 days, 24 weeks
+all 456 active before/after 1466 1442 with activity after 303 change -0.004386
+below 30 14 active before/after 11 67 with activity after 14 change 0.333333
+Season, matched, active before, losses at 60 s / 180 s / end, active subset losses
+2022 572 400 [ 24  93 177] [11 48 86]
+2024 446 300 [ 23  74 152] [11 31 67]
+all 1018 700 [ 47 167 329] [ 22  79 153]
+Fewer than 30 earlier clicks 275
+At 60 s by original class: unmatched, retained, lost
+below 30 [ 4  1 32]
+uncertain [ 15 350  14]
+certified [ 10 620   1]
+Detections: fixed, count, then 60 s / 180 s / end with unmatched kept, then stressed
+[905 897 893 846 779 881 845 771]

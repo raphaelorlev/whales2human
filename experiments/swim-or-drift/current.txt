@@ -1,0 +1,6 @@
+ble nearest   1607 moments, m/s | 300 m: middle 0.17, 99% below 0.58, fastest 0.73 | 400 m: middle 0.15, 99% below 0.51, fastest 0.68 | 600 m: middle 0.11, 99% below 0.39, fastest 0.60 | 800 m: middle 0.09, 99% below 0.30, fastest 0.41
+ble strongest 1607 moments, m/s | 300 m: middle 0.22, 99% below 0.62, fastest 0.77 | 400 m: middle 0.20, 99% below 0.59, fastest 0.76 | 600 m: middle 0.15, 99% below 0.44, fastest 0.61 | 800 m: middle 0.11, 99% below 0.34, fastest 0.43
+sav nearest   1607 moments, m/s | 300 m: middle 0.56, 99% below 1.27, fastest 1.50 | 400 m: middle 0.51, 99% below 1.12, fastest 1.24 | 600 m: middle 0.32, 99% below 0.71, fastest 0.86 | 800 m: middle 0.05, 99% below 0.34, fastest 0.51
+sav strongest 1607 moments, m/s | 300 m: middle 0.60, 99% below 1.32, fastest 1.51 | 400 m: middle 0.58, 99% below 1.18, fastest 1.35 | 600 m: middle 0.39, 99% below 0.80, fastest 0.88 | 800 m: middle 0.11, 99% below 0.41, fastest 0.66
+wil nearest   1607 moments, m/s | 300 m: middle 0.25, 99% below 1.00, fastest 1.54 | 400 m: middle 0.01, 99% below 0.91, fastest 1.58
+wil strongest 1607 moments, m/s | 300 m: middle 0.45, 99% below 1.23, fastest 1.61 | 400 m: middle 0.34, 99% below 1.08, fastest 1.57

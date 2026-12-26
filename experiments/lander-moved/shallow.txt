@@ -1,0 +1,33 @@
+Bent rays: the water depth that water.py would find, and the depth of the whale by our tracks
+  Wilmington, summer   water 460 m, whale 161 m | 276 m away: water 449, whale 160, echo +0.4 deg | 552 m away: water 442, whale 158, echo +0.7 deg | 1380 m away: water 394, whale 142, echo +1.7 deg
+  Wilmington, summer   water 460 m, whale 239 m | 276 m away: water 452, whale 238, echo +0.4 deg | 552 m away: water 447, whale 235, echo +0.7 deg | 1380 m away: water 412, whale 219, echo +1.8 deg
+  Wilmington, summer   water 460 m, whale 322 m | 276 m away: water 455, whale 320, echo +0.4 deg | 552 m away: water 451, whale 318, echo +0.7 deg | 1380 m away: water 425, whale 301, echo +1.7 deg
+  Wilmington, Gulf Stream water 460 m, whale 161 m | 276 m away: water 442, whale 157, echo +0.6 deg | 552 m away: water 434, whale 154, echo +1.0 deg | 1380 m away: water 388, whale 128, echo +1.8 deg
+  Wilmington, Gulf Stream water 460 m, whale 239 m | 276 m away: water 445, whale 235, echo +0.8 deg | 552 m away: water 437, whale 231, echo +1.3 deg | 1380 m away: water 394, whale 200, echo +2.5 deg
+  Wilmington, Gulf Stream water 460 m, whale 322 m | 276 m away: water 448, whale 317, echo +0.9 deg | 552 m away: water 441, whale 313, echo +1.4 deg | 1380 m away: water 404, whale 281, echo +2.8 deg
+  Wilmington, winter   water 460 m, whale 161 m | 276 m away: water 460, whale 162, echo +0.0 deg | 552 m away: water 459, whale 161, echo +0.0 deg | 1380 m away: water 459, whale 152, echo +0.0 deg
+  Wilmington, winter   water 460 m, whale 239 m | 276 m away: water 459, whale 240, echo +0.0 deg | 552 m away: water 458, whale 238, echo +0.1 deg | 1380 m away: water 453, whale 226, echo +0.3 deg
+  Wilmington, winter   water 460 m, whale 322 m | 276 m away: water 460, whale 322, echo +0.0 deg | 552 m away: water 459, whale 320, echo +0.1 deg | 1380 m away: water 452, whale 306, echo +0.4 deg
+  Blake Escarpment, mild water 868 m, whale 304 m | 521 m away: water 845, whale 299, echo +0.4 deg | 1042 m away: water 835, whale 294, echo +0.7 deg | 2604 m away: water 769, whale 261, echo +1.3 deg
+  Blake Escarpment, mild water 868 m, whale 451 m | 521 m away: water 850, whale 446, echo +0.5 deg | 1042 m away: water 840, whale 441, echo +0.8 deg | 2604 m away: water 784, whale 401, echo +1.7 deg
+  Blake Escarpment, mild water 868 m, whale 608 m | 521 m away: water 853, whale 602, echo +0.5 deg | 1042 m away: water 844, whale 598, echo +1.0 deg | 2604 m away: water 791, whale 561, echo +2.0 deg
+
+Heights must shrink to, so that the echoes fit the listed water depth: sav505 0.89, sav509 0.87, sav510 0.94, sav679 0.86, wil379 0.75, wil504 0.83, wil511 0.82, wil532 0.79
+
+The planned score of T-2559 again: two whales of one recording, all pairs | less strangers at the same place
+  as published, 667 whales: HELD
+    both places  +0.43 (+0.27 to +0.58), 344 pairs on 45 days | +0.37 (+0.18 to +0.53), 318 pairs on 43 days
+    sav          +0.52 (+0.27 to +0.71), 156 pairs on 15 days | +0.39 (+0.05 to +0.62), 138 pairs on 14 days   middle depth 358 m
+    wil          +0.37 (+0.17 to +0.59), 188 pairs on 30 days | +0.35 (+0.14 to +0.56), 180 pairs on 29 days   middle depth 239 m
+  water as listed, 665 whales: HELD
+    both places  +0.40 (+0.23 to +0.55), 346 pairs on 45 days | +0.32 (+0.13 to +0.50), 317 pairs on 43 days
+    sav          +0.52 (+0.27 to +0.71), 156 pairs on 15 days | +0.37 (+0.08 to +0.59), 138 pairs on 14 days   middle depth 361 m
+    wil          +0.31 (+0.09 to +0.54), 190 pairs on 30 days | +0.28 (+0.03 to +0.52), 179 pairs on 29 days   middle depth 239 m
+  water by the sound, 672 whales: HELD
+    both places  +0.41 (+0.27 to +0.55), 346 pairs on 45 days | +0.35 (+0.18 to +0.51), 317 pairs on 42 days
+    sav          +0.52 (+0.28 to +0.71), 158 pairs on 15 days | +0.37 (+0.04 to +0.61), 146 pairs on 14 days   middle depth 351 m
+    wil          +0.34 (+0.18 to +0.50), 188 pairs on 30 days | +0.34 (+0.15 to +0.53), 171 pairs on 28 days   middle depth 228 m
+  as listed, heights shrunk, 718 whales: HELD
+    both places  +0.33 (+0.15 to +0.51), 374 pairs on 48 days | +0.30 (+0.10 to +0.48), 341 pairs on 47 days
+    sav          +0.50 (+0.24 to +0.71), 155 pairs on 15 days | +0.38 (+0.05 to +0.63), 134 pairs on 15 days   middle depth 378 m
+    wil          +0.23 (-0.01 to +0.47), 219 pairs on 33 days | +0.24 (-0.03 to +0.48), 207 pairs on 32 days   middle depth 241 m

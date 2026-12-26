@@ -1,0 +1,8 @@
+3081 pairs. Waits in minutes, 10, 25, 50, 75, 90%: [1.1, 2.3, 6.2, 13.2, 20.0]
+  under 5 minutes 1358, 12 minutes or more 867, both whales in one recording 858
+squared error taken off by 0.42 times the mean depth of the earlier whales
+  all: 13% (6% to 20%), 634 later whales on 50 days, correlation +0.29 (+0.23 to +0.42), 3081 pairs
+  12 minutes or more: -0% (-7% to 18%), 280 later whales on 20 days, correlation +0.15 (+0.07 to +0.43), 867 pairs
+  under 12 minutes: 15% (6% to 21%), 544 later whales on 47 days, correlation +0.32 (+0.23 to +0.43), 2214 pairs
+  different recordings: 9% (3% to 20%), 432 later whales on 30 days, correlation +0.24 (+0.18 to +0.41), 2223 pairs
+  one recording: 15% (5% to 24%), 314 later whales on 41 days, correlation +0.33 (+0.24 to +0.46), 858 pairs

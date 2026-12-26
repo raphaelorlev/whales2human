@@ -1,0 +1,18 @@
+gulf/all
+AEON4-504             20 ships, 60 recordings:  6.5 toward   29,  16 from north, error  1.3, use | recorders.csv  6.5 toward   29, apart  0.0 | sea floor slopes by 0.1, up towards 31 from north
+AEON4JOB-929          18 ships, 50 recordings:  4.0 toward  168, 178 from north, error  1.1, use | recorders.csv  4.0 toward  168, apart  0.1 | sea floor slopes by 0.1, up towards 44 from north
+AEON2ECS-507          10 ships, 18 recordings:  1.0 toward  -32,  43 from north, error  1.4, -   | recorders.csv  0.0 toward    0, apart  1.0 | sea floor slopes by 0.1, up towards 295 from north
+AEON5WIB-696          21 ships, 39 recordings:  2.1 toward   55, 238 from north, error  1.3, -   | recorders.csv  0.0 toward    0, apart  2.1 | sea floor slopes by 0.5, up towards 277 from north
+AE22023-705            0 ships, too few
+2022                   0 ships, too few
+2023                   0 ships, too few
+2024                   0 ships, too few
+gulf/ours
+AEON4-504              0 ships, too few
+AEON4JOB-929          12 ships, 23 recordings:  3.1 toward -155, 215 from north, error  1.4, use | recorders.csv  4.0 toward  168, apart  2.4 | sea floor slopes by 0.1, up towards 44 from north
+AEON2ECS-507           0 ships, too few
+AEON5WIB-696          42 ships, 94 recordings:  1.8 toward   73, 256 from north, error  0.9, use | recorders.csv  0.0 toward    0, apart  1.8 | sea floor slopes by 0.5, up towards 277 from north
+AE22023-705            5 ships,  9 recordings:  1.8 toward   20, 293 from north, error  3.3, -   | recorders.csv  0.0 toward    0, apart  1.8 | sea floor slopes by 0.1, up towards 295 from north
+2022                  15 ships, 28 recordings:  6.2 toward  142, 284 from north, error  5.3, -   | recorders.csv  0.0 toward    0, apart  6.2 | sea floor slopes by 0.2, up towards 100 from north
+2023                  10 ships, 14 recordings: 12.2 toward   -2, 235 from north, error  4.0, -   | recorders.csv  6.1 toward  -25, apart  7.0 | sea floor slopes by 0.2, up towards 100 from north
+2024                  12 ships, 23 recordings:  2.5 toward  112, 255 from north, error  1.4, -   | recorders.csv  0.0 toward    0, apart  2.5 | sea floor slopes by 0.2, up towards 100 from north

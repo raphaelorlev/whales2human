@@ -1,0 +1,8 @@
+the test       1. all newcomers                               120 newcomers, 31 times, 24 days, most on one day 30, newcomer at 276 m, hunters at 551 m
+the test       2. hunters 200 m deeper than the newcomer      79 newcomers, 19 times, 14 days, most on one day 29, newcomer at 238 m, hunters at 714 m
+2017-2018      1. all newcomers                               68 newcomers, 10 times, 9 days, most on one day 30, newcomer at 316 m, hunters at 673 m
+2017-2018      2. hunters 200 m deeper than the newcomer      55 newcomers, 8 times, 6 days, most on one day 29, newcomer at 292 m, hunters at 753 m
+2019-2020      1. all newcomers                               48 newcomers, 17 times, 12 days, most on one day 11, newcomer at 211 m, hunters at 380 m
+2019-2020      2. hunters 200 m deeper than the newcomer      23 newcomers, 10 times, 7 days, most on one day 10, newcomer at 156 m, hunters at 537 m
+other places   1. all newcomers                               4 newcomers, 4 times, 3 days, most on one day 2, newcomer at 216 m, hunters at 370 m
+other places   2. hunters 200 m deeper than the newcomer      1 newcomers, 1 times, 1 days, most on one day 1, newcomer at 123 m, hunters at 462 m

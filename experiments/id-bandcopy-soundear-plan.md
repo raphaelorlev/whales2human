@@ -1,0 +1,7 @@
+# Hold near thresholds fixed and move only the query to the far receiver
+
+Use the [235 readable 120-second cases](id-bandcopy-soundhold.md) including all 44 outside bearings from the original held-date check. #3137 measured cross-receiver accuracy on pairs selected to include an own bearing. #3144 tested historical alternatives. Neither reports paired changes in held-date rejection when moving only the query. Use only their public derived inputs and previous local fold thresholds.
+
+Join by literal encounter and start. Keep both earlier references near, preserve their order and use the exact near-only thresholds from each full held-date fold for both methods. Check receiver metadata, original decisions and input hashes. Record missing far queries separately, never as rejections. Compare the larger scaled similarity and absolute gap with strict exceedance. Preserve the checked switch below −1.5. No refitting or threshold search.
+
+On common triples count both accepted, near only, far only and both held, with checked choice flips among joint acceptances. Show represented correct counts including holds in the denominator, outside assignments and unresolved outputs, overall and by date. This is a retrospective measurement comparison. Far extraction uses the measured delay to align the query and cannot stand in for blind direction inference. Neither independent sources nor device effects are identified.

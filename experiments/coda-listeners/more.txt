@@ -1,0 +1,21 @@
+the test part, as scored
+  pause: 61 of 445 pairs (419 events, 70 encounters), 0.1441 expected; excess -0.0070 (95% -0.0423 to +0.0282), p 0.6470, SD of moves 0.0156
+  pace: 90 bouts, 94 pairs, 40 encounters; change -0.0085 (95% -0.0310 to +0.0140), p 0.4520
+  hunting listeners at the codas 445, at moved times 534 (SD 23)
+without WIL2019-532 of 18 August 2020, where a machine was heard
+  pause: 56 of 395 pairs (372 events, 69 encounters), 0.1486 expected; excess -0.0068 (95% -0.0467 to +0.0331), p 0.6800, SD of moves 0.0169
+  pace: 88 bouts, 92 pairs, 39 encounters; change -0.0101 (95% -0.0332 to +0.0129), p 0.3730
+  hunting listeners at the codas 395, at moved times 475 (SD 22)
+without Blake Escarpment
+  pause: 52 of 375 pairs (361 events, 64 encounters), 0.1495 expected; excess -0.0108 (95% -0.0514 to +0.0298), p 0.5340, SD of moves 0.0172
+  pace: 79 bouts, 81 pairs, 37 encounters; change -0.0089 (95% -0.0330 to +0.0152), p 0.4510
+  hunting listeners at the codas 375, at moved times 459 (SD 22)
+Blake Escarpment alone
+  pause: 9 of 70 pairs (58 events, 6 encounters), 0.1152 expected; excess +0.0134 (95% -0.1149 to +0.1417), p 0.7540, SD of moves 0.0384
+  pace: 11 bouts, 13 pairs, 3 encounters; change -0.0053 (95% -0.1330 to +0.1224), p 0.8560
+  hunting listeners at the codas 70, at moved times 74 (SD 8)
+the open and the test part together
+  pause: 93 of 642 pairs (524 events, 72 encounters), 0.1353 expected; excess +0.0096 (95% -0.0234 to +0.0425), p 0.4740, SD of moves 0.0134
+  pace: 117 bouts, 128 pairs, 42 encounters; change -0.0125 (95% -0.0407 to +0.0156), p 0.1970
+  hunting listeners at the codas 642, at moved times 735 (SD 27)
+both seas together, by their errors: 132 of 896 pairs; excess -0.0077 (95% -0.0355 to +0.0201)

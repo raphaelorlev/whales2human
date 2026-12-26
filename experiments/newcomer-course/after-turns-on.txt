@@ -1,0 +1,32 @@
+as planned                         180 s: 110 pairs, mean product  +0.041, correlation +0.15: +0.06, as high as the whales in 0.30%
+as planned                         360 s:  53 pairs, mean product  +0.112, correlation +0.26: +0.09, as high as the whales in 0.60%
+wrong sounds left in               180 s: 117 pairs, mean product  -0.265, correlation -0.04: +0.09, as high as the whales in 0.70%
+wrong sounds left in               360 s:  54 pairs, mean product  +0.079, correlation +0.07: +0.08, as high as the whales in 0.55%
+less than 1.5 degrees a minute     180 s: 108 pairs, mean product  +0.022, correlation +0.08: +0.05, as high as the whales in 0.15%
+less than 1.5 degrees a minute     360 s:  49 pairs, mean product  +0.074, correlation +0.25: +0.07, as high as the whales in 0.55%
+wrong place may change it by 0.4   180 s: 168 pairs, mean product  +0.080, correlation +0.24: +0.07, as high as the whales in 0.50%
+wrong place may change it by 0.4   360 s:  82 pairs, mean product  +0.069, correlation +0.21: +0.05, as high as the whales in 0.25%
+by 0.1 only                        180 s:  53 pairs, mean product  +0.027, correlation +0.04: +0.05, as high as the whales in 0.30%
+by 0.1 only                        360 s:  23 pairs, mean product  +0.068, correlation +0.15: +0.05, as high as the whales in 0.30%
+without the ships at BLE           180 s:  91 pairs, mean product  +0.040, correlation +0.14: +0.04, as high as the whales in 0.25%
+without the ships at BLE           360 s:  46 pairs, mean product  +0.124, correlation +0.27: +0.09, as high as the whales in 0.60%
+without the ships at CHB           180 s:  88 pairs, mean product  +0.030, correlation +0.12: +0.05, as high as the whales in 0.10%
+without the ships at CHB           360 s:  41 pairs, mean product  +0.086, correlation +0.19: +0.07, as high as the whales in 0.55%
+without the ships at HAT           180 s:  96 pairs, mean product  +0.057, correlation +0.19: +0.07, as high as the whales in 0.95%
+without the ships at HAT           360 s:  47 pairs, mean product  +0.093, correlation +0.22: +0.08, as high as the whales in 0.45%
+without the ships at JAX           180 s:  71 pairs, mean product  +0.036, correlation +0.10: +0.06, as high as the whales in 0.20%
+without the ships at JAX           360 s:  30 pairs, mean product  +0.161, correlation +0.40: +0.14, as high as the whales in 2.60%
+without the ships at SAV           180 s: 106 pairs, mean product  +0.041, correlation +0.14: +0.05, as high as the whales in 0.50%
+without the ships at SAV           360 s:  52 pairs, mean product  +0.114, correlation +0.26: +0.09, as high as the whales in 0.50%
+without the ships at VAC           180 s: 103 pairs, mean product  +0.044, correlation +0.16: +0.06, as high as the whales in 0.20%
+without the ships at VAC           360 s:  50 pairs, mean product  +0.113, correlation +0.26: +0.08, as high as the whales in 0.60%
+without the ships at WIL           180 s: 105 pairs, mean product  +0.039, correlation +0.13: +0.05, as high as the whales in 0.50%
+without the ships at WIL           360 s:  52 pairs, mean product  +0.111, correlation +0.26: +0.09, as high as the whales in 0.55%
+VAC 180 s: 7 pairs
+HAT 180 s: 14 pairs
+CHB 180 s: 22 pairs
+JAX 180 s: 39 pairs
+VAC 360 s: 3 pairs
+HAT 360 s: 6 pairs
+CHB 360 s: 12 pairs
+JAX 360 s: 23 pairs

@@ -1,0 +1,21 @@
+T-2233, two whales heard at the same time inside the Gulf, 472 pairs, likeness +0.295. Strangers with a turn of
+    0.15 degrees a minute                                +0.09 (-0.03 to +0.21), as high as the whales in 0.1%
+    0.17 degrees a minute                                +0.11 (-0.01 to +0.23), as high as the whales in 0.2%
+    0.2 degrees a minute                                 +0.14 (+0.02 to +0.26), as high as the whales in 0.5%
+    0.23 degrees a minute                                +0.17 (+0.05 to +0.28), as high as the whales in 1.5%
+    0.25 degrees a minute                                +0.18 (+0.06 to +0.30), as high as the whales in 2.8%
+    0.3 degrees a minute                                 +0.22 (+0.11 to +0.34), as high as the whales in 10.7%
+T-3175, 83 new whales inside the Gulf, likeness +0.411. Strangers with a turn that goes on for all ten minutes
+    0.15 degrees a minute                                +0.18 (-0.10 to +0.44), as high as the whales in 4.0%
+    0.17 degrees a minute                                +0.19 (-0.09 to +0.44), as high as the whales in 4.8%
+    0.2 degrees a minute                                 +0.20 (-0.07 to +0.45), as high as the whales in 6.0%
+    0.23 degrees a minute                                +0.22 (-0.05 to +0.47), as high as the whales in 7.2%
+    0.25 degrees a minute                                +0.23 (-0.04 to +0.48), as high as the whales in 8.3%
+    0.3 degrees a minute                                 +0.25 (-0.01 to +0.50), as high as the whales in 11.1%
+T-3175, 154 new whales at all seven places, likeness +0.328. Strangers with a turn that goes on for all ten minutes
+    0.15 degrees a minute                                +0.10 (-0.10 to +0.30), as high as the whales in 1.2%
+    0.17 degrees a minute                                +0.11 (-0.09 to +0.31), as high as the whales in 1.5%
+    0.2 degrees a minute                                 +0.13 (-0.07 to +0.32), as high as the whales in 2.3%
+    0.23 degrees a minute                                +0.14 (-0.06 to +0.34), as high as the whales in 3.0%
+    0.25 degrees a minute                                +0.15 (-0.04 to +0.34), as high as the whales in 3.8%
+    0.3 degrees a minute                                 +0.18 (-0.02 to +0.36), as high as the whales in 5.9%

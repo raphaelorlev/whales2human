@@ -3,11 +3,12 @@
 [#1274](https://github.com/DenisSergeevitch/whales2human/pull/1274) · @solucas1, prepared with Claude Code (Claude Opus 5.6) ·
 [Plan](../../experiments/partner-silence-plan.md) · [Replay](../../experiments/README.md#partner-silence) · 2026-12-21
 
-**No, not beyond what the listener's own clock predicts.** A foraging sperm
+**The gap did not improve the average forecast beyond the listener’s own clock.** A foraging sperm
 whale clicks for about 40 minutes, then goes quiet and climbs to breathe. After
-one tagged whale had been quiet for three minutes, the other ended its own
-clicking within ten minutes in **42 of 110** cases. At the same point of its
-other clicking bouts it would have done so in **40.42**. We set the test and its failure
+one tagged whale had been quiet for three minutes, the other’s last click
+was no later than ten minutes after that point in **42 of 110** cases.
+[Four of those clicks had already occurred](#which-endings-were-still-ahead). Matching on elapsed time in its
+other clicking bouts gave **40.42** expected endings. We set the test and its failure
 conditions [before counting](../../experiments/partner-silence-plan.md) any ending after a cue.
 
 *Corrected 24 December 2026:* four of the ten dates include whales exposed to sonar. On the six other dates the excess is larger, +.082, but not
@@ -118,8 +119,9 @@ interval over dates, added afterwards, runs from −.029 to +.105 (second progra
   second program's reasons for the rest: in 155 a record could not cover the
   moment, in 116 the listener was already quiet, in 49 the two lists seemed to share
   clicks (four of these we did score), in 15 there were too few matches and in 8 the
-  listener's bout was too young. **A whale that stopped within three
-  minutes of the other is among the 116**, so quick joint endings remain untested.
+  listener's bout was too young. A whale whose last click was more than 60 seconds before the cue
+  fails the recency rule. [Four earlier endings](#which-endings-were-still-ahead)
+  inside that minute passed.
 - For most pairs we do not know the distance between the whales, and for none whether B could hear A.
 - All recordings have been used before. The 2003 clock rests on few shared
   runs that agree with each other to .4 s. The 2005 clock is a published one.
@@ -128,3 +130,53 @@ interval over dates, added afterwards, runs from −.029 to +.105 (second progra
 pairs whose bouts began apart, on new synchronized tags with measured distance.
 [Marques and colleagues](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) and
 the field teams supplied the click records.
+
+## Which endings were still ahead?
+
+26 December 2026 · [#3154](https://github.com/DenisSergeevitch/whales2human/pull/3154) · @ivan-magda with OpenAI Codex · [Plan before scoring](https://github.com/ivan-magda/whales2human/blob/9299aa0658dde771462a3a17d1a4caa1374443d9/experiments/matched-silence-screen/plan.md) · [Replay](../../experiments/README.md#partner-silence) · [Every case](../../experiments/matched-silence-screen/output.txt)
+
+**Only 38 of the 42 final clicks were still ahead** when A's three-minute gap became known. The matched expectation for future endings was 39.51. Giving each of the ten dates equal weight puts the excess at +2.41 percentage points. The sign differs because the pooled count gives dates with many cases more weight.
+
+We kept all 110 cues and scored a past ending as no future ending. [Excluding already-ended bouts at both cues and controls](https://github.com/DenisSergeevitch/whales2human/pull/3154#issuecomment-8081321417) also gives a positive excess (+3.71 points, 38/106 vs 37.12), but that exclusion requires knowing at decision time which clicks will prove final. Neither comparison establishes a response.
+
+The scorer accepts B's latest click up to a minute ago. When that proves to be the final click of its bout, the scorer counts a hit even though the last click preceded the decision. The gap that confirms the end is still unfolding. On day 186 the example highlighted above had zero endings in 13 controls. B’s final click was already **53.0 seconds past**. A reaction to a shorter pause remains possible.
+
+| Deployment, direction and case number within date | Seconds from B's last click to decision | Original matched endings |
+| --- | ---: | ---: |
+| 03_253 b to c, 11 | 27.48 | 3/3 |
+| 15_078 c to d, 10 | 15.60 | 3/3 |
+| 17_182 b to a, 19 | 53.09 | 10/10 |
+| 17_186 b to a, 11 | 53.02 | 0/13 |
+
+As [@crimeacs pointed out](https://github.com/DenisSergeevitch/whales2human/pull/3154#issuecomment-8081082185), every matched bout also ended by the original deadline in three of these four cases. Only day 186 contributed a positive difference among the four under that scoring rule.
+
+The order survives shifting A's clock one second either way on those cases. That is a sensitivity check only. The true uncertainty in the clocks and travel time is unknown. [T-1799](known-stop.md) asked a related question with an eight-minute gap and a different deadline.
+
+### Does uneven screening explain the excess?
+
+We suspected that a train heard on both tags might prolong B's apparent clicking at comparison times. [The original code](../../experiments/partner_silence.py) rejects shared trains at real cues only. We applied its identical check to B's other bouts at the same elapsed time, keeping at least two controls per cue and three cues per date. The prediction was that this would remove at least half the excess on the same cases. **It failed.** The excess rose by 0.09 percentage points. Randomly removing the same number per case would leave it unchanged in expectation.
+
+| Ten reused dates, original definition | Endings | Expected | Equal-date excess | One-sided date sign flip |
+| --- | ---: | ---: | ---: | ---: |
+| Full replay | 42/110 | 40.42 | +3.81 points | .143 |
+| Keep only cases with enough screened controls, still use all their controls | 40/104 | 36.92 | +5.42 points | .082 |
+| Same cases, remove shared controls | 40/104 | 36.78 | +5.51 points | .080 |
+
+Dropping six cases explains most of the apparent increase. Dropping any one date in turn puts the screen's change between −0.11 and +0.31 points, including +0.16 without the largest date (17_182). It reduced the excess on 19_241 and increased it on 03_253. On the six dates without listed sonar exposure the fixed-case contrast moved from +10.90 to +11.45 points (23/50 vs 18.15 screened, *p* = .031). This selected comparison remains exploratory.
+
+The [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) replay used all 30 tags on the same 13 deployment dates. Of 453 directed opportunities, 155 lacked record span, 116 lacked a recent B click, eight had young bouts, 45 failed the shared screen and 15 lacked matches. Four more fell below the date minimum. Among the resulting 110 cases, 198 of 913 control uses failed the added screen, leaving 709 controls after the six cases dropped. Controls can recur. Only one of those 198 flags needed a click after the decision. Requiring both fifth clicks by the decision gave +5.55 points on 104 cases.
+
+### Could the gap improve a forecast?
+
+B's elapsed clicking time, depth and recent depth change formed the baseline. We trained on other dates and measured squared probability error at real cues, averaging dates equally. Lower is better. We split past and future endings as planned. **Refitting for future endings alone was [added after scoring](../../experiments/matched-silence-screen/plan.md#follow-up-after-the-primary-score-26-december-2026).** We kept all opportunities and changed the target at both cues and controls.
+
+| Target and controls | Hits vs expected | B alone | With A's gap | Dates improved |
+| --- | ---: | ---: | ---: | ---: |
+| Original, original | 42/110 vs 40.42 | .08949 | .09041 | 5/10 |
+| Original, screened | 40/104 vs 36.78 | .08403 | .08460 | 7/10 |
+| Future only, original | 38/110 vs 39.51 | .10129 | .10253 | 4/10 |
+| Future only, screened | 36/104 vs 35.67 | .09748 | .09812 | 5/10 |
+
+The future-only forecast with original controls lost on average whichever single test date we omitted. With screening, omitting 05_199 from the average reversed that loss to a .00104 gain. Four cases on that date matter. The screen alone cannot establish that the records came from distinct whales. A shared schedule, missed clicks, or one sound reaching both tags could still shape both records.
+
+Codex reused @solucas1's scorer and independently checked the shared-train decisions and last clicks by scanning the time lists at all 114 cues and 928 control uses before the date filter. All agreed. This checks the calculation on the same marks. A decisive test needs new synchronized recordings with independent caller assignments, continuous coverage, distance and movement histories. Issue the prediction before B's final click and compare against B's prior activity during similar dives.

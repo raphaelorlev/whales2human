@@ -1,0 +1,20 @@
+block (2092, 2377) 34
+minimum for two, ms and signed difference from .10 0.0666667 -0.0333333
+complete rows, median and max cross-tag discrepancy 33 0.0333333 0.1166667
+minimum for two, ms and signed difference from .10 0.0666667 -0.0333333
+triangles, with 2184 0 0
+two possible True deletions permitting two -
+omissions, changes, changes with two medians 156 0 0
+block (2173, 2460) 42
+minimum for two, ms and signed difference from .10 0.1333333 0.0333333
+complete rows, median and max cross-tag discrepancy 31 0.0333333 4.6250000
+minimum for two, ms and signed difference from .10 0.1333333 0.0333333
+triangles, with 2184 6 6
+two possible False deletions permitting two [(2184, 2471)]
+  lines 2184 2471 links 5 max ms 0.1500000
+   unmatched 2184 []
+   unmatched 2471 []
+   excluded []
+  usable, min median max 5 3.2833333 3.3083333 3.3250000
+  usable, min median max 5 3.3833333 3.3916667 3.4083333
+omissions, changes, changes with two medians 226 0 0

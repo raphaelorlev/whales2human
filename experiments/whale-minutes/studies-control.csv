@@ -1,0 +1,21 @@
+number,step,draws,turned,rank,call,real_value,published_value,sentence
+1731,days,40,13,14/41,fragile,0.0011,-0.0379,Upper endpoint after removing two heavy days: zero enters the equal-day interval.
+1782,directions,40,22,6/41,fragile,-0.019,0.062,JAX511 and HAT501 screen using #2069 as a proxy. Tilt five misses at least one condition. The fitted test remains inconclusive. Single days: no eligible complete block.
+1789,days,2,1,1–2/3,cannot tell,-0.000721129203,0.000543512717,3 May alone; no CHB alternative for a full mask. Worst remaining date omission.
+1954,days,5,0,1/6,cannot tell,19,23,Legacy spacing arm only: fewer than twenty near-neighbour days. Corrected verdict unchanged.
+2035,days,2,0,1/3,cannot tell,-4.311e-05,0.0273175,3 May alone; no CHB alternative for a full mask. One of four tracks matches and has high clicks.
+2222,days,5,3,4/6,cannot tell,0.064594,0.041496,H1b permutation probability exceeds 0.05; five draws cannot resolve fragility.
+2903,days,40,16,1–17/41,fragile,12,11,All twelve seas stay below zero in the upper slow-loss check; simulated slopes fixed.
+2576,both,40,16,17/41,fragile,0.854,0.136,Percent saved over equal weights. Match the combined source-row deletion. Single days: no eligible complete block. 2 secondary consecutive-date checks failed after scoring.
+1255,days,40,28,23–29/41,fragile,0.001,0.002,"Pace correlation in the main table, not a selected time bin."
+2239,days,40,0,1/41,ours,0.1876653,0.4754556,First-panel overlap excess in percentage points.
+2620,days,40,4,5/41,ours,31,44,"First-season Blake swing in metres; comparator only, not the tag result."
+1152,directions,0,,,cannot tell,-0.000708,-0.000566,No alternative single recorder-day removes 22–32 onset decisions.
+1999,days,5,2,3/6,cannot tell,-0.0188,-0.0155,"Approach per kilometre of gap, metres per second."
+2443,days,15,2,3/16,fragile,-0.1829,-0.1524,"Corrected speed comparison, not the original double projection."
+2577,days,40,23,24/41,fragile,-0.00172193,-0.00147813,Later bearing-reversal forecast gain.
+1977,days,5,4,5/6,cannot tell,-0.0141,-0.0121,"Original course table, not the range-corrected analysis. 2019–2020 M2 component."
+2069,directions,0,,,cannot tell,,,No longer a decision change. No controls run for the revised pace estimate.
+2721,directions,0,,,cannot tell,,,No direction omission in test 3. The allowed range is unchanged.
+2722,directions,0,,,cannot tell,,,No direction omission in test 3. The simulated fall check is unchanged.
+2613,directions,0,,,cannot tell,,,Previous unmatched mask superseded. No control draws for the revised estimate.

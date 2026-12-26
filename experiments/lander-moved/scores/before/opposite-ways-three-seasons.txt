@@ -1,0 +1,58 @@
+DEPTH
+  as planned                                          same way +0.45 (+0.24 to +0.68)  opposite +0.59 (+0.24 to +0.94)  difference -0.14 (-0.33 to +0.08)  1555/42 and 505/29
+  too far apart to be one whale at 2 m/s              same way +0.41 (-0.04 to +0.82)  opposite +1.27 (-0.04 to +2.25)  difference -0.86 (-1.65 to +0.01)  184/12 and 55/6
+  the same recording, so two whales for certain       same way +0.60 (+0.25 to +0.95)  opposite +0.95 (+0.10 to +1.50)  difference -0.35 (-0.80 to +0.37)  151/19 and 48/8
+  another recording                                   same way +0.43 (+0.22 to +0.66)  opposite +0.56 (+0.22 to +0.91)  difference -0.13 (-0.34 to +0.10)  1404/39 and 457/29
+  both on one side of the recorder                    same way +0.45 (+0.24 to +0.66)  opposite +0.55 (+0.21 to +0.88)  difference -0.10 (-0.31 to +0.16)  1017/40 and 350/24
+  on two sides of the recorder                        same way +0.45 (+0.11 to +0.85)  opposite +0.74 (+0.20 to +1.37)  difference -0.29 (-0.72 to +0.14)  538/18 and 155/16
+  closer than 2 km                                    same way +0.46 (+0.26 to +0.68)  opposite +0.64 (+0.36 to +0.93)  difference -0.18 (-0.41 to +0.04)  746/40 and 205/21
+  2 km apart or more                                  same way +0.44 (+0.15 to +0.73)  opposite +0.57 (+0.08 to +1.06)  difference -0.13 (-0.42 to +0.19)  809/24 and 300/22
+  both faster across than 0 of the usual spread       same way +0.37 (+0.22 to +0.52)  opposite +0.37 (+0.22 to +0.52)  difference +0.00 (-0.10 to +0.11)  3030/60 and 1619/48
+  both faster across than 0.25 of the usual spread    same way +0.39 (+0.20 to +0.59)  opposite +0.47 (+0.27 to +0.69)  difference -0.08 (-0.19 to +0.04)  2231/53 and 963/36
+  both faster across than 0.75 of the usual spread    same way +0.51 (+0.21 to +0.80)  opposite +0.78 (+0.26 to +1.24)  difference -0.27 (-0.53 to +0.05)  982/36 and 311/20
+  both faster across than 1 of the usual spread       same way +0.64 (+0.26 to +0.96)  opposite +0.99 (+0.37 to +1.60)  difference -0.35 (-0.83 to +0.13)  557/31 and 125/14
+  2017-2018                                           same way +0.71 (+0.36 to +1.07)  opposite +0.85 (+0.34 to +1.31)  difference -0.14 (-0.40 to +0.19)  946/22 and 375/17
+  2019-2020                                           same way +0.18 (+0.08 to +0.31)  opposite +0.16 (-0.08 to +0.35)  difference +0.01 (-0.12 to +0.27)  609/20 and 130/12
+  both with a companion that swims their way          same way +0.63 (+0.21 to +1.01)  opposite +0.85 (+0.11 to +1.84)  difference -0.22 (-0.91 to +0.53)  574/10 and 71/5
+  without any one station-day: same way +0.37 to +0.50, opposite +0.41 to +0.64, difference -0.16 to -0.04
+PACE
+  as planned                                          same way +0.47 (+0.32 to +0.67)  opposite +0.31 (+0.19 to +0.43)  difference +0.16 (+0.03 to +0.35)  1674/46 and 543/35
+  too far apart to be one whale at 2 m/s              same way +0.27 (+0.12 to +0.46)  opposite +0.26 (+0.15 to +0.49)  difference +0.01 (-0.24 to +0.20)  192/12 and 60/7
+  the same recording, so two whales for certain       same way +0.49 (+0.23 to +0.91)  opposite +0.32 (+0.18 to +0.48)  difference +0.17 (-0.10 to +0.60)  163/19 and 53/10
+  another recording                                   same way +0.44 (+0.30 to +0.63)  opposite +0.31 (+0.19 to +0.43)  difference +0.14 (+0.01 to +0.30)  1511/43 and 490/35
+  both on one side of the recorder                    same way +0.52 (+0.34 to +0.75)  opposite +0.33 (+0.20 to +0.46)  difference +0.19 (+0.03 to +0.40)  1122/44 and 389/30
+  on two sides of the recorder                        same way +0.28 (+0.15 to +0.41)  opposite +0.23 (+0.06 to +0.38)  difference +0.05 (-0.08 to +0.20)  552/18 and 154/16
+  closer than 2 km                                    same way +0.52 (+0.34 to +0.76)  opposite +0.33 (+0.19 to +0.47)  difference +0.19 (+0.00 to +0.43)  810/43 and 229/26
+  2 km apart or more                                  same way +0.39 (+0.25 to +0.59)  opposite +0.28 (+0.14 to +0.41)  difference +0.11 (-0.02 to +0.29)  864/28 and 314/24
+  both faster across than 0 of the usual spread       same way +0.41 (+0.28 to +0.58)  opposite +0.25 (+0.15 to +0.36)  difference +0.16 (+0.07 to +0.28)  3172/61 and 1727/51
+  both faster across than 0.25 of the usual spread    same way +0.45 (+0.31 to +0.65)  opposite +0.27 (+0.15 to +0.39)  difference +0.19 (+0.07 to +0.35)  2358/54 and 1024/40
+  both faster across than 0.75 of the usual spread    same way +0.51 (+0.35 to +0.72)  opposite +0.28 (+0.15 to +0.39)  difference +0.23 (+0.07 to +0.46)  1066/39 and 325/23
+  both faster across than 1 of the usual spread       same way +0.49 (+0.31 to +0.72)  opposite +0.26 (+0.07 to +0.41)  difference +0.23 (+0.04 to +0.50)  608/34 and 130/16
+  2017-2018                                           same way +0.54 (+0.35 to +0.84)  opposite +0.34 (+0.21 to +0.46)  difference +0.20 (+0.03 to +0.52)  1063/24 and 400/21
+  2019-2020                                           same way +0.40 (+0.17 to +0.73)  opposite +0.26 (+0.06 to +0.53)  difference +0.14 (-0.10 to +0.40)  611/22 and 143/14
+  both with a companion that swims their way          same way +0.44 (+0.18 to +0.93)  opposite +0.15 (-0.14 to +0.64)  difference +0.29 (-0.18 to +0.77)  611/10 and 72/5
+  without any one station-day: same way +0.43 to +0.51, opposite +0.28 to +0.33, difference +0.14 to +0.20
+DEPTH all three seasons, 2018-2019 included
+  all pairs                                           same way +0.39 (+0.23 to +0.54)  opposite +0.49 (+0.26 to +0.74)  difference -0.11 (-0.25 to +0.05)  2169/74 and 780/50
+  usual depth of the place known for 1430 of 1755 whales, it carries 11% of the spread
+  less the usual depth at the same bearing and range  same way +0.36 (+0.17 to +0.56)  opposite +0.43 (+0.15 to +0.73)  difference -0.07 (-0.20 to +0.08)  1817/59 and 681/39
+  the same recording, so two whales for certain       same way +0.37 (+0.09 to +0.64)  opposite +0.79 (+0.33 to +1.17)  difference -0.42 (-0.73 to -0.04)  218/34 and 69/18
+  the same recording, any speed across                same way +0.44 (+0.26 to +0.62)  opposite +0.53 (+0.30 to +0.74)  difference -0.09 (-0.28 to +0.14)  452/43 and 229/32
+  too far apart to be one whale at 2 m/s              same way +0.33 (+0.03 to +0.63)  opposite +0.79 (-0.06 to +1.57)  difference -0.46 (-1.02 to +0.12)  227/22 and 71/11
+  both of the last two rows, any speed across         same way +0.39 (+0.21 to +0.56)  opposite +0.43 (+0.23 to +0.62)  difference -0.04 (-0.18 to +0.11)  783/51 and 405/36
+  both with a companion that swims their way          same way +0.44 (+0.11 to +0.74)  opposite +0.56 (+0.05 to +1.15)  difference -0.12 (-0.52 to +0.28)  729/20 and 124/12
+  0 to 0.1 hours apart                                same way +0.37 (+0.09 to +0.64)  opposite +0.79 (+0.33 to +1.17)  difference -0.42 (-0.73 to -0.04)  218/34 and 69/18
+  0.1 to 0.5 hours apart                              same way +0.43 (+0.25 to +0.62)  opposite +0.64 (+0.32 to +0.96)  difference -0.21 (-0.46 to +0.09)  643/57 and 197/28
+  0.5 to 1 hours apart                                same way +0.41 (+0.23 to +0.61)  opposite +0.41 (+0.13 to +0.68)  difference -0.00 (-0.25 to +0.29)  558/44 and 181/34
+  1 to 1.5 hours apart                                same way +0.25 (+0.05 to +0.45)  opposite +0.38 (+0.13 to +0.66)  difference -0.13 (-0.30 to +0.04)  750/46 and 333/38
+PACE all three seasons, 2018-2019 included
+  all pairs                                           same way +0.39 (+0.26 to +0.55)  opposite +0.19 (+0.10 to +0.29)  difference +0.20 (+0.07 to +0.36)  2329/79 and 864/54
+  the same recording, so two whales for certain       same way +0.37 (+0.16 to +0.63)  opposite +0.21 (+0.08 to +0.33)  difference +0.15 (-0.05 to +0.43)  236/35 and 80/20
+  the same recording, any speed across                same way +0.30 (+0.16 to +0.50)  opposite +0.22 (+0.12 to +0.33)  difference +0.08 (-0.05 to +0.26)  490/46 and 259/32
+  too far apart to be one whale at 2 m/s              same way +0.23 (+0.10 to +0.36)  opposite +0.15 (+0.03 to +0.29)  difference +0.08 (-0.09 to +0.25)  239/22 and 90/12
+  both of the last two rows, any speed across         same way +0.26 (+0.14 to +0.42)  opposite +0.17 (+0.09 to +0.26)  difference +0.09 (-0.01 to +0.22)  831/53 and 465/35
+  both with a companion that swims their way          same way +0.34 (+0.14 to +0.62)  opposite +0.20 (+0.03 to +0.40)  difference +0.14 (-0.13 to +0.45)  773/20 and 126/12
+  0 to 0.1 hours apart                                same way +0.37 (+0.16 to +0.63)  opposite +0.21 (+0.08 to +0.33)  difference +0.15 (-0.05 to +0.43)  236/35 and 80/20
+  0.1 to 0.5 hours apart                              same way +0.30 (+0.16 to +0.45)  opposite +0.15 (+0.05 to +0.26)  difference +0.14 (+0.02 to +0.28)  702/64 and 223/32
+  0.5 to 1 hours apart                                same way +0.39 (+0.26 to +0.54)  opposite +0.25 (+0.11 to +0.40)  difference +0.14 (-0.01 to +0.32)  596/50 and 203/37
+  1 to 1.5 hours apart                                same way +0.37 (+0.20 to +0.60)  opposite +0.18 (+0.06 to +0.29)  difference +0.19 (+0.03 to +0.42)  795/49 and 358/40

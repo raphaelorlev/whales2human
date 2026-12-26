@@ -1,0 +1,27 @@
+ONE WHALE TAKEN FOR TWO?
+  as scored                                          +0.94 (+0.76 to +1.28), widened +0.67 to +1.44, p 0.0001, 120 newcomers, 31 times, 24 days worth 7.9, heaviest 25%
+  hunters 60 degrees away and more                   +0.84 (+0.56 to +1.17), widened +0.36 to +1.40, p 0.0001, 59 newcomers, 17 times, 15 days worth 5.2, heaviest 31%
+  hunters 90 degrees away and more                   +0.81 (+0.35 to +1.46), widened -0.32 to +2.40, p 0.0011, 35 newcomers, 10 times, 8 days worth 3.4, heaviest 37%
+  both sets of seasons, 90 degrees and more          +0.68 (+0.25 to +1.08), widened +0.03 to +1.29, p 0.0034, 54 newcomers, 20 times, 17 days worth 7.5, heaviest 22%
+  no hunter within 1 km                              +0.85 (+0.72 to +1.11), widened +0.66 to +1.25, p 0.0001, 88 newcomers, 24 times, 20 days worth 5.7, heaviest 29%
+  no track lost within 5 minutes and 20 degrees before +0.90 (+0.60 to +1.32), widened +0.47 to +1.51, p 0.0001, 86 newcomers, 30 times, 22 days worth 8.2, heaviest 28%
+DOES THE RECORDER MAKE IT?
+  test: newcomers of other days, seen from the recorder as they were: +0.00, 97.5% below +0.28, seen +0.94, as high in 0.0%
+  2018-2019: newcomers of other days, seen from the recorder as they were: -0.01, 97.5% below +0.30, seen +0.63, as high in 0.0%
+OTHER ANIMALS?
+  test: newcomers by kind of day {'open': 68, 'sperm': 36, 'other': 16}
+  test, without days of other animals                +0.78 (+0.67 to +0.94), widened +0.62 to +1.02, p 0.0001, 104 newcomers, 24 times, 19 days worth 6.0, heaviest 30%
+  test, sure days only                               +0.72 (+0.52 to +0.94), widened +0.33 to +1.14, p 0.0034, 36 newcomers, 14 times, 10 days worth 6.8, heaviest 23%
+  2018-2019: newcomers by kind of day {'sperm': 87, 'other': 4}
+  2018-2019, without days of other animals           +0.64 (+0.37 to +0.84), widened +0.25 to +0.93, p 0.0001, 87 newcomers, 30 times, 20 days worth 7.7, heaviest 23%
+  2018-2019, sure days only                          +0.64 (+0.37 to +0.84), widened +0.25 to +0.93, p 0.0001, 87 newcomers, 30 times, 20 days worth 7.7, heaviest 23%
+ONLY WHAT THE GROUP DID BEFORE?
+  test                                               hunters now +0.44 (+0.18 to +0.71), earlier course +0.59 (+0.30 to +0.95); alone +0.90 and +0.80; 116 newcomers, 23 days, both courses alike by +0.57
+  2018-2019                                          hunters now +0.29 (+0.07 to +0.49), earlier course +0.60 (+0.34 to +0.88); alone +0.60 and +0.73; 88 newcomers, 19 days, both courses alike by +0.39
+  all                                                hunters now +0.36 (+0.20 to +0.52), earlier course +0.60 (+0.40 to +0.83); alone +0.76 and +0.77; 204 newcomers, 42 days, both courses alike by +0.49
+HOW MUCH IS FORETOLD?
+  test, slope of 2018-2019                           slope 0.63 fixed: squared error +14.5% less (+9.6% to +23.0%), 22 of 24 days better
+  test                                               35 newcomers on 16 days: middle angle 31 degrees (chance 90), within 45: 57% (chance 25%), more than 90: 6% (chance 50%)
+  2018-2019                                          25 newcomers on 12 days: middle angle 37 degrees (chance 90), within 45: 56% (chance 25%), more than 90: 32% (chance 50%)
+EACH DAY LEFT OUT
+  slope +0.87 (without sav20190417) to +1.01 (without ble20180911)

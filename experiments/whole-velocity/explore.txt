@@ -1,0 +1,22 @@
+2018-2019, every day foretold from the others: 670 cases
+  away from the recorder, slope beside base and instrument         +0.56 (+0.21 to +0.93), widened +0.03 to +1.12, 16 of 23 days above 0, worth 10.1
+     squared error that goes away                                  +2.7% (+0.5% to +4.9%), widened -0.3% to +5.8%, 15 of 23 days above 0, worth 12.7
+  whole velocity, slope beside base and instrument                 +0.37 (+0.21 to +0.54), widened +0.13 to +0.62, 21 of 23 days above 0, worth 10.7
+     squared error that goes away                                  +2.2% (+1.0% to +3.4%), widened +0.6% to +3.9%, 18 of 23 days above 0, worth 12.3
+  without days of other animals: 519 cases
+  away from the recorder, slope beside base and instrument         +0.62 (+0.25 to +1.01), widened +0.06 to +1.22, 13 of 17 days above 0, worth 8.5
+     squared error that goes away                                  +3.6% (+1.3% to +5.8%), widened +0.3% to +6.8%, 12 of 17 days above 0, worth 10.7
+  whole velocity, slope beside base and instrument                 +0.39 (+0.21 to +0.58), widened +0.10 to +0.69, 15 of 17 days above 0, worth 8.7
+     squared error that goes away                                  +2.4% (+1.1% to +3.8%), widened +0.5% to +4.4%, 14 of 17 days above 0, worth 10.5
+  speed across the line of sight alone                             +0.28 (+0.13 to +0.46), widened +0.05 to +0.55, 15 of 23 days above 0, worth 10.9
+  all that follows: speed away from the recorder
+  the instrument, beside base and neighbours                       +0.06 (-0.29 to +0.42), widened -0.49 to +0.62, 11 of 23 days above 0, worth 9.9
+  with the hour before and after in the base                       +0.45 (+0.06 to +0.83), widened -0.14 to +1.03, 16 of 23 days above 0, worth 10.1
+  with one velocity of older whales and neighbours in the base     +0.56 (+0.16 to +0.87), widened -0.03 to +1.01, 18 of 23 days above 0, worth 8.9
+  from the bearings of the neighbours alone, no echo of theirs     +0.35 (-0.07 to +0.97), widened -0.30 to +1.32, 15 of 23 days above 0, worth 8.0
+  neighbours at least 30 degrees away                              +0.44 (-0.00 to +0.91), widened -0.24 to +1.16, 14 of 19 days above 0, worth 9.5
+  neighbours at least 60 degrees away                              +0.41 (-0.16 to +1.00), widened -0.50 to +1.35, 10 of 15 days above 0, worth 7.4
+  the two minutes after the next two, 287 cases                    +0.79 (+0.25 to +1.30), widened -0.01 to +1.54, 14 of 20 days above 0, worth 8.7
+  with what the neighbours did before in the base                  +0.50 (-0.10 to +1.18), widened -0.37 to +1.50, 16 of 21 days above 0, worth 9.0
+  without the heaviest day                                         +0.61 (+0.26 to +1.00), widened +0.08 to +1.18, 17 of 22 days above 0, worth 9.1
+  whales of other days in the place of the neighbours, 20 draws: slope +0.02, -0.48 to +0.28

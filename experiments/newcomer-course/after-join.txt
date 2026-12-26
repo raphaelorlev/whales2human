@@ -1,0 +1,14 @@
+IF THE DISTANCES ARE WRONG, would newcomers that go to the hunters at 0.45 m/s be seen?
+  distances wrong by 0%: seen +0.46 m/s, direction to the hunters off by 0 degrees in the middle
+  distances wrong by 5%: seen +0.45 m/s, direction to the hunters off by 2 degrees in the middle
+  distances wrong by 10%: seen +0.45 m/s, direction to the hunters off by 4 degrees in the middle
+  distances wrong by 20%: seen +0.44 m/s, direction to the hunters off by 8 degrees in the middle
+ANGLE BETWEEN THE NEWCOMER'S WAY AND THE HUNTERS, speeds measured to 0.5 m/s, newcomer faster than 0.5 m/s
+  test: 41 newcomers, 18 days: within 45 degrees of the hunters 15% (chance 25%), 45 to 135 59% (50%), away from them 27% (25%)
+  all seasons: 71 newcomers, 31 days: within 45 degrees of the hunters 20% (chance 25%), 45 to 135 58% (50%), away from them 23% (25%)
+WHERE THE HUNTERS ARE, seen from the newcomer, along the common way, where that way is clear
+  test: 92 newcomers: ahead 34% (chance 25%), beside 47% (50%), behind 20% (25%)
+  all seasons: 161 newcomers: ahead 26% (chance 25%), beside 52% (50%), behind 22% (25%)
+SPEED OF NEWCOMERS over the ground, both parts measured to 0.5 m/s
+  test: 48 newcomers, in the middle 1.02 m/s, half of them 0.70 to 1.27
+  all seasons: 86 newcomers, in the middle 0.89 m/s, half of them 0.64 to 1.36

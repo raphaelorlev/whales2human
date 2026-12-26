@@ -1,0 +1,8 @@
+14 dB, 1 pulse : clear   0 of 300, with the planted spacing   0
+14 dB, 4 pulses: clear 269 of 300, with the planted spacing 266
+18 dB, 1 pulse : clear   1 of 300, with the planted spacing   0
+18 dB, 4 pulses: clear 300 of 300, with the planted spacing 300
+22 dB, 1 pulse : clear   0 of 300, with the planted spacing   0
+22 dB, 4 pulses: clear 300 of 300, with the planted spacing 300
+28 dB, 1 pulse : clear   1 of 300, with the planted spacing   1
+28 dB, 4 pulses: clear 300 of 300, with the planted spacing 300

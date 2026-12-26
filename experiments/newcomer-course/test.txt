@@ -1,0 +1,15 @@
+THE TEST, 1. all newcomers                           +0.94 (+0.76 to +1.28), widened +0.67 to +1.44, p 0.0001, 120 newcomers, 31 times, 24 days worth 7.9, heaviest 25%
+THE TEST, 2. hunters 200 m deeper than the newcomer  +0.85 (+0.73 to +1.12), widened +0.64 to +1.30, p 0.0001, 79 newcomers, 19 times, 14 days worth 4.7, heaviest 37%
+  VERDICT: 1. HOLDS · 2. HOLDS
+no vote:
+  without the heaviest day                           +0.99 (+0.75 to +1.38), widened +0.63 to +1.56, p 0.0001, 90 newcomers, 30 times, 23 days worth 8.9, heaviest 26%
+  2017-2018                                          +0.81 (+0.69 to +1.13), widened +0.53 to +1.56, p 0.0001, 68 newcomers, 10 times, 9 days worth 3.5, heaviest 41%
+  2019-2020                                          +0.99 (+0.65 to +1.31), widened +0.45 to +1.49, p 0.0001, 48 newcomers, 17 times, 12 days worth 8.3, heaviest 22%
+  other places                                       +2.83 (+1.28 to +8.88), widened -30.70 to +133.69, p 0.0125, 4 newcomers, 4 times, 3 days worth 1.2, heaviest 92%
+  heard together for 2 minutes and more              +0.82 (+0.63 to +0.98), widened +0.54 to +1.06, p 0.0001, 95 newcomers, 28 times, 22 days worth 6.1, heaviest 31%
+  30 degrees apart and more                          +0.85 (+0.67 to +1.21), widened +0.56 to +1.43, p 0.0001, 92 newcomers, 21 times, 18 days worth 6.4, heaviest 26%
+  newcomer above 200 m                               +0.82 (+0.58 to +1.19), widened +0.40 to +1.48, p 0.0009, 39 newcomers, 17 times, 13 days worth 5.7, heaviest 30%
+  newcomer below 200 m                               +0.98 (+0.76 to +1.32), widened +0.64 to +1.51, p 0.0001, 81 newcomers, 22 times, 18 days worth 7.3, heaviest 24%
+  along the line of sight, from echoes               +0.98 (+0.63 to +1.42), widened +0.48 to +1.60, p 0.0002, 120 newcomers, 31 times, 24 days worth 10.3, heaviest 20%
+  across it, from bearings                           +0.92 (+0.70 to +1.33), widened +0.60 to +1.53, p 0.0001, 120 newcomers, 31 times, 24 days worth 5.9, heaviest 33%
+  all seasons together, no test                      +0.79 (+0.65 to +0.97), widened +0.61 to +1.01, p 0.0001, 211 newcomers, 62 times, 45 days worth 16.3, heaviest 13%

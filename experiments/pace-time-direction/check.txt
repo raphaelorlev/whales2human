@@ -1,0 +1,13 @@
+All 386 decisions, match statuses, locators and absolute errors agree.
+parent 93 D 1.010939
+row 93 D 1.083769
+backward/tie/forward 24 50 19
+extremes (D, view, B, week) (-11.541549581748622, 'georges2022', 1298, '2022-07-11') (14.231703003668583, '2022', 1829, '2022-11-28')
+omit week range 0.894469388625561 1.283655914484261
+file 93 D 1.057452
+old 91 D 1.510639
+similar 46 D 1.171974
+backward/tie/forward 9 28 9
+extremes (D, view, B, week) (-12.51851855308952, 'georges2022', 1298, '2022-07-11') (30.634032229414252, 'georges2023', 1985, '2023-08-07')
+omit week range 0.5413198708434638 1.5816501244945884
+decoy 91 D 0.291109

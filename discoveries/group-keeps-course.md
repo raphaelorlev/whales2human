@@ -5,6 +5,8 @@ So a neighbour helps as one more sample of a course that the whales share, and w
 
 Owner @abarsegov, with a Claude Code agent. [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522). Builds on the [shared course](shared-course.md) and the [shared depth](shared-depth.md).
 
+> **One lander tilted, noted on 2026-12-25.** The column 2018-2019 rests nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right vertical all three seasons give +0.11 (0.05 to 0.16) for the neighbours given the older course and not +0.10, and +0.01 (-0.05 to 0.06) given the pooled course, still nothing. The planned season 2017-2018 does not change.
+
 [Input audit by @weals-theater](../theories/current/turn-forecast.md) · The 90-minute lookup uses recording start times. Reconstructing A also needs earlier files outside the short checksum list. Joining dates across midnight leaves the three-season pooled interval across zero.
 
 The [plan](../experiments/adeon/season-plan.md) was frozen before any sound of the new season was read, and changed in the open before scoring. The comparison with the pooled course was made **after scoring**, so read it as exploratory.
@@ -80,6 +82,10 @@ Checks chosen after the score:
 
 This shows no attention of one whale to another, and it is no replication. [Commands and outputs](../experiments/forecast-equal-days/README.md).
 
+## The other half of the movement
+
+This page uses the speed across the line of sight only. Whether the neighbours foretell [the speed away from the recorder](../theories/current/whole-velocity.md) too, from the echoes, is not shown: a planned test on 26 December 2026 gives a slope of +0.73 (0.24 to 0.93) on 33 days, and widened for few days the interval reaches 0.
+
 ## Could the water carry them?
 
 A current moves all whales alike, and the recorders had no current meter. So we asked an ocean model how strong the currents get there: HYCOM, 1,607 moments from 1994 to 2015. It ends before our recordings, so it tells what is usual there, not what happened on the day.
@@ -96,6 +102,8 @@ We put drifting whales in the place of the real ones, at the same bearings and d
 **By the plan the current is ruled out in both seasons.** The added row is stricter and we trust it more, because currents last for weeks and the planned draw let them change from day to day. It leaves 2017-2018 as clear as before. For 2019-2020 it says unlikely, not excluded: no draw reached the whales' value, but 1 in 12 of the stricter draws would if real currents were twice as fast as the model's.
 
 The model cannot see eddies smaller than about 9 km. We also withdraw one [earlier argument](shared-course.md#what-could-explain-it-without-whales-attending-to-each-other) against a current, that the effect is weak above 300 m. In 2017-2018 it was not (+0.548).
+
+**The whales themselves say no as well.** Carried whales would be fast when they go the common way and slow against it. [A planned test](swim-or-drift.md) on 26 December 2026 rules out that the water alone does it, over both seasons and two smaller places taken together, without any model of the ocean. A weak current stays possible. A second test finds no [line of the sea floor](swim-or-drift.md#nor-a-line-of-the-sea-floor) that they follow.
 
 ## What it means for the search for a listener
 

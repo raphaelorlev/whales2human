@@ -1,0 +1,189 @@
+S19A eligible, retained, three slots 879 720 83
+non-FORK F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+7 12 54 1 2 +0.2500000 +0.0916750 +0.2500000 +0.0916750 +0.2500000 +0.1250000
+  mixed mean F minus Bk +0.6833500
+  F N, next, return, truncated, supported, mean gain 7 3 4 0 5 +0.0938357
+  Bk N, next, return, truncated, supported, mean gain 12 6 11 0 12 -0.0119917
+  R N, next, return, truncated, supported, mean gain 54 22 42 2 47 -0.0667639
+  Bk+R N, next, return, truncated, supported, mean gain 66 28 53 2 59 -0.0568053
+ pooled +0.0345711 +0.0075737 +0.0345711 +0.0075737 +0.1824658 +0.1810211
+02-03-2015 F and Bk lines [([823], [829]), ([922], [931])] +0.2500000 +0.0916750 +0.2500000 +0.0916750 +0.2500000 +0.1250000
+  same X strata, F, Bk 1 1 1
+  same C strata, F, Bk 2 2 2
+  history strata, F, Bk 1 1 1
+pooled states, both positive, min/max vs never, min/max vs always 13 9 +0.0006816 +0.0608868 -0.0263158 +0.0338895
+paired states, both positive, min/max vs never, min/max vs always 3 2 +0.1583250 +0.2500000 +0.0000000 +0.0916750
+ shifts, distinct, at least as good 4 4 1
+supported F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+5 12 47 1 1 +0.2500000 +0.0000000 +0.2500000 +0.0000000 +0.2500000 +0.0000000
+  mixed mean F minus Bk +0.5000000
+unflagged F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+7 11 47 1 1 +0.2500000 +0.0000000 +0.2500000 +0.0000000 +0.2500000 +0.0000000
+  mixed mean F minus Bk +0.5000000
+FORK F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+4 2 4 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+  F N, next, return, truncated, supported, mean gain 4 0 1 1 4 +0.2869000
+  Bk N, next, return, truncated, supported, mean gain 2 0 1 0 2 +0.0000000
+  R N, next, return, truncated, supported, mean gain 4 2 4 0 4 -0.2287500
+  Bk+R N, next, return, truncated, supported, mean gain 6 2 5 0 6 -0.1525000
+ pooled +0.1912667 +0.0000000 +0.0246000 +0.0000000 +0.3046000 +0.1666667
+19-03-2015 F and Bk lines [([1351, 1390, 1398], [1359, 1383])] +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  same X strata, F, Bk 1 1 1
+  same C strata, F, Bk 1 1 1
+  history strata, F, Bk 1 1 1
+pooled states, both positive, min/max vs never, min/max vs always 3 1 +0.1912667 +0.2746000 +0.0000000 +0.0833333
+paired states, both positive, min/max vs never, min/max vs always 3 1 +0.1640000 +0.2640000 +0.0000000 +0.1000000
+ shifts, distinct, at least as good 5 4 2
+supported F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+4 2 4 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+unflagged F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+3 2 3 1 1 +0.2500000 +0.0000000 +0.0000000 +0.0000000 +0.2500000 +0.2500000
+  mixed mean F minus Bk +0.5000000
+all F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+11 14 58 2 3 +0.2070000 +0.0458375 +0.1070000 +0.0458375 +0.2750000 +0.1625000
+  mixed mean F minus Bk +0.4783417
+  F N, next, return, truncated, supported, mean gain 11 3 5 1 9 +0.1640409
+  Bk N, next, return, truncated, supported, mean gain 14 6 12 0 14 -0.0102786
+  R N, next, return, truncated, supported, mean gain 58 24 46 2 51 -0.0779353
+  Bk+R N, next, return, truncated, supported, mean gain 72 30 58 2 65 -0.0647799
+ pooled +0.0721780 +0.0057560 +0.0321780 +0.0057560 +0.2117780 +0.1775760
+02-03-2015 F and Bk lines [([823], [829]), ([922], [931])] +0.2500000 +0.0916750 +0.2500000 +0.0916750 +0.2500000 +0.1250000
+19-03-2015 F and Bk lines [([1351, 1390, 1398], [1359, 1383])] +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  same X strata, F, Bk 2 2 2
+  same C strata, F, Bk 3 3 3
+  history strata, F, Bk 2 2 2
+pooled states, both positive, min/max vs never, min/max vs always 15 12 +0.0464220 +0.0921780 -0.0200000 +0.0257560
+paired states, both positive, min/max vs never, min/max vs always 5 4 +0.1611625 +0.2570000 +0.0000000 +0.0958375
+ shifts, distinct, at least as good 20 16 3
+supported F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+9 14 51 2 2 +0.2070000 +0.0000000 +0.1070000 +0.0000000 +0.2750000 +0.1000000
+  mixed mean F minus Bk +0.3866667
+unflagged F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+10 13 50 2 2 +0.2500000 +0.0000000 +0.1250000 +0.0000000 +0.2500000 +0.1250000
+  mixed mean F minus Bk +0.5000000
+no 2 March F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+5 4 6 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+  F N, next, return, truncated, supported, mean gain 5 0 1 1 4 +0.3295200
+  Bk N, next, return, truncated, supported, mean gain 4 1 2 0 4 +0.1250000
+  R N, next, return, truncated, supported, mean gain 6 4 6 0 5 -0.1032333
+  Bk+R N, next, return, truncated, supported, mean gain 10 5 8 0 9 -0.0119400
+ pooled +0.1830667 -0.0555556 +0.0719556 -0.0555556 +0.2586222 +0.1666667
+19-03-2015 F and Bk lines [([1351, 1390, 1398], [1359, 1383])] +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  same X strata, F, Bk 1 1 1
+  same C strata, F, Bk 1 1 1
+  history strata, F, Bk 1 1 1
+pooled states, both positive, min/max vs never, min/max vs always 5 0 +0.1830667 +0.2386222 -0.0555556 +0.0000000
+paired states, both positive, min/max vs never, min/max vs always 3 1 +0.1640000 +0.2640000 +0.0000000 +0.1000000
+ shifts, distinct, at least as good 5 4 2
+supported F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+4 4 5 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+unflagged F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+4 4 3 1 1 +0.2500000 +0.0000000 +0.0000000 +0.0000000 +0.2500000 +0.2500000
+  mixed mean F minus Bk +0.5000000
+S01 eligible, retained, three slots 853 698 87
+non-FORK F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+6 14 57 1 1 +0.0000000 +0.1762714 +0.0000000 +0.1762714 +0.0000000 +0.3403286
+  mixed mean F minus Bk +0.2056500
+  F N, next, return, truncated, supported, mean gain 6 4 5 0 4 -0.1829793
+  Bk N, next, return, truncated, supported, mean gain 14 5 11 0 14 -0.0001857
+  R N, next, return, truncated, supported, mean gain 57 23 45 0 53 -0.0843842
+  Bk+R N, next, return, truncated, supported, mean gain 71 28 56 0 67 -0.0677817
+ pooled -0.0548938 +0.0001300 -0.0548938 +0.0001300 +0.1250000 +0.2469700
+02-03-2015 F and Bk lines [([934], [611, 830, 836, 866, 943, 1175])] +0.0000000 +0.1762714 +0.0000000 +0.1762714 +0.0000000 +0.3403286
+  same X strata, F, Bk 0 0 0
+  same C strata, F, Bk 1 1 6
+  history strata, F, Bk 1 1 2
+pooled states, both positive, min/max vs never, min/max vs always 15 0 -0.0800238 -0.0298938 -0.0250000 +0.0251300
+paired states, both positive, min/max vs never, min/max vs always 7 1 -0.1762714 +0.0714286 +0.0000000 +0.2477000
+ shifts, distinct, at least as good 7 5 3
+supported F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+4 14 53 1 1 +0.0000000 +0.1762714 +0.0000000 +0.1762714 +0.0000000 +0.3403286
+  mixed mean F minus Bk +0.2056500
+FORK F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+4 2 4 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+  F N, next, return, truncated, supported, mean gain 4 0 1 1 4 +0.2869000
+  Bk N, next, return, truncated, supported, mean gain 2 0 1 0 2 +0.0000000
+  R N, next, return, truncated, supported, mean gain 4 2 4 0 4 -0.2287500
+  Bk+R N, next, return, truncated, supported, mean gain 6 2 5 0 6 -0.1525000
+ pooled +0.1912667 +0.0000000 +0.0246000 +0.0000000 +0.3046000 +0.1666667
+19-03-2015 F and Bk lines [([1367, 1407, 1415], [1375, 1400])] +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  same X strata, F, Bk 1 1 1
+  same C strata, F, Bk 1 1 1
+  history strata, F, Bk 0 0 0
+pooled states, both positive, min/max vs never, min/max vs always 3 1 +0.1912667 +0.2746000 +0.0000000 +0.0833333
+paired states, both positive, min/max vs never, min/max vs always 3 1 +0.1640000 +0.2640000 +0.0000000 +0.1000000
+ shifts, distinct, at least as good 5 4 2
+supported F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+4 2 4 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+all F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+10 16 61 2 2 +0.0820000 +0.0881357 -0.0180000 +0.0881357 +0.1500000 +0.2701643
+  mixed mean F minus Bk +0.2394917
+  F N, next, return, truncated, supported, mean gain 10 4 6 1 8 +0.0049724
+  Bk N, next, return, truncated, supported, mean gain 16 5 12 0 16 -0.0001625
+  R N, next, return, truncated, supported, mean gain 61 25 49 0 57 -0.0938508
+  Bk+R N, next, return, truncated, supported, mean gain 77 30 61 0 73 -0.0743831
+ pooled +0.0019125 +0.0001000 -0.0365491 +0.0001000 +0.1664462 +0.2284385
+02-03-2015 F and Bk lines [([934], [611, 830, 836, 866, 943, 1175])] +0.0000000 +0.1762714 +0.0000000 +0.1762714 +0.0000000 +0.3403286
+19-03-2015 F and Bk lines [([1367, 1407, 1415], [1375, 1400])] +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  same X strata, F, Bk 1 1 1
+  same C strata, F, Bk 2 2 7
+  history strata, F, Bk 1 1 2
+pooled states, both positive, min/max vs never, min/max vs always 17 11 -0.0174183 +0.0291817 -0.0192308 +0.0273692
+paired states, both positive, min/max vs never, min/max vs always 9 8 -0.0061357 +0.1177143 +0.0000000 +0.1238500
+ shifts, distinct, at least as good 35 20 11
+supported F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+8 16 57 2 2 +0.0820000 +0.0881357 -0.0180000 +0.0881357 +0.1500000 +0.2701643
+  mixed mean F minus Bk +0.2394917
+no 2 March F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+5 4 6 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+  F N, next, return, truncated, supported, mean gain 5 0 1 1 4 +0.3295200
+  Bk N, next, return, truncated, supported, mean gain 4 0 1 0 4 +0.1250000
+  R N, next, return, truncated, supported, mean gain 6 4 6 0 5 -0.1032333
+  Bk+R N, next, return, truncated, supported, mean gain 10 4 7 0 9 -0.0119400
+ pooled +0.1830667 -0.0555556 +0.0719556 -0.0555556 +0.2586222 +0.1666667
+19-03-2015 F and Bk lines [([1367, 1407, 1415], [1375, 1400])] +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  same X strata, F, Bk 1 1 1
+  same C strata, F, Bk 1 1 1
+  history strata, F, Bk 0 0 0
+pooled states, both positive, min/max vs never, min/max vs always 5 0 +0.1830667 +0.2386222 -0.0555556 +0.0000000
+paired states, both positive, min/max vs never, min/max vs always 3 1 +0.1640000 +0.2640000 +0.0000000 +0.1000000
+ shifts, distinct, at least as good 5 4 2
+supported F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+4 4 5 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+matched all/equal history, changes all/equal history 82 76 2 1
+changed paired lines S19A, S01, from, to, same history [(823, 830, 'F', 'Bk', True), (861, 869, 'F', 'R', False)]
+REC-only changed S19A lines [823, 861, 922, 1239]
+paired F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+11 13 58 2 3 +0.2070000 +0.0458375 +0.1070000 +0.0458375 +0.2750000 +0.1625000
+  mixed mean F minus Bk +0.4783417
+paired non-FORK F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+7 11 54 1 2 +0.2500000 +0.0916750 +0.2500000 +0.0916750 +0.2500000 +0.1250000
+  mixed mean F minus Bk +0.6833500
+swap X history only F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+9 14 59 2 2 +0.2070000 +0.0916750 +0.1070000 +0.0916750 +0.2750000 +0.2250000
+  mixed mean F minus Bk +0.5700167
+swap X history only non-FORK F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+5 12 55 1 1 +0.2500000 +0.1833500 +0.2500000 +0.1833500 +0.2500000 +0.2500000
+  mixed mean F minus Bk +0.8667000
+REC only F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+7 18 58 1 1 +0.1640000 +0.0000000 -0.0360000 +0.0000000 +0.3000000 +0.2000000
+  mixed mean F minus Bk +0.2733333
+REC only non-FORK F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+3 16 54 0 0 -
+links N X C same F 11 0 1 0
+links N X C same Bk 14 0 0 0
+links N X C same R 58 1 3 1
+unlinked all tags F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+9 14 55 2 3 +0.2083333 +0.0458375 +0.2083333 +0.0458375 +0.2083333 +0.2291667
+  mixed mean F minus Bk +0.5916750
+unlinked non-FORK F Bk R, mixed days/blocks, advantage vs never/always, lower, ceilings
+7 12 54 1 2 +0.2500000 +0.0916750 +0.2500000 +0.0916750 +0.2500000 +0.1250000
+  mixed mean F minus Bk +0.6833500

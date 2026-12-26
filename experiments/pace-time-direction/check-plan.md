@@ -1,0 +1,7 @@
+# After the score, before decomposing the gap
+
+26 December 2026. The original and leave-one-row-out gaps were 1.010939 and 1.083769. The primary explanation failed. The number of forward wins was unchanged. To check whether a few large differences carry the average, use a second identity for the same score. No new hypothesis, split or decision rule.
+
+Clamp both targets to the interval between the two forecasts. A target on the same outer side as the other contributes exactly zero to the contrast because each receives the same gain there. Inside the interval the gain has slope +200 if Q > H and −200 otherwise, in the plan's units. So compute each difference directly as twice 100 times the signed difference of clamped targets (zero for equal forecasts). Count positive, tied and negative differences at the planned 1e−10 tolerance. Show the largest positive and negative contributors and range dropping one week. Repeat on the 46 similar-lag old-history cases as a descriptive check. Independently reconstruct links through the parent's separate integer reader and verify all scores by row. Retain the original verdict.
+
+After the independent check, report the same week resampling ranges separately for each direction in the primary comparison. These extra descriptive intervals show whether the direction difference can coexist with an uncertain forward gain. Use the same draws and retain the paired decision.

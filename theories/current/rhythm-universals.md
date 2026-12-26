@@ -115,6 +115,7 @@ The [five-click follow-up](../../experiments/session-rhythm-trough/README.md) fo
 
 1. Frozen for a sea that is not used here: in every clan or group with 5 dates or more, the last gap of calls of 5 to 8 clicks is the longest at least 1.5 times as often as chance. Lengths are combined by their number of calls, days equal inside a length, as in the last column above. EC1 would fail this test.
    The report from Brazil already speaks against "every". Long calls there are outside 5 to 8 clicks, so the prediction stays as it is.
+   Tested on 26 December 2026 at Blake Escarpment, off the south-eastern United States: 2.5 times as often as chance in 146 calls on 45 days, all whales of the place taken as one group ([T-3213](blake-calls.md)).
 2. Frozen for tags that are not in S429C: the last usual gap before a pause of 3 s is 3 to 11% longer than the five before it, and the fourth from the end is within 1%.
 
 ## Limits

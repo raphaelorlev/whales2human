@@ -1,0 +1,97 @@
+CORRECTED: only encounters of which no recording had been opened before the plan
+
+Test 1. Share of runs whose clicks show a clear row of pulses
+Blake Escarpment, a sperm whale near                         15 of   24 =  62% (25% to 83%), 8 encounters, median level 22 dB
+    -> from sperm whales
+    hunting sperm whales there                                   20 of   63 =  32% (21% to 45%), 5 encounters, median level 23 dB
+    runs found backwards in time there                            0 of    1 =   0% (0% to 98%), 1 encounters, median level 24 dB
+other places, a sperm whale near                              9 of   29 =  31% (14% to 51%), 15 encounters, median level 22 dB
+    -> cannot tell
+    hunting sperm whales there                                   10 of   27 =  37% (19% to 58%), 5 encounters, median level 18 dB
+    runs found backwards in time there                            3 of    5 =  60% (15% to 100%), 5 encounters, median level 23 dB
+no sperm whale near                                           4 of   71 =   6% (1% to 14%), 40 encounters, median level 21 dB
+    -> not shown to be from sperm whales
+    hunting sperm whales there                                 none
+    runs found backwards in time there                            1 of   14 =   7% (0% to 34%), 8 encounters, median level 22 dB
+  other places, a sperm whale near: about 50% sperm whales (22% to 81%), if their codas show pulses as often as at Blake Escarpment
+  no sperm whale near: about 9% sperm whales (2% to 22%), if their codas show pulses as often as at Blake Escarpment
+  hypothesis: held
+
+Test 2. Do two calls from one direction have the same spacing?
+  within 8 degrees in one recording: 67% of 6 pairs (3 encounters) agree within 0.1 ms; from two encounters: 18% of 79
+  -> too few to tell
+
+The rival, an echo off the surface: it would make the spacing grow like the sine of the height, slope 1
+  10 callers, 12 to 38 degrees high: slope +0.09 (-0.04 to +1.80)
+
+The same without the largest encounter of each group, and encounter by encounter at Blake Escarpment
+  Blake Escarpment, a sperm whale near                          9 of   17 =  53% (15% to 82%), 7 encounters, median level 24 dB
+  other places, a sperm whale near                              7 of   23 =  30% (9% to 53%), 14 encounters, median level 23 dB
+  no sperm whale near                                           4 of   60 =   7% (2% to 16%), 39 encounters, median level 21 dB
+  clear of all, by first day: 20181218 5 of 5, 20190208 0 of 1, 20190301 0 of 1, 20190517 0 of 2, 20191016 2 of 2, 20200414 6 of 7, 20200626 1 of 3, 20200706 1 of 3
+
+
+AS FIRST SCORED: with encounters of which a recording had been opened before
+
+Test 1. Share of runs whose clicks show a clear row of pulses
+Blake Escarpment, a sperm whale near                         42 of   65 =  65% (51% to 76%), 14 encounters, median level 24 dB
+    -> from sperm whales
+    hunting sperm whales there                                   48 of  177 =  27% (19% to 36%), 11 encounters, median level 20 dB
+    runs found backwards in time there                            0 of    2 =   0% (0% to 84%), 2 encounters, median level 22 dB
+other places, a sperm whale near                             23 of   98 =  23% (15% to 33%), 44 encounters, median level 22 dB
+    -> cannot tell
+    hunting sperm whales there                                   43 of   93 =  46% (35% to 57%), 18 encounters, median level 19 dB
+    runs found backwards in time there                            4 of   11 =  36% (11% to 69%), 9 encounters, median level 25 dB
+no sperm whale near                                           6 of   76 =   8% (2% to 16%), 45 encounters, median level 21 dB
+    -> not shown to be from sperm whales
+    hunting sperm whales there                                 none
+    runs found backwards in time there                            1 of   14 =   7% (0% to 34%), 8 encounters, median level 22 dB
+  other places, a sperm whale near: about 36% sperm whales (23% to 51%), if their codas show pulses as often as at Blake Escarpment
+  no sperm whale near: about 12% sperm whales (4% to 25%), if their codas show pulses as often as at Blake Escarpment
+  hypothesis: held
+
+Test 2. Do two calls from one direction have the same spacing?
+  within 8 degrees in one recording: 64% of 11 pairs (6 encounters) agree within 0.1 ms; from two encounters: 20% of 773
+  -> the spacing goes with the caller
+
+The rival, an echo off the surface: it would make the spacing grow like the sine of the height, slope 1
+  32 callers, 12 to 80 degrees high: slope +0.01 (-0.10 to +0.11)
+
+No vote
+  other places, whale in the same recording                     4 of   26 =  15% (4% to 35%), 18 encounters, median level 22 dB
+  other places, whale within 2 h, not in it                    19 of   72 =  26% (15% to 38%), 36 encounters, median level 22 dB
+  Blake Escarpment, none within 2 h                             3 of   25 =  12% (0% to 32%), 15 encounters, median level 18 dB
+  other places, none within 24 h                                3 of   51 =   6% (0% to 16%), 30 encounters, median level 22 dB
+  place AE2, a sperm whale near                                 0 of    4 =   0% (0% to 60%), 2 encounters, median level 18 dB
+  place BLE, a sperm whale near                                42 of   65 =  65% (51% to 76%), 14 encounters, median level 24 dB
+  place CHB, a sperm whale near                                 0 of    2 =   0% (0% to 84%), 1 encounters, median level 28 dB
+  place HAT, a sperm whale near                                 4 of   11 =  36% (0% to 69%), 7 encounters, median level 21 dB
+  place JAX, a sperm whale near                                 9 of   20 =  45% (23% to 88%), 6 encounters, median level 22 dB
+  place SAV, a sperm whale near                                 2 of    8 =  25% (0% to 65%), 4 encounters, median level 25 dB
+  place VAC, a sperm whale near                                 7 of   48 =  15% (6% to 28%), 19 encounters, median level 22 dB
+  place WIL, a sperm whale near                                 1 of    5 =  20% (0% to 72%), 5 encounters, median level 17 dB
+  0 to 17 dB, Blake Escarpment, a sperm whale near              5 of   12 =  42% (15% to 72%), 4 encounters, median level 16 dB
+  0 to 17 dB, other places, a sperm whale near                  1 of   10 =  10% (0% to 45%), 9 encounters, median level 16 dB
+  0 to 17 dB, no sperm whale near                               1 of   19 =   5% (0% to 26%), 16 encounters, median level 16 dB
+  17 to 20 dB, Blake Escarpment, a sperm whale near             2 of    3 =  67% (0% to 100%), 3 encounters, median level 18 dB
+  17 to 20 dB, other places, a sperm whale near                 3 of   14 =  21% (0% to 51%), 13 encounters, median level 18 dB
+  17 to 20 dB, no sperm whale near                              0 of    9 =   0% (0% to 34%), 9 encounters, median level 18 dB
+  20 to 24 dB, Blake Escarpment, a sperm whale near            12 of   16 =  75% (48% to 94%), 11 encounters, median level 22 dB
+  20 to 24 dB, other places, a sperm whale near                 9 of   38 =  24% (9% to 42%), 21 encounters, median level 21 dB
+  20 to 24 dB, no sperm whale near                              2 of   27 =   7% (0% to 24%), 19 encounters, median level 22 dB
+  24 to 99 dB, Blake Escarpment, a sperm whale near            23 of   34 =  68% (49% to 83%), 13 encounters, median level 31 dB
+  24 to 99 dB, other places, a sperm whale near                10 of   36 =  28% (14% to 45%), 20 encounters, median level 28 dB
+  24 to 99 dB, no sperm whale near                              3 of   21 =  14% (0% to 36%), 10 encounters, median level 28 dB
+  spacing of clear sets, ms, from:   1.9   2.2   2.6   3.0   3.4   4.0   5.0
+    Blake Escarpment, a sperm whale near, run                    1     9    20     9     2     1     0
+    Blake Escarpment, a sperm whale near, hunting                0     8    19    13     1     0     7
+    other places, a sperm whale near, run                        1     3     2     4     4     6     3
+    other places, a sperm whale near, hunting                    2     3     3     3     4    12    16
+    no sperm whale near, run                                     2     1     1     2     0     0     0
+    no sperm whale near, hunting                                 0     0     0     0     0     0     0
+
+Development, on which the hypothesis was made
+  runs                                                         65 of   93 =  70% (59% to 79%), 6 encounters, median level 23 dB
+  hunting sperm whales there                                   27 of   96 =  28% (18% to 40%), 5 encounters, median level 22 dB
+
+Blake Escarpment, all 186 runs at 16,000 samples a second: 111 with clear pulses of their own, 15 more with a clear neighbour of the same spacing

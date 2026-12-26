@@ -1,0 +1,40 @@
+S19A
+directed matches, distinct unordered sets of two sequences 104 63
+same date True new True queries, with matches, unique, pairs, targets 19 2 2 2 2
+  (unequal pairs, min deletions) counts [((1, 1), 1), ((3, 2), 1)]
+  fourth mark absent among three earlier on other tag 0
+  lines (2092, 2093, 2094, 2095) (2377, 2378, 2379, 2380) slots (5, 4, 5, 3) (3, 4, 3, 4) also reversed False
+  signed ms, max abs ms, repeat, conflicts, links ['-0.7000', '-0.2000', '-0.4000'] 0.7000 True (1, 1) 4
+  lines (2173, 2174, 2175, 2176) (2460, 2461, 2462, 2463) slots (3, 2, 2, 1) (3, 2, 3, 2) also reversed True
+  signed ms, max abs ms, repeat, conflicts, links ['-0.7000', '0.2000', '-0.6000'] 0.7000 True (3, 2) 4
+same date True new False queries, with matches, unique, pairs, targets 969 102 102 102 102
+  (unequal pairs, min deletions) counts [((0, 0), 93), ((3, 1), 8), ((3, 2), 1)]
+  fourth mark absent among three earlier on other tag 2
+same date False new True queries, with matches, unique, pairs, targets 19 0 0 0 0
+  (unequal pairs, min deletions) counts []
+  fourth mark absent among three earlier on other tag 0
+same date False new False queries, with matches, unique, pairs, targets 969 0 0 0 0
+  (unequal pairs, min deletions) counts []
+  fourth mark absent among three earlier on other tag 0
+group March 31 with April 1 short vs rest 10/730 9/738 {'later': 426, 'new': 19, 'old': 969, 'terminal': 54}
+  dates, positive dates, Brier base, extended, gain, positive slopes 13 6 +0.009023620 +0.009030572 -0.000006952 7
+S01
+directed matches, distinct unordered sets of two sequences 104 63
+same date True new True queries, with matches, unique, pairs, targets 12 2 2 2 2
+  (unequal pairs, min deletions) counts [((1, 1), 1), ((3, 2), 1)]
+  fourth mark absent among three earlier on other tag 0
+  lines (2126, 2127, 2128, 2129) (2411, 2412, 2413, 2414) slots (5, 4, 5, 3) (3, 4, 3, 4) also reversed False
+  signed ms, max abs ms, repeat, conflicts, links ['-0.7000', '-0.2000', '-0.4000'] 0.7000 True (1, 1) 4
+  lines (2207, 2208, 2209, 2210) (2495, 2496, 2497, 2498) slots (3, 2, 2, 1) (3, 2, 3, 2) also reversed True
+  signed ms, max abs ms, repeat, conflicts, links ['-0.7000', '0.2000', '-0.6000'] 0.7000 True (3, 2) 4
+same date True new False queries, with matches, unique, pairs, targets 800 102 102 102 102
+  (unequal pairs, min deletions) counts [((0, 0), 93), ((3, 1), 8), ((3, 2), 1)]
+  fourth mark absent among three earlier on other tag 2
+same date False new True queries, with matches, unique, pairs, targets 12 0 0 0 0
+  (unequal pairs, min deletions) counts []
+  fourth mark absent among three earlier on other tag 0
+same date False new False queries, with matches, unique, pairs, targets 800 0 0 0 0
+  (unequal pairs, min deletions) counts []
+  fourth mark absent among three earlier on other tag 0
+group March 31 with April 1 short vs rest 6/593 6/614 {'later': 350, 'new': 12, 'old': 800, 'terminal': 45}
+  dates, positive dates, Brier base, extended, gain, positive slopes 12 5 +0.007481801 +0.007477845 +0.000003956 12

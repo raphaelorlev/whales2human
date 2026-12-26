@@ -1,0 +1,16 @@
+development: 2117 pairs on 61 days
+  0.0 to  0.7 km apart: +0.67 (+0.42 to +0.85), 90 pairs on 29 days, 66 m between their depths
+  0.7 to  1.2 km apart: +0.72 (+0.61 to +0.80), 382 pairs on 50 days, 68 m between their depths
+  1.2 to  2.0 km apart: +0.60 (+0.50 to +0.70), 610 pairs on 48 days, 83 m between their depths
+  2.0 to  3.0 km apart: +0.47 (+0.28 to +0.62), 485 pairs on 36 days, 99 m between their depths
+  3.0 to  4.0 km apart: +0.29 (+0.10 to +0.48), 313 pairs on 29 days, 112 m between their depths
+  4.0 to 20.0 km apart: +0.13 (-0.13 to +0.40), 237 pairs on 22 days, 116 m between their depths
+  nearer than 2 km less 3 km or more: +0.42 (+0.25 to +0.59)
+  the same less what strangers did at the same spot: +0.40 (+0.24 to +0.56)
+  HELD
+without a vote
+  whales of other days: near places -0.00, far places -0.02
+  with every doubling of the distance, ranges of the two whales allowed for: -0.34 (-0.52 to -0.20)
+  ble384 alone: near +0.69, far +0.15
+  ble705 alone: near +0.56, far +0.33
+  without the day that weighs most among the far pairs: +0.44 (+0.25 to +0.61)

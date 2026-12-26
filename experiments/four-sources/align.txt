@@ -1,0 +1,163 @@
+other links at least 0.3000000 ms apart 14 of 248
+quartet (2092, 2377)
+  lines (2092, 2093, 2094, 2095) durations ms 1394.5753000 1248.1087000 1407.6624000 1239.9986000
+   positions, mean abs gap difference, duration difference 1 2 36.6166500 146.4666000
+   positions, mean abs gap difference, duration difference 1 3 7.1262750 13.0871000
+   positions, mean abs gap difference, duration difference 1 4 38.6441750 154.5767000
+   positions, mean abs gap difference, duration difference 2 3 39.8884250 159.5537000
+   positions, mean abs gap difference, duration difference 2 4 6.1801750 8.1101000
+   positions, mean abs gap difference, duration difference 3 4 41.9159500 167.6638000
+  lines (2377, 2378, 2379, 2380) durations ms 1394.5641000 1248.2609000 1407.8627000 1239.9435000
+   positions, mean abs gap difference, duration difference 1 2 36.5758000 146.3032000
+   positions, mean abs gap difference, duration difference 1 3 7.7987000 13.2986000
+   positions, mean abs gap difference, duration difference 1 4 38.6551500 154.6206000
+   positions, mean abs gap difference, duration difference 2 3 39.9004500 159.6018000
+   positions, mean abs gap difference, duration difference 2 4 6.1398000 8.3174000
+   positions, mean abs gap difference, duration difference 3 4 41.9798000 167.9192000
+before (2090, 2375) click counts 5 5 medians 3.3916667 3.4000000
+before (2091, 2376) click counts 5 5 medians 3.2250000 3.2416667
+after (2096, 2381) click counts 5 5 medians 3.2416667 3.3000000
+after (2097, 2382) click counts 5 5 medians 3.4250000 3.4500000
+raw
+  tolerance, ms ABAB=0.0416667 ABAC=0.0416667 ABBA=0.0958333 ABBC=0.0729167 ABCA=0.0958333 ABCB=0.0416667 ABCD=0.0416667
+  by source count [(2, '0.0416667'), (3, '0.0416667'), (4, '0.0416667')]
+collision limit, ms 1
+  lines 2092 2377 links 4 max ms 0.0440000
+   unmatched 2092 [2]
+   unmatched 2377 [2]
+   excluded []
+  lines 2093 2378 links 5 max ms 0.1522000
+   unmatched 2093 []
+   unmatched 2378 [2]
+   excluded []
+  lines 2094 2379 links 4 max ms 0.3218000
+   unmatched 2094 [4]
+   unmatched 2379 [4]
+   excluded []
+  lines 2095 2380 links 5 max ms 0.0941000
+   unmatched 2095 []
+   unmatched 2380 []
+   excluded [(3, 3)]
+retained [4, 5, 4, 4]
+aligned medians in ms 3.2375000/3.3250000 3.4166667/3.4416667 3.2708333/3.3125000 3.3666667/3.4333333
+  overlap 12,34 separate 12,14,23 close 13,24
+  strong [] on each [[], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCC ABCD
+  overlap ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.1791667:AAAA 2=0.0500000:ABAB 3=0.0333333:ABAC 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.0500000:ABAB 3=0.0333333:ABAC 4=0.0000000:ABCD
+  tolerance, ms ABAB=0.0437500 ABAC=0.0437500 ABBA=0.0979167 ABBC=0.0854167 ABCA=0.0979167 ABCB=0.0437500 ABCD=0.0437500
+  by source count [(2, '0.0437500'), (3, '0.0437500'), (4, '0.0437500')]
+single omissions: complete, strong, weak plus overlap, n
+  True () ('ABAB', 'ABAC', 'ABCB', 'ABCD') 13
+  True ('ABAB',) ('ABAB', 'ABAC', 'ABCB', 'ABCD') 4
+collision limit, ms 10
+  lines 2092 2377 links 4 max ms 0.0440000
+   unmatched 2092 [2]
+   unmatched 2377 [2]
+   excluded []
+  lines 2093 2378 links 5 max ms 0.1522000
+   unmatched 2093 []
+   unmatched 2378 [2]
+   excluded []
+  lines 2094 2379 links 4 max ms 0.3218000
+   unmatched 2094 [4]
+   unmatched 2379 [4]
+   excluded []
+  lines 2095 2380 links 5 max ms 0.0941000
+   unmatched 2095 []
+   unmatched 2380 []
+   excluded [(3, 3)]
+retained [4, 5, 4, 4]
+aligned medians in ms 3.2375000/3.3250000 3.4166667/3.4416667 3.2708333/3.3125000 3.3666667/3.4333333
+  overlap 12,34 separate 12,14,23 close 13,24
+  strong [] on each [[], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCC ABCD
+  overlap ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.1791667:AAAA 2=0.0500000:ABAB 3=0.0333333:ABAC 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.0500000:ABAB 3=0.0333333:ABAC 4=0.0000000:ABCD
+  tolerance, ms ABAB=0.0437500 ABAC=0.0437500 ABBA=0.0979167 ABBC=0.0854167 ABCA=0.0979167 ABCB=0.0437500 ABCD=0.0437500
+  by source count [(2, '0.0437500'), (3, '0.0437500'), (4, '0.0437500')]
+single omissions: complete, strong, weak plus overlap, n
+  True () ('ABAB', 'ABAC', 'ABCB', 'ABCD') 13
+  True ('ABAB',) ('ABAB', 'ABAC', 'ABCB', 'ABCD') 4
+quartet (2173, 2460)
+  lines (2173, 2174, 2175, 2176) durations ms 973.5204000 1116.2000000 994.3674000 976.8417000
+   positions, mean abs gap difference, duration difference 1 3 8.8773500 20.8470000
+   positions, mean abs gap difference, duration difference 1 4 7.7365750 3.3213000
+   positions, mean abs gap difference, duration difference 3 4 12.0963250 17.5257000
+  lines (2460, 2461, 2462, 2463) durations ms 973.3167000 1116.0166000 994.2750000 977.0417000
+   positions, mean abs gap difference, duration difference 1 3 6.0937750 20.9583000
+   positions, mean abs gap difference, duration difference 1 4 7.6062500 3.7250000
+   positions, mean abs gap difference, duration difference 3 4 12.0958250 17.2333000
+before (2171, 2458) click counts 5 5 medians 3.1583333 3.2416667
+before (2172, 2459) click counts 20 21 medians 3.4000000 3.4083333
+after (2177, 2464) click counts 5 5 medians 3.4666667 3.4500000
+after (2178, 2465) click counts 5 5 medians 3.4666667 3.4083333
+raw
+  tolerance, ms ABAA=0.2625000 ABAB=0.1708333 ABAC=0.1708333 ABBA=0.2625000 ABBB=0.1583333 ABBC=0.1583333 ABCA=0.2625000 ABCB=0.1500000 ABCC=0.1541667 ABCD=0.1500000
+  by source count [(2, '0.1583333'), (3, '0.1500000'), (4, '0.1500000')]
+collision limit, ms 1
+  lines 2173 2460 links 4 max ms 0.2394000
+   unmatched 2173 [2]
+   unmatched 2460 [2]
+   excluded [(3, 3)]
+  lines 2174 2461 links 17 max ms 0.1834000
+   unmatched 2174 [4, 12]
+   unmatched 2461 [4, 12]
+   excluded []
+  lines 2175 2462 links 5 max ms 0.1015000
+   unmatched 2175 []
+   unmatched 2462 []
+   excluded []
+  lines 2176 2463 links 5 max ms 0.2251000
+   unmatched 2176 []
+   unmatched 2463 []
+   excluded []
+retained [3, 17, 5, 5]
+aligned medians in ms 2.9916667/3.2250000 3.4083333/3.4500000 3.1333333/3.2583333 3.4416667/3.4083333
+  overlap 12 separate 12,14,23,34 close 24
+  strong [] on each [['ABCB'], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCD
+  overlap ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.4500000:AAAA 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  tolerance, ms ABAA=0.2250000 ABAB=0.1333333 ABAC=0.1333333 ABBA=0.2250000 ABBB=0.1583333 ABBC=0.1583333 ABCA=0.2250000 ABCB=0.1166667 ABCC=0.1541667 ABCD=0.1166667
+  by source count [(2, '0.1333333'), (3, '0.1166667'), (4, '0.1166667')]
+single omissions: complete, strong, weak plus overlap, n
+  False () ('ABAB', 'ABAC', 'ABCA', 'ABCB', 'ABCD') 3
+  True () ('ABAB', 'ABAC', 'ABCB', 'ABCD') 27
+collision limit, ms 10
+  lines 2173 2460 links 4 max ms 0.2394000
+   unmatched 2173 [2]
+   unmatched 2460 [2]
+   excluded [(3, 3)]
+  lines 2174 2461 links 17 max ms 0.1834000
+   unmatched 2174 [4, 12]
+   unmatched 2461 [4, 12]
+   excluded []
+  lines 2175 2462 links 5 max ms 0.1015000
+   unmatched 2175 []
+   unmatched 2462 []
+   excluded []
+  lines 2176 2463 links 5 max ms 0.2251000
+   unmatched 2176 []
+   unmatched 2463 []
+   excluded []
+retained [3, 17, 5, 5]
+aligned medians in ms 2.9916667/3.2250000 3.4083333/3.4500000 3.1333333/3.2583333 3.4416667/3.4083333
+  overlap 12 separate 12,14,23,34 close 24
+  strong [] on each [['ABCB'], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCD
+  overlap ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.4500000:AAAA 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  tolerance, ms ABAA=0.2250000 ABAB=0.1333333 ABAC=0.1333333 ABBA=0.2250000 ABBB=0.1583333 ABBC=0.1583333 ABCA=0.2250000 ABCB=0.1166667 ABCC=0.1541667 ABCD=0.1166667
+  by source count [(2, '0.1333333'), (3, '0.1166667'), (4, '0.1166667')]
+single omissions: complete, strong, weak plus overlap, n
+  False () ('ABAB', 'ABAC', 'ABCA', 'ABCB', 'ABCD') 3
+  True () ('ABAB', 'ABAC', 'ABCB', 'ABCD') 27

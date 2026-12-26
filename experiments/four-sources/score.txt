@@ -1,0 +1,127 @@
+same-event links, nontarget, missing, <=.05, (.05,.10], >.10 256 248 0 163 51 34
+  abs difference min median max 0.0000000 0.0333333 5.5083333
+quartet 1
+  timing/missing [2] collisions {2092: [], 2377: [2]}
+  line, n, good, min/median/max 2092 5 5 3.2333333 3.2416667 3.2750000
+  line, n, good, min/median/max 2377 5 5 3.3166667 3.3250000 3.3250000
+  timing/missing [2, 3, 4, 5, 6] collisions {2093: [], 2378: [2]}
+  line, n, good, min/median/max 2093 5 5 3.3833333 3.4166667 3.4250000
+  line, n, good, min/median/max 2378 6 6 3.3250000 3.4375000 3.4583333
+  timing/missing [4] collisions {2094: [4], 2379: []}
+  line, n, good, min/median/max 2094 5 5 3.2500000 3.2916667 3.3583333
+  line, n, good, min/median/max 2379 5 5 3.2333333 3.3083333 3.3250000
+  timing/missing [] collisions {2095: [3], 2380: []}
+  line, n, good, min/median/max 2095 5 5 3.3416667 3.3583333 3.4000000
+  line, n, good, min/median/max 2380 5 5 3.4250000 3.4333333 3.4333333
+ticks medians in ms 3.2416667/3.3250000 3.4166667/3.4375000 3.2916667/3.3083333 3.3583333/3.4333333
+  overlap 12,34 separate 12,14,23 close 13
+  strong [] on each [[], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCC ABCD
+  overlap ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.1750000:AAAA 2=0.0583333:ABAB 3=0.0500000:ABAC 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.0583333:ABAB 3=0.0500000:ABAC 4=0.0000000:ABCD
+  change 1 2 0.1750000 0.1125000
+  change 1 3 0.0500000 -0.0166667
+  change 1 4 0.1166667 0.1083333
+  change 2 3 -0.1250000 -0.1291667
+  change 2 4 -0.0583333 -0.0041667
+  change 3 4 0.0666667 0.1250000
+decimal medians in ms 3.2416667/3.3250000 3.4166667/3.4375000 3.2916667/3.3083333 3.3583333/3.4333333
+  overlap 12,34 separate 12,14,23 close 13
+  strong [] on each [[], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCC ABCD
+  overlap ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.1750000:AAAA 2=0.0583334:ABAB 3=0.0500000:ABAC 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.0583334:ABAB 3=0.0500000:ABAC 4=0.0000000:ABCD
+low medians in ms 3.2416667/3.3250000 3.4166667/3.4375000 3.2916667/3.3083333 3.3583333/3.4333333
+  overlap 12,34 separate 12,14,23 close 13
+  strong [] on each [[], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCC ABCD
+  overlap ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.1750000:AAAA 2=0.0583333:ABAB 3=0.0500000:ABAC 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.0583333:ABAB 3=0.0500000:ABAC 4=0.0000000:ABCD
+retained [4, 1, 4, 4]
+clean1 medians in ms 3.2375000/3.3250000 -/- 3.2708333/3.3125000 3.3666667/3.4333333
+  overlap 34 separate 14 close 13
+  strong [] on each [[], []]
+  spacing AAAB AABB AABC ABAB ABAC ABBB ABBC ABCB ABCC ABCD
+  overlap AAAB AABA AABC ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  both AAAB AABC ABAB ABAC ABBC ABCB ABCD
+retained [4, 1, 4, 4]
+clean10 medians in ms 3.2375000/3.3250000 -/- 3.2708333/3.3125000 3.3666667/3.4333333
+  overlap 34 separate 14 close 13
+  strong [] on each [[], []]
+  spacing AAAB AABB AABC ABAB ABAC ABBB ABBC ABCB ABCC ABCD
+  overlap AAAB AABA AABC ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  both AAAB AABC ABAB ABAC ABBC ABCB ABCD
+leave one position out: overlap, far, strong, both, number of runs
+  12,34 12,14,23 () ('ABAB', 'ABAC', 'ABCB', 'ABCD') 19
+  12,34 12,23 () ('ABAB', 'ABAC', 'ABCA', 'ABCB', 'ABCD') 2
+annotation check after scoring ['5453', '3434']
+quartet 2
+  timing/missing [2] collisions {2173: [2], 2460: [2, 3]}
+  line, n, good, min/median/max 2173 5 5 1.8916667 2.9166667 3.0333333
+  line, n, good, min/median/max 2460 5 5 3.1833333 3.2166667 3.2583333
+  timing/missing [4, 12] collisions {2174: [4], 2461: [4, 12]}
+  line, n, good, min/median/max 2174 19 19 1.8916667 3.4000000 3.4500000
+  line, n, good, min/median/max 2461 19 19 3.2083333 3.4500000 3.4916667
+  timing/missing [] collisions {2175: [], 2462: []}
+  line, n, good, min/median/max 2175 5 5 3.0666667 3.1333333 3.2583333
+  line, n, good, min/median/max 2462 5 5 3.2000000 3.2583333 3.2750000
+  timing/missing [] collisions {2176: [], 2463: []}
+  line, n, good, min/median/max 2176 5 5 3.4250000 3.4416667 3.4583333
+  line, n, good, min/median/max 2463 5 5 3.3916667 3.4083333 3.4250000
+ticks medians in ms 2.9166667/3.2166667 3.4000000/3.4500000 3.1333333/3.2583333 3.4416667/3.4083333
+  overlap 12 separate 12,14,23,34 close 24
+  strong [] on each [['ABCB'], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCD
+  overlap ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.5250000:AAAA 2=0.2166667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.2166667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  change 1 2 0.4833333 0.2333333
+  change 1 3 0.2166667 0.0416667
+  change 1 4 0.5250000 0.1916667
+  change 2 3 -0.2666667 -0.1916667
+  change 2 4 0.0416667 -0.0416667
+  change 3 4 0.3083333 0.1500000
+decimal medians in ms 2.9166667/3.2166667 3.4000000/3.4500000 3.1333333/3.2583333 3.4416667/3.4083333
+  overlap 12 separate 12,14,23,34 close 24
+  strong [] on each [['ABCB'], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCD
+  overlap ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.5250000:AAAA 2=0.2166666:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.2166666:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+low medians in ms 2.9916667/3.2166667 3.4041667/3.4500000 3.1333333/3.2583333 3.4416667/3.4083333
+  overlap 12 separate 12,14,23,34 close 24
+  strong [] on each [['ABCB'], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCD
+  overlap ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.4500000:AAAA 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+retained [3, 17, 5, 5]
+clean1 medians in ms 2.9916667/3.2250000 3.4083333/3.4500000 3.1333333/3.2583333 3.4416667/3.4083333
+  overlap 12 separate 12,14,23,34 close 24
+  strong [] on each [['ABCB'], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCD
+  overlap ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.4500000:AAAA 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+retained [3, 17, 5, 5]
+clean10 medians in ms 2.9916667/3.2250000 3.4083333/3.4500000 3.1333333/3.2583333 3.4416667/3.4083333
+  overlap 12 separate 12,14,23,34 close 24
+  strong [] on each [['ABCB'], ['ABAB']]
+  spacing ABAB ABAC ABCB ABCD
+  overlap ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  both ABAB ABAC ABCB ABCD
+  maximum spread minimized, enforce overlap False 1=0.4500000:AAAA 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+  maximum spread minimized, enforce overlap True 2=0.1416667:ABAB 3=0.0416667:ABCB 4=0.0000000:ABCD
+leave one position out: overlap, far, strong, both, number of runs
+  12 12,14,23,34 () ('ABAB', 'ABAC', 'ABCB', 'ABCD') 34
+annotation check after scoring ['3221', '3232']

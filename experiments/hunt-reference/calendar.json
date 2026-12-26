@@ -1,0 +1,165 @@
+{
+  "blocks": {
+    "a": [
+      6
+    ],
+    "b": [
+      3
+    ],
+    "c": [
+      4
+    ]
+  },
+  "schedules": {
+    "F_original": {
+      "total": 13824,
+      "supported": 13032,
+      "before": 4,
+      "stops": 3,
+      "hunts": 2,
+      "observed": -9.0664794921875,
+      "mean": -4.460511871518986,
+      "le_observed": 792,
+      "fraction": 0.06077348066298342,
+      "low": -9.398795572916667,
+      "high": 2.7653311270254624,
+      "impossible": 0.5622007366482504,
+      "contribution": -4.72789625800247,
+      "other": 0.2673843864834851,
+      "actual_impossible": 0.8333333333333334,
+      "actual_contribution": -8.602734375
+    },
+    "F_early": {
+      "total": 13824,
+      "supported": 13824,
+      "before": 3,
+      "stops": 3,
+      "hunts": 3,
+      "observed": -6.77279025607639,
+      "mean": -2.089774454757089,
+      "le_observed": 948,
+      "fraction": 0.0685763888888889,
+      "low": -7.822353515625,
+      "high": 3.7300895182291662,
+      "impossible": 0.26496179866622577,
+      "contribution": -2.6192575634525217,
+      "other": 0.5294831086954321,
+      "actual_impossible": 0.3666666666666667,
+      "actual_contribution": -4.297801649305556
+    },
+    "F_late": {
+      "total": 13824,
+      "supported": 13824,
+      "before": 3,
+      "stops": 2,
+      "hunts": 2,
+      "observed": -7.257600097656251,
+      "mean": -3.904497961224843,
+      "le_observed": 624,
+      "fraction": 0.04513888888888889,
+      "low": -7.257600097656251,
+      "high": 1.7954427083333335,
+      "impossible": 0.5218672839506172,
+      "contribution": -4.1165959678618504,
+      "other": 0.21209800663700817,
+      "actual_impossible": 0.55,
+      "actual_contribution": -6.446702473958334
+    },
+    "F_age45": {
+      "total": 13824,
+      "supported": 13032,
+      "before": 3,
+      "stops": 3,
+      "hunts": 2,
+      "observed": -9.0664794921875,
+      "mean": -4.460511871518986,
+      "le_observed": 792,
+      "fraction": 0.06077348066298342,
+      "low": -9.398795572916667,
+      "high": 2.7653311270254624,
+      "impossible": 0.5622007366482504,
+      "contribution": -4.72789625800247,
+      "other": 0.2673843864834851,
+      "actual_impossible": 0.8333333333333334,
+      "actual_contribution": -8.602734375
+    },
+    "U_original": {
+      "total": 103680,
+      "supported": 102576,
+      "before": 4,
+      "stops": 3,
+      "hunts": 2,
+      "observed": -9.0664794921875,
+      "mean": -0.3829013591226804,
+      "le_observed": 3168,
+      "fraction": 0.03088441740758072,
+      "low": -9.0664794921875,
+      "high": 9.396484375
+    },
+    "nonoverlap_original": {
+      "total": 103680,
+      "supported": 102576,
+      "before": 4,
+      "stops": 3,
+      "hunts": 2,
+      "observed": -9.0664794921875,
+      "mean": -0.3829013591226804,
+      "le_observed": 3168,
+      "fraction": 0.03088441740758072,
+      "low": -9.0664794921875,
+      "high": 9.396484375
+    },
+    "R_original": {
+      "total": 103680,
+      "supported": 91867,
+      "before": 4,
+      "stops": 3,
+      "hunts": 2,
+      "observed": -9.0664794921875,
+      "mean": -2.220530736187216,
+      "le_observed": 2972,
+      "fraction": 0.03235111628767675,
+      "low": -9.177303059895834,
+      "high": 9.297949218749999
+    },
+    "R_early": {
+      "total": 103680,
+      "supported": 103561,
+      "before": 3,
+      "stops": 3,
+      "hunts": 3,
+      "observed": -6.77279025607639,
+      "mean": -1.838682308731277,
+      "le_observed": 5331,
+      "fraction": 0.051476907329979435,
+      "low": -7.451979573567709,
+      "high": 5.048213975694446
+    },
+    "R_late": {
+      "total": 103680,
+      "supported": 90433,
+      "before": 3,
+      "stops": 2,
+      "hunts": 2,
+      "observed": -7.257600097656251,
+      "mean": -2.6274204136728394,
+      "le_observed": 10742,
+      "fraction": 0.11878407218603829,
+      "low": -11.423421223958334,
+      "high": 9.433846028645835
+    },
+    "R_age45": {
+      "total": 103680,
+      "supported": 91867,
+      "before": 3,
+      "stops": 3,
+      "hunts": 2,
+      "observed": -9.0664794921875,
+      "mean": -2.220530736187216,
+      "le_observed": 2972,
+      "fraction": 0.03235111628767675,
+      "low": -9.177303059895834,
+      "high": 9.297949218749999
+    }
+  }
+}

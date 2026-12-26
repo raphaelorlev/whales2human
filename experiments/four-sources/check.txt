@@ -1,0 +1,135 @@
+Pairs 12 13 14 23 24 34. = near, . intermediate, +/- second further up/down, ? missing.
+lines 2092 2377 missing [] timing [2]
+  radius 1 collisions [] [2]
+  radius 10 collisions [] [2]
+lines 2093 2378 missing [6] timing [2, 3, 4, 5]
+  radius 1 collisions [] [2]
+  radius 10 collisions [] [2]
+lines 2094 2379 missing [] timing [4]
+  radius 1 collisions [4] []
+  radius 10 collisions [4] [4]
+lines 2095 2380 missing [] timing []
+  radius 1 collisions [3] []
+  radius 10 collisions [3] [3]
+original
+  sw090a valid 5 5 5 5 median 3.2416667 3.4166667 3.2916667 3.3583333 MAD 0.0083333 0.0083333 0.0416667 0.0166667 signs +=+-.. strong []
+  sw090b valid 5 6 5 5 median 3.3250000 3.4375000 3.3083333 3.4333333 MAD 0.0000000 0.0166667 0.0083333 0.0000000 signs +=+-=+ strong ['ABAB']
+  absolute median differences 0.0833333 0.0208333 0.0166667 0.0750000
+  strong both []
+  signed ['12', '14', '23'] ABAB ABAC ABCB ABCC ABCD
+  overlap ['12', '34'] ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  either ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  min max, respect overlap False 0.1750000 0.0583333 0.0500000 0.0000000
+  min max, respect overlap True - 0.0583333 0.0500000 0.0000000
+unsnapped
+  sw090a valid 5 5 5 5 median 3.2416667 3.4166667 3.2916667 3.3583333 MAD 0.0083334 0.0083333 0.0416667 0.0166666 signs +=+-.. strong []
+  sw090b valid 5 6 5 5 median 3.3250000 3.4375000 3.3083333 3.4333333 MAD 0.0000000 0.0166667 0.0083334 0.0000000 signs +=+-=+ strong ['ABAB']
+  absolute median differences 0.0833333 0.0208333 0.0166666 0.0750000
+  strong both []
+  signed ['12', '14', '23'] ABAB ABAC ABCB ABCC ABCD
+  overlap ['12', '34'] ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  either ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  min max, respect overlap False 0.1750000 0.0583334 0.0500000 0.0000000
+  min max, respect overlap True - 0.0583334 0.0500000 0.0000000
+time screen 1
+  sw090a valid 4 1 4 4 median 3.2375000 - 3.2708333 3.3666667 MAD 0.0041667 - 0.0208333 0.0250000 signs ?=+??. strong []
+  sw090b valid 4 1 4 4 median 3.3250000 - 3.3125000 3.4333333 MAD 0.0000000 - 0.0041667 0.0000000 signs ?=+??+ strong []
+  absolute median differences 0.0875000 - 0.0416667 0.0666667
+  strong both []
+  signed ['14'] AAAB AABB AABC ABAB ABAC ABBB ABBC ABCB ABCC ABCD
+  overlap ['34'] AAAB AABA AABC ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  either ['14', '34'] AAAB AABC ABAB ABAC ABBC ABCB ABCD
+time screen 10
+  sw090a valid 4 1 4 4 median 3.2375000 - 3.2708333 3.3666667 MAD 0.0041667 - 0.0208333 0.0250000 signs ?=+??. strong []
+  sw090b valid 4 1 4 4 median 3.3250000 - 3.3125000 3.4333333 MAD 0.0000000 - 0.0041667 0.0000000 signs ?=+??+ strong []
+  absolute median differences 0.0875000 - 0.0416667 0.0666667
+  strong both []
+  signed ['14'] AAAB AABB AABC ABAB ABAC ABBB ABBC ABCB ABCC ABCD
+  overlap ['34'] AAAB AABA AABC ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  either ['14', '34'] AAAB AABC ABAB ABAC ABBC ABCB ABCD
+low IPI screen
+  sw090a valid 5 5 5 5 median 3.2416667 3.4166667 3.2916667 3.3583333 MAD 0.0083333 0.0083333 0.0416667 0.0166667 signs +=+-.. strong []
+  sw090b valid 5 6 5 5 median 3.3250000 3.4375000 3.3083333 3.4333333 MAD 0.0000000 0.0166667 0.0083333 0.0000000 signs +=+-=+ strong ['ABAB']
+  absolute median differences 0.0833333 0.0208333 0.0166667 0.0750000
+  strong both []
+  signed ['12', '14', '23'] ABAB ABAC ABCB ABCC ABCD
+  overlap ['12', '34'] ABAB ABAC ABBA ABBC ABCA ABCB ABCD
+  either ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  min max, respect overlap False 0.1750000 0.0583333 0.0500000 0.0000000
+  min max, respect overlap True - 0.0583333 0.0500000 0.0000000
+Single deletion position.ordinal, signs, overlap edge indices, strong with overlap
+  ('+=.-..', '+=+-=+', '16', ()) 1.1 1.4
+  ('+.+-..', '+=+-=+', '16', ()) 1.2 1.5
+  ('+=+-..', '+=+-=+', '16', ()) 1.3 2.1 2.2 2.3 2.4 2.5 2.6 3.1 3.2 3.3 3.4 3.5 4.1 4.2
+  ('+=+-=.', '+=+-=+', '16', ()) 4.3 4.4 4.5
+recorded partitions ABAC ABAB
+lines 2173 2460 missing [] timing [2]
+  radius 1 collisions [2] [2, 3]
+  radius 10 collisions [2] [2, 3]
+lines 2174 2461 missing [] timing [4, 12]
+  radius 1 collisions [4] [4, 12]
+  radius 10 collisions [4] [4, 12]
+lines 2175 2462 missing [] timing []
+  radius 1 collisions [] []
+  radius 10 collisions [] []
+lines 2176 2463 missing [] timing []
+  radius 1 collisions [] []
+  radius 10 collisions [] []
+original
+  sw090a valid 5 19 5 5 median 2.9166667 3.4000000 3.1333333 3.4416667 MAD 0.1166667 0.0166667 0.0250000 0.0166667 signs +++-=+ strong ['ABCB']
+  sw090b valid 5 19 5 5 median 3.2166667 3.4500000 3.2583333 3.4083333 MAD 0.0083333 0.0166667 0.0166667 0.0083333 signs +=+-=+ strong ['ABAB']
+  absolute median differences 0.3000000 0.0500000 0.1250000 0.0333333
+  strong both []
+  signed ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  overlap ['12'] ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  either ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  min max, respect overlap False 0.5250000 0.2166667 0.0416667 0.0000000
+  min max, respect overlap True - 0.2166667 0.0416667 0.0000000
+unsnapped
+  sw090a valid 5 19 5 5 median 2.9166667 3.4000000 3.1333333 3.4416667 MAD 0.1166666 0.0166667 0.0250000 0.0166666 signs +++-=+ strong ['ABCB']
+  sw090b valid 5 19 5 5 median 3.2166667 3.4500000 3.2583333 3.4083333 MAD 0.0083334 0.0166667 0.0166666 0.0083334 signs +=+-=+ strong ['ABAB']
+  absolute median differences 0.3000000 0.0500000 0.1250000 0.0333334
+  strong both []
+  signed ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  overlap ['12'] ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  either ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  min max, respect overlap False 0.5250000 0.2166666 0.0416667 0.0000000
+  min max, respect overlap True - 0.2166666 0.0416667 0.0000000
+time screen 1
+  sw090a valid 3 17 5 5 median 2.9916667 3.4083333 3.1333333 3.4416667 MAD 0.0416667 0.0166667 0.0250000 0.0166667 signs +++-=+ strong ['ABCB']
+  sw090b valid 3 17 5 5 median 3.2250000 3.4500000 3.2583333 3.4083333 MAD 0.0333333 0.0166667 0.0166667 0.0083333 signs +=+-=+ strong ['ABAB']
+  absolute median differences 0.2333333 0.0416667 0.1250000 0.0333333
+  strong both []
+  signed ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  overlap ['12'] ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  either ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  min max, respect overlap False 0.4500000 0.1416667 0.0416667 0.0000000
+  min max, respect overlap True - 0.1416667 0.0416667 0.0000000
+time screen 10
+  sw090a valid 3 17 5 5 median 2.9916667 3.4083333 3.1333333 3.4416667 MAD 0.0416667 0.0166667 0.0250000 0.0166667 signs +++-=+ strong ['ABCB']
+  sw090b valid 3 17 5 5 median 3.2250000 3.4500000 3.2583333 3.4083333 MAD 0.0333333 0.0166667 0.0166667 0.0083333 signs +=+-=+ strong ['ABAB']
+  absolute median differences 0.2333333 0.0416667 0.1250000 0.0333333
+  strong both []
+  signed ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  overlap ['12'] ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  either ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  min max, respect overlap False 0.4500000 0.1416667 0.0416667 0.0000000
+  min max, respect overlap True - 0.1416667 0.0416667 0.0000000
+low IPI screen
+  sw090a valid 3 18 5 5 median 2.9916667 3.4041667 3.1333333 3.4416667 MAD 0.0416667 0.0166667 0.0250000 0.0166667 signs +++-=+ strong ['ABCB']
+  sw090b valid 5 19 5 5 median 3.2166667 3.4500000 3.2583333 3.4083333 MAD 0.0083333 0.0166667 0.0166667 0.0083333 signs +=+-=+ strong ['ABAB']
+  absolute median differences 0.2250000 0.0458333 0.1250000 0.0333333
+  strong both []
+  signed ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  overlap ['12'] ABAA ABAB ABAC ABBA ABBB ABBC ABCA ABCB ABCC ABCD
+  either ['12', '14', '23', '34'] ABAB ABAC ABCB ABCD
+  min max, respect overlap False 0.4500000 0.1416667 0.0416667 0.0000000
+  min max, respect overlap True - 0.1416667 0.0416667 0.0000000
+Single deletion position.ordinal, signs, overlap edge indices, strong with overlap
+  ('+++-=+', '+=+-=+', '1', ()) 1.1 1.2 1.3 1.4 1.5 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 2.9 2.10 2.11 2.12 2.13 2.14 2.15 2.16 2.17 2.18 2.19 3.1 3.2 3.3 3.4 3.5 4.1 4.2 4.3 4.4 4.5
+recorded partitions ABBC ABAB
+non-target links 248
+missing 0
+near 163 0.0000000 0.0500000
+middle 51 0.0541667 0.1000000
+far 34 0.1083333 5.5083333

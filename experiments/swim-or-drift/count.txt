@@ -1,0 +1,4 @@
+the test                       419 windows, 216 whales, 44 days worth 12.5, heaviest 20%; speed 1.20, spread 0.58 m/s, common velocity 0.290 m2/s2 per axis
+2017-2018                      220 windows, 100 whales, 17 days worth 4.7, heaviest 37%; speed 1.32, spread 0.58 m/s, common velocity 0.354 m2/s2 per axis
+2019-2020                      161 windows, 92 whales, 17 days worth 8.3, heaviest 21%; speed 1.05, spread 0.47 m/s, common velocity 0.189 m2/s2 per axis
+Savannah Deep and Wilmington   38 windows, 24 whales, 10 days worth 5.6, heaviest 31%; speed 1.17, spread 0.74 m/s, common velocity 0.394 m2/s2 per axis
