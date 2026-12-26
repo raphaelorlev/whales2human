@@ -83,11 +83,11 @@ def recordings(path, counts):
                 yield name, seconds, label.get(day, ''), rows.take(slice(i, j)), good[i:j]
 
 
-def windows(path, counts):
+def windows(path, counts, padding=0):
     for name, seconds, kind, raw, good in recordings(path, counts):
-        for start in range(120, seconds - 29, 30):
+        for start in range(120, seconds - 29 - padding, 30):
             counts['windows'] += 1
-            i, j, k = raw.t.searchsorted((np.array([start - 60, start, start + 30])) * S)
+            i, j, k = raw.t.searchsorted((np.array([start - 60, start, start + 30 + padding])) * S)
             if j - i < 40:
                 counts['few_loud'] += 1
                 continue

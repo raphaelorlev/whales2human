@@ -20,7 +20,7 @@ def ridge(x, y, penalty):
     return np.linalg.solve(x.T @ x + np.diag(penalty), x.T @ y)
 
 
-def predict(a, b, train, past, cut):
+def predict(a, b, train, past, cut, added=None):
     test, latest = eligible(a, b, np.flatnonzero((b.t >= cut) & (b.t < cut + 28 * S)))
     if not len(test):
         return
@@ -32,6 +32,8 @@ def predict(a, b, train, past, cut):
     # Training targets close before the cut. Additional columns are unit signals.
     gap = np.diff(b.t[:b.n], append=cut)[train]
     y = np.clip((gap - b.pace[train]) / MS, -50, 50)
+    if added is not None:  # target-only sensitivity trial
+        y = y + added[train]
     targets = np.column_stack((y, phase[:n]))
     h = x @ ridge(x[:n], targets, [0, 10, 10])
     residual = targets - h[:n]
@@ -190,6 +192,7 @@ def evaluate(rows, show_dates):
     print('insufficient support' if not supported else 'candidate' if passed else 'retire')
     if clean * 2.2**2 < 1:
         print('weak small-signal sensitivity')
+    return real, supported, supported and passed
 
 
 def main():
