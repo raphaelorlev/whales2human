@@ -73,6 +73,7 @@ That last page says it does not show that the effects are absent. A later note o
 2. Print where the shuffled values lie, and how many cases the shuffle can change.
 3. Plant the effect in the raw record, all cases together, and pass it through every step. Say [what the study could detect](../../.agents/skills/autoresearch/references/commands/classic.md#what-could-this-study-detect) before the score.
 4. Name the unit and fix its weight in the plan. Print the score with one vote per date or animal and with one vote per case, and say how much the largest unit carries.
+   Several overlapping histories can change with one mark. In [a Hatteras mixture](../failed/weaker-arrivals.md#what-a-recovered-peak-can-cost), five inserted peaks interrupted 17 six-click histories. Count newly broken ones alongside those recovered.
 5. Call a range calibrated only if you measured how often it holds the truth.
 
 ## How this page was made

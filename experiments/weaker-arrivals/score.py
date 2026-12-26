@@ -85,6 +85,8 @@ def anchors(db, folder, r, solo):
     u /= np.linalg.norm(u, axis=1)[:, None]
     use = (t >= 0) & (t < 120*FS)
     q = Peaks(t, u, t, t).take(use)
+    if "marks" in r and int(r["marks"]) != len(q.t):
+        raise ValueError("Check held mark count")
     if not matches(q, solo, 1).all():
         raise ValueError('Reconcile solo marks with #3615')
     ref = solo.take(solo.t.searchsorted(q.t-1))
@@ -157,6 +159,9 @@ def pair(row, lander, db, tables, audio, meta, diagnostic, guards=False):
             ok = separate(strong, pool, symmetric)
             selected['recent_'+name] = ok & mask
             selected['all_'+name] = ok
+        if diagnostic is None:  # the six later mixtures
+            scores = np.where(selected['all_past'], pool.level, -np.inf)
+            selected['loud_past'] = loudest(scores, selected['recent_past'].sum())
 
     # No source catalogue or target positions above the selection line.
     backed = matches(pool, solo[0]) | matches(pool, solo[1])
@@ -183,14 +188,14 @@ def pair(row, lander, db, tables, audio, meta, diagnostic, guards=False):
             record[method+'_found'] += found.sum()
             record[method+'_restored'] += (kept & ~clean).sum()
             record[method+'_spoiled'] += (~kept & clean).sum()
-        if int(a['pair']) <= 18:
+        if diagnostic is not None and int(a['pair']) <= 18:
             active = np.unique(idx)
             miss = active[~matches(ref, strong)[active]]
             diagnostic[0] += len(active)
             diagnostic[1] += matches(ref.take(miss), weak).sum()
             for j in miss:
                 diagnostic[2+barriers((ref.t[j], ref.u[j]), raw, cal, lander)] += 1
-    if int(a['pair']) <= 18:
+    if diagnostic is not None and int(a['pair']) <= 18:
         extra = (weak.t>=0) & (weak.t<120*FS) & ~matches(weak, strong)
         diagnostic[8] += extra.sum()
         diagnostic[9] += (extra & (matches(weak, solo[0]) | matches(weak, solo[1]))).sum()
