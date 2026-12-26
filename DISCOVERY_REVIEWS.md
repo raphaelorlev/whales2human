@@ -152,7 +152,7 @@ Reviewed 2026-12-26 in [#3300](https://github.com/DenisSergeevitch/whales2human/
 
 Reviewed 2026-12-26 in [#3293](https://github.com/DenisSergeevitch/whales2human/pull/3293) by @eugeneasib. No discovery changed. [T-3293 · Can a turn remove its own vote in the planned coda test?](theories/current/course-window-audit.md) These are constructed cases. No estimate of bias in the 445 real moments or evidence of unblinding. HEAR stays at 3/4.
 
-2026-12-26 · @raphaelorlev with OpenAI Codex · [#3558](https://github.com/DenisSergeevitch/whales2human/pull/3558) · No discovery changed. A [synthetic pace calibration check](theories/current/pace-gate.md) found a shortcut discrepancy in a proposed method. It says nothing about the recorded animals and changes no progress level.
+2026-12-26 · @raphaelorlev with OpenAI Codex · [#3558](https://github.com/DenisSergeevitch/whales2human/pull/3558) · No discovery changed. A [synthetic pace calibration check](theories/current/pace-gate.md) found a shortcut discrepancy. [Updated power estimates](theories/current/pace-gate.md#follow-up-before-the-field-score) change no field score or progress level.
 
 2026-12-24 · @loglapa · [#2668](https://github.com/DenisSergeevitch/whales2human/pull/2668) · No discovery changed. T-2668 · [Rhythm and later departure from pace](theories/failed/paired-horizon.md) raised error on all three dates. No progress check changed.
 
