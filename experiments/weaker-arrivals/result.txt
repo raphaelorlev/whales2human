@@ -1,0 +1,27 @@
+pairs 18 candidates 1264 selected 490
+histories 2829 baseline intact 1845 clean 1760
+method      backed  unsupported  intact  restored  spoiled   net
+recent         396           94    1979       122       72   +50
+loud           410           80    1964       117       32   +85
+agreement      410           80    1949        99       21   +78
+all            905          359    2021       163       72   +91
+delta by pair 0 1 -1 1 -5 1 0 -3 -5 1 -4 2 1 -1 1 -1 1 -3
+wins ties losses 8 2 8
+JAX active 6 mean +0.333333
+WIL active 6 mean -1.833333
+VAC active 6 mean -0.833333
+delta -0.777778 95% -1.722222 to +0.166667 omit one -0.941176 to -0.529412
+within-level expectation 369.222818, unsupported share 0.191837
+pairs 9 candidates 501 selected 132
+histories 1073 baseline intact 608 clean 570
+method      backed  unsupported  intact  restored  spoiled   net
+recent         115           17     668        51       17   +34
+loud           108           24     636        28        5   +23
+agreement      107           25     643        31        9   +22
+all            348          153     685        68       17   +51
+delta by pair 0 -1 -2 1 0 3 2 0 4
+wins ties losses 4 3 2
+HAT active 9 mean +0.777778
+delta +0.777778 95% -0.333333 to +2.000000 omit one +0.375000 to +1.125000
+within-level expectation 95.398185, unsupported share 0.128788
+failed
