@@ -53,3 +53,7 @@ python3 -I experiments/crowd-overlap/check.py
 [Output](output.txt) includes all fit, duration, day, species and availability checks. Within the very same recording and duration only 24 shared and 20 disjoint tracks could be compared, across 12 weeks.
 
 The [scorer](score.py) fits the within-group regression. For the [independent recount](check.py), another Codex agent started from the plan and combined group differences weighted by the product of group arm counts divided by their sum. Both recover 1,056 matched tracks in 82 groups, −1.0762% (−5.2735 to +3.3070), the station omissions and the slopes on the common recordings. The check uses only the Python 3.11+ standard library.
+
+### Metadata update on 26 December 2026
+
+[T-3158](https://github.com/DenisSergeevitch/whales2human/pull/3158) added three north columns for 32 recorders and corrected nine `jasco_dolphin` entries in 1,364 day rows. None of the columns used here changed. Both readers accept either the original complete 88-file digest or the one at 62bb1fb3d. The counts and contrasts reproduced unchanged.

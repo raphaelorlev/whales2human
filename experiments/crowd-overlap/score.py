@@ -25,8 +25,11 @@ def verify():
     digest = hashlib.sha256()
     for p in sorted(paths):
         digest.update(p.read_bytes())
-    if len(paths) != 88 or digest.hexdigest() != "ae2d2d75f36db87a8254e5b8d6bf124110fe4a165685b04759dc9c521453296a":
-        raise ValueError("Expected 88 inputs from 134da06d4")
+    if len(paths) != 88 or digest.hexdigest() not in {
+        "ae2d2d75f36db87a8254e5b8d6bf124110fe4a165685b04759dc9c521453296a",  # original
+        "ee73cdcbacd4bb567f10d803d644dcbd3871d0d724a25663636aa280e4685374",  # T-3158
+    }:
+        raise ValueError("Expected 88 inputs from 134da06d4 or 62bb1fb3d")
 
 
 def rows(path):

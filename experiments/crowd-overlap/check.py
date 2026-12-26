@@ -25,7 +25,10 @@ def verify(old, new):
     digest = hashlib.sha256()
     for path in sorted(files):
         digest.update(path.read_bytes())
-    if len(files) != 88 or digest.hexdigest() != "ae2d2d75f36db87a8254e5b8d6bf124110fe4a165685b04759dc9c521453296a":
+    if len(files) != 88 or digest.hexdigest() not in {
+        "ae2d2d75f36db87a8254e5b8d6bf124110fe4a165685b04759dc9c521453296a",  # original
+        "ee73cdcbacd4bb567f10d803d644dcbd3871d0d724a25663636aa280e4685374",  # T-3158
+    }:
         raise ValueError("Input version mismatch")
 
 
@@ -171,7 +174,7 @@ def main(root):
         for left, right, y, _ in retained:
             sample.append((dep, start, length, right-left, company, y))
     modern = {k: current[v, k[2]] for k, v in deployment.items() if (v, k[2]) in current}
-    common = modern.keys() & even.keys()
+    common = sorted(modern.keys() & even.keys())
     print("new", len(modern), baseline(modern, deployment))
     print("old only, new only, common, changed", len(even)-len(common), len(modern)-len(common),
           len(common), sum(len(even[k]) != len(modern[k]) for k in common))
