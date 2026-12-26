@@ -26,3 +26,7 @@ Compute squared probability error (Brier) per history. Average within clip then 
 ### Frozen predictions
 
 [Model counts](model.csv) and [the forecasts for all 18 sides](forecasts.csv) were produced before mixing the Hatteras clips. Each SHA-256 covers every eligible six-mark history in order. Hash the UTF-8 lines `j,C,P,D,flat` with j the zero-based index of the last of the six original clip marks, each probability to ten decimal places and LF including after the last line. Use unrounded predictions when scoring. The displayed probabilities in the file average histories per clip. All 1,967 marks were present in the solo run. The 1,073 histories qualify. The development replay matched all original counts.
+
+### After the nine mixture scores
+
+The level rule beat the training constant in all nine pairs, with a saving of .12336. The pair means can hide errors within a file. To check this, compare to the best constant chosen **after** seeing each test clip (its own intact fraction). Also compare P with observed rates in the fixed probability bands [0,.2), [.2,.4), [.4,.6), [.6,.8), [.8,1]. Give each clip the same total weight before binning. These are diagnostics on the scored clips, without changing any predictions. Publish the per-history derived probabilities and outcomes needed to check the frozen digests and errors without audio.
