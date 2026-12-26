@@ -1,0 +1,16 @@
+first three sites
+selector         additions backed intact restored spoiled net
+recent               490    396   1979      122      72  +50
+recent_past          444    367   1973      116      16 +100
+recent_either        433    359   1961      116      15 +101
+all                 1264    905   2021      163      72  +91
+all_past            1206    869   2015      157      16 +141
+all_either          1190    859   2003      157      15 +142
+Hatteras
+selector         additions backed intact restored spoiled net
+recent               132    115    668       51      17  +34
+recent_past          126    111    668       52       0  +52
+recent_either        122    108    661       51       0  +51
+all                  501    348    685       68      17  +51
+all_past             492    343    685       69       0  +69
+all_either           488    340    678       68       0  +68

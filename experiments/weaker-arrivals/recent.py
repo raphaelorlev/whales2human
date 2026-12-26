@@ -51,6 +51,16 @@ def recent(strong, pool):
     return np.array([supported_before(strong, t, u) for t, u in zip(pool.t, pool.u)], dtype=bool)
 
 
+def separate(strong, pool, symmetric=False):
+    """Optional post hoc 120 ms exclusion for added marks only."""
+    keep = np.ones(len(pool.t), bool)
+    for j, (t, u) in enumerate(zip(pool.t, pool.u)):
+        lo = strong.t.searchsorted(t-1920)
+        hi = strong.t.searchsorted(t+(1920 if symmetric else 0), side='right')
+        keep[j] = not np.any(strong.u[lo:hi] @ u >= ANGLE)
+    return keep
+
+
 def add(strong, pool, mask):
     joined = Peaks(*(np.r_[x, y[mask]] for x, y in zip(strong, pool)))
     return joined.take(joined.t.argsort(kind='stable'))

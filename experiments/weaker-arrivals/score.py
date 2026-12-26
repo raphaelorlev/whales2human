@@ -12,7 +12,7 @@ import soundfile as sf
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from recent import ANGLE, FS, Peaks, distance, candidates, recent, add, loudest
+from recent import ANGLE, FS, Peaks, distance, candidates, recent, add, loudest, separate
 
 
 def rows(path):
@@ -135,7 +135,7 @@ def barriers(mark, d, cal, lander):
     return 5
 
 
-def pair(row, lander, db, tables, audio, meta, diagnostic):
+def pair(row, lander, db, tables, audio, meta, diagnostic, guards=False):
     a,b = row
     assert a['station']==b['station'] and a['pair']==b['pair']
     cal = calibration(lander, meta[a['station']])
@@ -152,6 +152,12 @@ def pair(row, lander, db, tables, audio, meta, diagnostic):
     selected = {'recent': mask, 'loud': loudest(pool.level, k),
                 'agreement': loudest(pool.agreement, k), 'all': np.ones(len(mask), bool)}
 
+    if guards:
+        for name, symmetric in [('past', False), ('either', True)]:
+            ok = separate(strong, pool, symmetric)
+            selected['recent_'+name] = ok & mask
+            selected['all_'+name] = ok
+
     # No source catalogue or target positions above the selection line.
     backed = matches(pool, solo[0]) | matches(pool, solo[1])
     band = np.floor(pool.level)
@@ -160,6 +166,8 @@ def pair(row, lander, db, tables, audio, meta, diagnostic):
                   level_expected=f'{expected:.9f}', histories=0, baseline=0, clean=0)
     combos = {}
     for method, keep in selected.items():
+        if guards:
+            record[method+'_n'] = keep.sum()
         record[method] = (backed & keep).sum()
         combos[method] = add(strong, pool, keep)
         for action in ('found','restored','spoiled'):
@@ -193,6 +201,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('tables', type=Path)
     p.add_argument('audio', type=Path)
+    p.add_argument('--guards', action='store_true', help='post hoc 120 ms checks')
     args = p.parse_args()
     panel = prepare(args.tables, args.audio)
     sys.path.insert(0, str(HERE.parent/'adeon'))
@@ -202,7 +211,7 @@ def main():
     totals = np.zeros(2, int)
     with duckdb.connect(config={'threads': 1}) as db:
         for i in range(0, len(panel), 2):
-            record = pair(panel[i:i+2], lander, db, args.tables, args.audio, meta, diagnostic)
+            record = pair(panel[i:i+2], lander, db, args.tables, args.audio, meta, diagnostic, args.guards)
             if i == 0:
                 writer = csv.DictWriter(sys.stdout, fieldnames=list(record), lineterminator='\n')
                 writer.writeheader()

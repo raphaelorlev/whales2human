@@ -4,7 +4,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from recent import FS, Peaks, candidates, recent, add, loudest
+from recent import FS, Peaks, candidates, recent, add, loudest, separate
 from score import matches, sets
 
 
@@ -26,6 +26,11 @@ def main():
     assert recent(later, probe).tolist() == [True]
     # Candidate extraction itself has an 8 ms guard both ways.
     assert not len(candidates(later,probe).t)
+    assert not separate(peaks([t-1920]),probe)[0]
+    assert separate(peaks([t-1921]),probe)[0]
+    assert separate(peaks([t+1920]),probe)[0]
+    assert not separate(peaks([t+1920]),probe,True)[0]
+    assert separate(peaks([t-160],4),probe)[0]
     at = peaks([t+500])
     test = peaks([t-1,t+372,t+373,t+627,t+628,120*FS])
     assert candidates(at,test).t.tolist() == [t+372,t+628]
