@@ -39,3 +39,11 @@ Verify independently, replace future strong marks in a boundary test and report 
 ## 26 December · after the matched comparison
 
 The recent direction rule failed, with −14 supported additions vs the strongest peaks on the first 18 mixtures and +7 at Hatteras. One Hatteras mixture (#25) lost 17 previously clean histories. Retain those results. For each spoiled history list the inserted peaks responsible. Count distinct peaks and marks supported in either original clip. Show any dominant event. Check if a given insert already had a corresponding peak between the six marks in the same isolated recording, with the same direction and timing tolerances. No filters or scores are to be changed.
+
+### 26 December · why test the tracker's 120 ms rule?
+
+Of 33 peaks interrupting 89 histories, 30 came within 120 ms of an earlier reference mark. Five at 30–32 ms interrupt all 17 affected Hatteras histories. This is known after the test. The existing [tracker](../whale-minutes/listen.py) rejects within-train gaps of 120 ms or less. The auxiliary clean-history count above instead counts all peaks. A peak absent from a track is not necessarily absent from the raw detections.
+
+To quantify this distinction on the same mixtures, remove only proposed additions within 120 ms inclusive and 3° inclusive of an **earlier strong mixture mark**. Leave strong peaks intact. Separately check a symmetric guard (strong mark on either side within the same bounds). No test of regular intervals. This adapts a track rule to isolated additions. It does not rerun the tracker.
+
+Test both guards on the already selected recent peaks and on the full candidate pool. Keep the original controls and primary failure. Report additions, matches to the isolated detections, intact runs, newly clean runs and spoiled ones. Use exactly the same original reference directions, six-mark sets and clean-sequence test. An additional guard can suppress genuine close clicks too. Choose no guard by this contrast alone. A field recommendation would need other recordings and a check on extra marks.
