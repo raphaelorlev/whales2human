@@ -46,3 +46,7 @@ Weeks overlap between sites. All 1,009 forecasts at 16 kHz were on days labelled
 A second Codex agent worked from the first plan and source tables without reading the scorer or its output. It found directions with a stable sort of neighbour counts, attached later marks separately, evaluated each decision in a loop and fitted centred slopes by augmented least squares. All 1,528 unique deployment, recording, T, decision time and training-count keys agreed. Largest absolute difference in a squared error of H, P or M was below 0.000000001 ms². This checks calculation on the same observations. The independent run did not test truncation.
 
 For the sensitivity check both fits are linear in targets with fixed features. An offset turns a cosine into a combination of cosine and sine. On averaging over offsets, each squared coefficient averages to one half and the mixed and linear terms vanish. The expected saving for an added signal thus equals the observed saving plus the signal-only saving. The synthetic check compares the identity against eight direct refits spaced equally around the circle.
+
+### Metadata update on 26 December 2026
+
+[T-3158](https://github.com/DenisSergeevitch/whales2human/pull/3158) added three north columns for 32 recorders and corrected nine `jasco_dolphin` entries in 1,364 day rows. None of the columns used here changed. We kept the [original hashes](inputs.sha256) and also accept the exact [updated versions](cones.py) in 62bb1fb3d. The field forecast and all date scores reproduced unchanged.
