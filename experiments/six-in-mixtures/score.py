@@ -19,10 +19,11 @@ COS = np.cos(np.pi / 60)
 PAD = 2 * FS
 
 
-def checked_audio(folder):
-    hashes = dict(line.split()[::-1] for line in (HERE/'audio.sha256').read_text().splitlines())
+def checked_audio(folder, held=False):
+    prefix = 'test-' if held else ''
+    hashes = dict(line.split()[::-1] for line in (HERE/(prefix + 'audio.sha256')).read_text().splitlines())
     files = {}
-    for item in table(HERE/'archive.csv'):
+    for item in table(HERE/('test-metadata.csv' if held else 'archive.csv')):
         path = folder / Path(item['name']).name
         with path.open('rb') as f:
             md5 = base64.b64encode(hashlib.file_digest(f, 'md5').digest()).decode()
@@ -32,7 +33,7 @@ def checked_audio(folder):
                 or sha != hashes[path.name]):
             raise ValueError(f'Wrong object version for {path.name}')
         files[item['recorder'], item['recording']] = path
-    if len(files) != 36:
+    if len(files) != (18 if held else 36):
         raise ValueError('Incomplete archive list')
     return files
 
@@ -91,17 +92,28 @@ def expected(groups, keep, ix, active):
                     for g, m in Counter(groups[k] for k in h).items()) for h in ix)
 
 
-def measure(clip, solo, other, mixed, mode):
+def reference(clip, solo):
     base = nearest(clip.time, solo.time)
     ok = ((abs(clip.time - solo.time[base]) <= 1)
           & ((clip.direction * solo.u[base]).sum(axis=1) >= COS))
     ix = histories(clip.time)
     ix = ix[ok[ix].all(axis=1)]
+    return base, ok, ix
+
+
+def recovered(base, solo, mixed, direction=True):
     t = solo.time[base]
     near = nearest(t, mixed.time)
     keep = abs(t - mixed.time[near]) <= 16
-    if mode != 'time':
+    if direction:
         keep &= (solo.u[base] * mixed.u[near]).sum(axis=1) >= COS
+    return keep
+
+
+def measure(clip, solo, other, mixed, mode):
+    base, ok, ix = reference(clip, solo)
+    t = solo.time[base]
+    keep = recovered(base, solo, mixed, mode != 'time')
     if mode == 'far':
         separated = abs(t - other.time[nearest(t, other.time)]) > 240
         ix = ix[separated[ix].all(axis=1)]

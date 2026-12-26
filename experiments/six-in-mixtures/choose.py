@@ -22,8 +22,8 @@ def table(path):
         return list(csv.DictReader(f))
 
 
-def verify(folder):
-    for entry in (HERE / 'inputs.sha256').read_text().splitlines():
+def verify(folder, manifest='inputs.sha256'):
+    for entry in (HERE / manifest).read_text().splitlines():
         digest, name = entry.split()
         path = (folder if name.endswith('.parquet') else HERE.parent) / name
         with path.open('rb') as f:
