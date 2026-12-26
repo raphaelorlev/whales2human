@@ -33,10 +33,10 @@ def inputs(folder):
     """Apply recording exclusions before requesting any click rows from DuckDB."""
     import duckdb
 
-    verify(BASE / "heard.py", "9c1311e49a7ceb5ec8a46fbccff522fcf53574cd800746e8d77ddb003f4958ed")
-    # The alternate #3637 manifest changes only the pin for days.csv.
-    verify(BASE / "inputs.csv", "e0b670bc61e6a89f280b8d4727d46c8faf0928c6cf173132dbacd966b0da838f",
-           "585d7f1bc225e47654546adae164f4611c5b8d22bad80ee8b0daac4e8b6d24ba")
+    # #3637 changes only how the parent fetches its pinned inputs.
+    verify(BASE / "heard.py", "9c1311e49a7ceb5ec8a46fbccff522fcf53574cd800746e8d77ddb003f4958ed",
+           "2fa06343cca9ec8847291ca5fd6294a166960397ba7dc6b869a4ad6690c057be")
+    verify(BASE / "inputs.csv", "e0b670bc61e6a89f280b8d4727d46c8faf0928c6cf173132dbacd966b0da838f")
     verify(BASE / "left-out.csv", "88977ac16913a80ee94a77667e772140f06df0e8a84979aaaa4bc6cb31464049")
     verify(RESERVE, "945ae98bf5473196c2e7701ad8860bdb595e0c23f73b66832f7a7c6133488c01")
     for r in rows(BASE / "inputs.csv"):
